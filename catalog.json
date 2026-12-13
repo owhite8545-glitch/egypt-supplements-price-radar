@@ -1,20 +1,20 @@
 {
   "metadata": {
-    "lastCatalogSync": "2026-12-12T14:31:45.067Z",
-    "lastUpdated": "2026-12-12T14:31:45.067Z",
-    "totalProducts": 6121,
-    "totalComparedItems": 6121,
+    "lastCatalogSync": "2026-12-13T06:21:07.519Z",
+    "lastUpdated": "2026-12-13T06:21:07.519Z",
+    "totalProducts": 6114,
+    "totalComparedItems": 6114,
     "externalDealsFound": 50,
-    "exclusiveItemsCount": 5397,
+    "exclusiveItemsCount": 5389,
     "monitoredCoreStores": 11,
     "syncEngineStatus": "24/7 Live Active",
     "stats": {
       "storesChecked": 14,
       "storesSuccessful": 13,
-      "totalOffersCollected": 6537,
-      "pricesUpdatedCount": 105,
-      "newProductsAddedCount": 55,
-      "durationSeconds": 95
+      "totalOffersCollected": 6530,
+      "pricesUpdatedCount": 96,
+      "newProductsAddedCount": 30,
+      "durationSeconds": 78
     }
   },
   "products": [
@@ -523,7 +523,7 @@
           "storeNameEn": "Max Muscle Elite",
           "platform": "Shopify",
           "available": true,
-          "inStock": true,
+          "inStock": false,
           "price": 1250,
           "originalPrice": null,
           "url": "https://maxmuscleelite.com/products/creatine-monohydrate-skeleton-nutrition",
@@ -531,7 +531,7 @@
           "titleInStore": "Creatine Monohydrate | Skeleton Nutrition - 165Serv"
         }
       },
-      "lastUpdated": "2026-12-08T18:01:30.321Z",
+      "lastUpdated": "2026-12-13T06:20:19.881Z",
       "arabicSearchTerms": "كرياتين كراتين كريتين مونو مونوهايدريت مونوهيدرات ضخامة قوة عضلية",
       "externalCheaper": false
     },
@@ -14569,7 +14569,7 @@
           "titleInStore": "Yava Labs Fat Burner Extreme 60 capsules"
         }
       },
-      "lastUpdated": "2026-12-12T14:31:00.105Z",
+      "lastUpdated": "2026-12-13T06:20:22.156Z",
       "arabicSearchTerms": "حارق دهون حوارق تخسيس تنحيف سد شهية كارنتين ليبو 6",
       "externalCheaper": false
     },
@@ -19568,7 +19568,7 @@
           "titleInStore": "Challenger Nutrition 100% Whey Protein"
         }
       },
-      "lastUpdated": "2026-12-12T14:31:38.222Z",
+      "lastUpdated": "2026-12-13T06:20:58.886Z",
       "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين",
       "externalCheaper": {
         "storeId": "ifit_egypt",
@@ -20273,7 +20273,7 @@
           "titleInStore": "Universal Nutrition Animal Flex 44 Packs"
         }
       },
-      "lastUpdated": "2026-12-12T14:31:03.708Z",
+      "lastUpdated": "2026-12-13T06:20:25.143Z",
       "arabicSearchTerms": "",
       "externalCheaper": false
     },
@@ -22325,7 +22325,7 @@
           "titleInStore": "Rule One Energized Amino 30 servings"
         }
       },
-      "lastUpdated": "2026-12-12T14:31:10.372Z",
+      "lastUpdated": "2026-12-13T06:20:31.412Z",
       "arabicSearchTerms": "امينو بي سي ايه احماض امينية استشفاء عضلي ريكفري جلوتامين",
       "externalCheaper": false
     },
@@ -25361,7 +25361,7 @@
           "storeNameEn": "Max Muscle Elite",
           "platform": "Shopify",
           "available": true,
-          "inStock": false,
+          "inStock": true,
           "price": 1150,
           "originalPrice": null,
           "url": "https://maxmuscleelite.com/products/creatine-monohydrate-60serv-300g-marvelous-nutrition",
@@ -25395,7 +25395,7 @@
           "titleInStore": "Marvelous Nutrition Creatine Monohydrate | 60 Servings | New Edition"
         }
       },
-      "lastUpdated": "2026-12-12T14:30:56.817Z",
+      "lastUpdated": "2026-12-13T06:20:19.894Z",
       "arabicSearchTerms": "كرياتين كراتين كريتين مونو مونوهايدريت مونوهيدرات ضخامة قوة عضلية",
       "externalCheaper": false
     },
@@ -27922,7 +27922,7 @@
           "titleInStore": "Nutrex Lipo-6 Black Hers Ultra Concentrate"
         }
       },
-      "lastUpdated": "2026-12-12T14:30:57.703Z",
+      "lastUpdated": "2026-12-13T06:20:19.885Z",
       "arabicSearchTerms": "حارق دهون حوارق تخسيس تنحيف سد شهية كارنتين ليبو 6 نيوتركس نوتركس نيوتريكس",
       "externalCheaper": false
     },
@@ -33312,7 +33312,7 @@
           "titleInStore": "Universal Nutrition Animal Pak, 30 Packs"
         }
       },
-      "lastUpdated": "2026-12-12T14:31:10.379Z",
+      "lastUpdated": "2026-12-13T06:20:31.416Z",
       "arabicSearchTerms": "",
       "externalCheaper": false
     },
@@ -35789,10 +35789,10 @@
       "cheapestStore": "Super Supplement",
       "lowestCorePrice": 1899,
       "cheapestCoreStore": "Super Supplement",
-      "highestPrice": 3500,
-      "maxSavings": 1601,
+      "highestPrice": 2200,
+      "maxSavings": 301,
       "isExclusive": false,
-      "availableCount": 4,
+      "availableCount": 3,
       "storeBreakdown": {
         "super_supplement": {
           "storeId": "super_supplement",
@@ -35820,34 +35820,21 @@
           "image": "https://ifit-eg.com/wp-content/uploads/2023/07/NOVOGEN-WHEY-PROTIEN-ISOLATE-CHOCOLATE1KG.webp",
           "titleInStore": "Novogen Pharma Whey Protein Isolate"
         },
-        "max_muscle": {
-          "storeId": "max_muscle",
-          "storeName": "Max Muscle Elite",
-          "storeNameEn": "Max Muscle Elite",
-          "platform": "Shopify",
-          "available": true,
-          "inStock": false,
-          "price": 2200,
-          "originalPrice": null,
-          "url": "https://maxmuscleelite.com/products/whey-protein-isolate-novogen",
-          "image": "https://cdn.shopify.com/s/files/1/0887/2729/0162/files/novogen-pharma-whey-isolate-60serv-2kg-double-chocolate-6224009328017.jpg?v=1791016594",
-          "titleInStore": "Whey Protein Isolate | Novogen - 30Serv / Double Chocolate"
-        },
-        "train_hard": {
-          "storeId": "train_hard",
-          "storeName": "Train Hard",
-          "storeNameEn": "Train Hard",
+        "gofit_egypt": {
+          "storeId": "gofit_egypt",
+          "storeName": "GoFit Egypt",
+          "storeNameEn": "GoFit Egypt",
           "platform": "WooCommerce",
           "available": true,
           "inStock": true,
-          "price": 3500,
+          "price": 2200,
           "originalPrice": null,
-          "url": "https://trainhardeg.com/product/novogen-whey-protein-isolate-2kg-premium-whey-isolate-for-lean-muscle-growth/",
-          "image": "https://trainhardeg.com/wp-content/uploads/2026/10/Novogen-Whey-Protein-Isolate-2KG-1.webp",
-          "titleInStore": "Novogen Whey Protein Isolate 2KG"
+          "url": "https://gofit-eg.com/product/novogen-whey-protein-isolate-1kg-30servings/",
+          "image": "https://gofit-eg.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-08-at-3.13.02-PM.jpeg",
+          "titleInStore": "Novogen-Whey protein isolate-1kg-30servings"
         }
       },
-      "lastUpdated": "2026-12-12T14:31:03.694Z",
+      "lastUpdated": "2026-12-13T06:21:07.475Z",
       "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين ايزو ايزوليت أيزو معزول سريع الامتصاص صفر سكر صفر فات",
       "externalCheaper": false
     },
@@ -36648,10 +36635,10 @@
       "cheapestStore": "Super Supplement",
       "lowestCorePrice": 899,
       "cheapestCoreStore": "Super Supplement",
-      "highestPrice": 2000,
-      "maxSavings": 1101,
+      "highestPrice": 1500,
+      "maxSavings": 601,
       "isExclusive": false,
-      "availableCount": 7,
+      "availableCount": 5,
       "storeBreakdown": {
         "super_supplement": {
           "storeId": "super_supplement",
@@ -36717,32 +36704,6 @@
           "url": "https://fitspot-eg.com/products/nutrex-reserch-lipo6-hardcore",
           "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/Lipo6-HC_png.webp?v=1779499356",
           "titleInStore": "Nutrex Reserch Lipo-6 Hardcore | 60 Capsules - 60 Capsules (60 serving)"
-        },
-        "mf_supplement": {
-          "storeId": "mf_supplement",
-          "storeName": "MF Supplement",
-          "storeNameEn": "MF Supplement",
-          "platform": "WooCommerce",
-          "available": true,
-          "inStock": false,
-          "price": 1500,
-          "originalPrice": 1700,
-          "url": "https://mfsupps.com/product/nutrex-research-lipo-6-hardcore-60-capsules-60-servings/",
-          "image": "https://mfsupps.com/wp-content/uploads/2024/06/Nutrex-Research-Lipo-6-Hardcore-60-Capsules-60-Servings.png",
-          "titleInStore": "Nutrex Research, Lipo-6 Hardcore, 60 Capsules, 60 Servings"
-        },
-        "max_muscle": {
-          "storeId": "max_muscle",
-          "storeName": "Max Muscle Elite",
-          "storeNameEn": "Max Muscle Elite",
-          "platform": "Shopify",
-          "available": true,
-          "inStock": false,
-          "price": 2000,
-          "originalPrice": null,
-          "url": "https://maxmuscleelite.com/products/lipo-6-hardcore-60serv-60caps-nutrex-research",
-          "image": "https://cdn.shopify.com/s/files/1/0887/2729/0162/files/nutrex-research-lipo-6-hardcore-60serv-60caps-850005755654.jpg?v=1791016595",
-          "titleInStore": "Lipo 6 Hardcore.-60Serv.-60Caps | Nutrex Research"
         }
       },
       "lastUpdated": "2026-12-12T14:30:57.702Z",
@@ -38976,7 +38937,7 @@
           "titleInStore": "Universal Nutrition Animal M-Stak - 21 Packs (21 Servings)"
         }
       },
-      "lastUpdated": "2026-12-12T14:31:10.392Z",
+      "lastUpdated": "2026-12-13T06:20:31.425Z",
       "arabicSearchTerms": "",
       "externalCheaper": false
     },
@@ -44108,7 +44069,7 @@
           "titleInStore": "DR.Mohamed Mahmoud, Evolution Preworkout DECAF, 660g, 30 Servings"
         }
       },
-      "lastUpdated": "2026-12-12T14:30:56.747Z",
+      "lastUpdated": "2026-12-13T06:20:18.530Z",
       "arabicSearchTerms": "بري وورك اوت بري ورك اوت طاقة بمب ضخ دم عروق تركيز",
       "externalCheaper": false
     },
@@ -57026,7 +56987,7 @@
           "titleInStore": "NeoCell Super Collagen Peptides"
         }
       },
-      "lastUpdated": "2026-12-12T14:31:38.219Z",
+      "lastUpdated": "2026-12-13T06:20:58.884Z",
       "arabicSearchTerms": "فيتامين فيتامينات ملتي فيتامين زنك ماغنيسيوم كولاجين مناعة",
       "externalCheaper": false
     },
@@ -57271,7 +57232,7 @@
           "titleInStore": "Guilt Free Chocolate Spread | Organic Nation - High Protein / 370G"
         }
       },
-      "lastUpdated": "2026-12-12T14:30:56.796Z",
+      "lastUpdated": "2026-12-13T06:20:18.576Z",
       "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين اورجانيك نيشن أورجانيك نيشن",
       "externalCheaper": false
     },
@@ -57516,7 +57477,7 @@
           "titleInStore": "Guilt Free Zero Added Sugar.-350Ml | Organic Nation"
         }
       },
-      "lastUpdated": "2026-12-12T14:30:56.796Z",
+      "lastUpdated": "2026-12-13T06:20:18.577Z",
       "arabicSearchTerms": "اورجانيك نيشن أورجانيك نيشن",
       "externalCheaper": false
     },
@@ -59223,21 +59184,21 @@
           "image": "https://mfsupps.com/wp-content/uploads/2025/04/Novogen-Pharma-Whey-Isolate-1kg-30-Servings-chocolate-ice-cream.png",
           "titleInStore": "Novogen Pharma, Whey Isolate, 1kg, 30 Servings"
         },
-        "gofit_egypt": {
-          "storeId": "gofit_egypt",
-          "storeName": "GoFit Egypt",
-          "storeNameEn": "GoFit Egypt",
-          "platform": "WooCommerce",
+        "max_muscle": {
+          "storeId": "max_muscle",
+          "storeName": "Max Muscle Elite",
+          "storeNameEn": "Max Muscle Elite",
+          "platform": "Shopify",
           "available": true,
-          "inStock": true,
+          "inStock": false,
           "price": 2200,
           "originalPrice": null,
-          "url": "https://gofit-eg.com/product/novogen-whey-protein-isolate-1kg-30servings/",
-          "image": "https://gofit-eg.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-08-at-3.13.02-PM.jpeg",
-          "titleInStore": "Novogen-Whey protein isolate-1kg-30servings"
+          "url": "https://maxmuscleelite.com/products/whey-protein-isolate-novogen",
+          "image": "https://cdn.shopify.com/s/files/1/0887/2729/0162/files/novogen-pharma-whey-isolate-60serv-2kg-double-chocolate-6224009328017.jpg?v=1791016594",
+          "titleInStore": "Whey Protein Isolate | Novogen - 30Serv / Double Chocolate"
         }
       },
-      "lastUpdated": "2026-12-11T05:42:17.726Z",
+      "lastUpdated": "2026-12-13T06:20:19.888Z",
       "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين ايزو ايزوليت أيزو معزول سريع الامتصاص صفر سكر صفر فات",
       "externalCheaper": false
     },
@@ -64027,10 +63988,10 @@
       "cheapestStore": "MF Supplement",
       "lowestCorePrice": 1500,
       "cheapestCoreStore": "MF Supplement",
-      "highestPrice": 1500,
-      "maxSavings": 0,
-      "isExclusive": true,
-      "availableCount": 1,
+      "highestPrice": 1700,
+      "maxSavings": 200,
+      "isExclusive": false,
+      "availableCount": 2,
       "storeBreakdown": {
         "mf_supplement": {
           "storeId": "mf_supplement",
@@ -64044,9 +64005,22 @@
           "url": "https://mfsupps.com/product/rule-one-creatine-monohydrate-390g-egypt/",
           "image": "https://mfsupps.com/wp-content/uploads/2024/11/Rule-One-Creatine-Monohydrate-375g-75-Serving.png",
           "titleInStore": "Rule One, Creatine Monohydrate, 390g, 75 Servings"
+        },
+        "power_store": {
+          "storeId": "power_store",
+          "storeName": "Power Store",
+          "storeNameEn": "Power Store",
+          "platform": "Shopify",
+          "available": true,
+          "inStock": false,
+          "price": 1700,
+          "originalPrice": 1800,
+          "url": "https://powerstore-eg.com/products/rule-one-creatine-monohydrate-390g",
+          "image": "https://cdn.shopify.com/s/files/1/0651/2515/4867/files/Rule-One-Creatine-Monohydrate-375g-75-Serving.webp?v=1758824107",
+          "titleInStore": "Rule One Creatine Monohydrate-75Serv.-390G."
         }
       },
-      "lastUpdated": "2026-11-21T16:02:25.092Z",
+      "lastUpdated": "2026-12-13T06:20:22.485Z",
       "arabicSearchTerms": "كرياتين كراتين كريتين مونو مونوهايدريت مونوهيدرات ضخامة قوة عضلية",
       "externalCheaper": false
     },
@@ -67492,7 +67466,7 @@
           "titleInStore": "Animal, M-Stak, Pill Packs, 21 Packs"
         }
       },
-      "lastUpdated": "2026-12-12T14:30:56.813Z",
+      "lastUpdated": "2026-12-13T06:20:18.590Z",
       "arabicSearchTerms": "",
       "externalCheaper": false
     },
@@ -69564,14 +69538,14 @@
       "form": "powder",
       "category": "Isolate (معزول)",
       "image": "https://mfsupps.com/wp-content/uploads/2024/06/Novogen-pharma-Whey-protein-Isolate-2kg-60-Serving-front.png",
-      "lowestPrice": 3750,
-      "cheapestStore": "MF Supplement",
-      "lowestCorePrice": 3750,
-      "cheapestCoreStore": "MF Supplement",
+      "lowestPrice": 3500,
+      "cheapestStore": "Train Hard",
+      "lowestCorePrice": 3500,
+      "cheapestCoreStore": "Train Hard",
       "highestPrice": 4300,
-      "maxSavings": 550,
+      "maxSavings": 800,
       "isExclusive": false,
-      "availableCount": 3,
+      "availableCount": 4,
       "storeBreakdown": {
         "mf_supplement": {
           "storeId": "mf_supplement",
@@ -69611,9 +69585,22 @@
           "url": "https://powerstore-eg.com/products/novogen-pharma-whey-isolate-2kg",
           "image": "https://cdn.shopify.com/s/files/1/0651/2515/4867/files/Novogen-Pharma-Whey-Isolate-60Serv.-2Kg-Double-Chocolate.jpg?v=1748549898",
           "titleInStore": "Novogen Pharma Whey Isolate-60Serv.-2Kg"
+        },
+        "train_hard": {
+          "storeId": "train_hard",
+          "storeName": "Train Hard",
+          "storeNameEn": "Train Hard",
+          "platform": "WooCommerce",
+          "available": true,
+          "inStock": true,
+          "price": 3500,
+          "originalPrice": null,
+          "url": "https://trainhardeg.com/product/novogen-whey-protein-isolate-2kg-premium-whey-isolate-for-lean-muscle-growth/",
+          "image": "https://trainhardeg.com/wp-content/uploads/2026/10/Novogen-Whey-Protein-Isolate-2KG-1.webp",
+          "titleInStore": "Novogen Whey Protein Isolate 2KG"
         }
       },
-      "lastUpdated": "2026-12-11T05:42:23.822Z",
+      "lastUpdated": "2026-12-13T06:20:25.134Z",
       "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين ايزو ايزوليت أيزو معزول سريع الامتصاص صفر سكر صفر فات",
       "externalCheaper": false
     },
@@ -78350,7 +78337,7 @@
           "titleInStore": "Syntrax Goliath Protein Gainer, 5.44kg, 41 Servings"
         }
       },
-      "lastUpdated": "2026-12-12T14:31:10.395Z",
+      "lastUpdated": "2026-12-13T06:20:31.427Z",
       "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين ماس ماس جينر جينر تضخيم زيادة وزن كالوري عالي ضخامة",
       "externalCheaper": false
     },
@@ -78975,12 +78962,12 @@
       "form": "powder",
       "category": "Whey Protein",
       "image": "https://cdn.shopify.com/s/files/1/0887/2729/0162/files/skeleton-nutrition-whey-protein-7serv-245g-chocolate-hazelnut-6224009731091.jpg?v=1791016621",
-      "lowestPrice": 750,
-      "cheapestStore": "Max Muscle Elite",
-      "lowestCorePrice": 750,
-      "cheapestCoreStore": "Max Muscle Elite",
+      "lowestPrice": 600,
+      "cheapestStore": "Power Fit",
+      "lowestCorePrice": 600,
+      "cheapestCoreStore": "Power Fit",
       "highestPrice": 750,
-      "maxSavings": 0,
+      "maxSavings": 150,
       "isExclusive": false,
       "availableCount": 2,
       "storeBreakdown": {
@@ -79003,7 +78990,7 @@
           "storeNameEn": "Power Fit",
           "platform": "Shopify",
           "available": true,
-          "inStock": false,
+          "inStock": true,
           "price": 600,
           "originalPrice": 700,
           "url": "https://powerfitsupplements.com/products/skeleton-whey-protein-245g-7-servings-high-quality-protein-for-muscle-growth-recovery",
@@ -79011,7 +78998,7 @@
           "titleInStore": "Skeleton Whey Protein 245g (7 Servings) | High-Quality Protein for Muscle Growth & Recovery"
         }
       },
-      "lastUpdated": "2026-11-19T22:04:48.069Z",
+      "lastUpdated": "2026-12-13T06:20:21.630Z",
       "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين",
       "externalCheaper": false
     },
@@ -80422,7 +80409,7 @@
           "storeNameEn": "Max Muscle Elite",
           "platform": "Shopify",
           "available": true,
-          "inStock": true,
+          "inStock": false,
           "price": 70,
           "originalPrice": null,
           "url": "https://maxmuscleelite.com/products/whey-protein-complex-1serv-17-5g-olimp-sport-nutrition",
@@ -80430,7 +80417,7 @@
           "titleInStore": "Whey Protein Complex.-1Serv.-17.5G | Olimp Sport Nutrition"
         }
       },
-      "lastUpdated": "2026-12-11T05:42:17.714Z",
+      "lastUpdated": "2026-12-13T06:20:19.883Z",
       "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين",
       "externalCheaper": false
     },
@@ -86162,7 +86149,7 @@
           "titleInStore": "Arm Blaster Biceps | Max Muscle"
         }
       },
-      "lastUpdated": "2026-12-12T14:30:57.711Z",
+      "lastUpdated": "2026-12-13T06:20:19.892Z",
       "arabicSearchTerms": "",
       "externalCheaper": false
     },
@@ -86342,7 +86329,7 @@
           "titleInStore": "Creatine HCL 750 | Max Muscle - 120Serv"
         }
       },
-      "lastUpdated": "2026-12-12T14:30:57.711Z",
+      "lastUpdated": "2026-12-13T06:20:19.892Z",
       "arabicSearchTerms": "كرياتين كراتين كريتين مونو مونوهايدريت مونوهيدرات ضخامة قوة عضلية",
       "externalCheaper": false
     },
@@ -91122,42 +91109,6 @@
       "externalCheaper": false
     },
     {
-      "id": "power_fit_optimum_nutrition_amino_2222_160_tablets",
-      "title": "Optimum Nutrition Amino 2222 – 160 Tablets | Essential Amino Acids for Muscle Recovery & Growth|In Power Fit Supplements Egypt",
-      "brand": "Optimum Nutrition",
-      "weight": "160TABS",
-      "size": "160tabs",
-      "form": "powder",
-      "category": "Amino & BCAA",
-      "image": "https://cdn.shopify.com/s/files/1/0632/8215/1478/files/f398c17c-1b09-415d-9675-d9519664b8cc.jpg?v=1767717465",
-      "lowestPrice": 1500,
-      "cheapestStore": "Power Fit",
-      "lowestCorePrice": 1500,
-      "cheapestCoreStore": "Power Fit",
-      "highestPrice": 1500,
-      "maxSavings": 0,
-      "isExclusive": true,
-      "availableCount": 1,
-      "storeBreakdown": {
-        "power_fit": {
-          "storeId": "power_fit",
-          "storeName": "Power Fit",
-          "storeNameEn": "Power Fit",
-          "platform": "Shopify",
-          "available": true,
-          "inStock": false,
-          "price": 1500,
-          "originalPrice": 1600,
-          "url": "https://powerfitsupplements.com/products/optimum-nutrition-amino-2222-160-tablets-essential-amino-acids-for-muscle-recovery-growth-in-power-fit-supplements-egypt",
-          "image": "https://cdn.shopify.com/s/files/1/0632/8215/1478/files/f398c17c-1b09-415d-9675-d9519664b8cc.jpg?v=1767717465",
-          "titleInStore": "Optimum Nutrition Amino 2222 – 160 Tablets | Essential Amino Acids for Muscle Recovery & Growth|In Power Fit Supplements Egypt"
-        }
-      },
-      "lastUpdated": "2026-11-26T00:08:12.445Z",
-      "arabicSearchTerms": "امينو بي سي ايه احماض امينية استشفاء عضلي ريكفري جلوتامين اوبتيموم اوبتيمم جولد ستاندرد اون",
-      "externalCheaper": false
-    },
-    {
       "id": "power_fit_azgard_hulk_mass_8.1kg_54_servings_extre",
       "title": "Azgard Hulk Mass 8.1kg (54 Servings) | Extreme Mass Gainer for Size, Strength & Recovery|In Power Fit Supplements Egypt",
       "brand": "Azgard Nutrition",
@@ -92333,42 +92284,6 @@
       },
       "lastUpdated": "2026-12-02T05:39:01.285Z",
       "arabicSearchTerms": "سي فور سيفور طاقة مشروب طاقة بمب باور قبل التمرين فيتامين فيتامينات ملتي فيتامين زنك ماغنيسيوم كولاجين مناعة",
-      "externalCheaper": false
-    },
-    {
-      "id": "power_fit_azgard_100_whey_isolate_2270g_70_serving",
-      "title": "Azgard 100% Whey Isolate 2270g (70 Servings) – 28g Protein – Chocolate Peanut Butter | Lactose Free Whey Protein Egypt",
-      "brand": "Azgard Nutrition",
-      "weight": "2.27KG",
-      "size": "2.27kg",
-      "form": "powder",
-      "category": "Isolate (معزول)",
-      "image": "https://cdn.shopify.com/s/files/1/0632/8215/1478/files/C4_VAN_2.jpg?v=1792864041",
-      "lowestPrice": 4900,
-      "cheapestStore": "Power Fit",
-      "lowestCorePrice": 4900,
-      "cheapestCoreStore": "Power Fit",
-      "highestPrice": 4900,
-      "maxSavings": 0,
-      "isExclusive": true,
-      "availableCount": 1,
-      "storeBreakdown": {
-        "power_fit": {
-          "storeId": "power_fit",
-          "storeName": "Power Fit",
-          "storeNameEn": "Power Fit",
-          "platform": "Shopify",
-          "available": true,
-          "inStock": false,
-          "price": 4900,
-          "originalPrice": 5500,
-          "url": "https://powerfitsupplements.com/products/azgard-iso-whey-2-27kg-70-servings-isolate-protein-in-egypt",
-          "image": "https://cdn.shopify.com/s/files/1/0632/8215/1478/files/C4_VAN_2.jpg?v=1792864041",
-          "titleInStore": "Azgard 100% Whey Isolate 2270g (70 Servings) – 28g Protein – Chocolate Peanut Butter | Lactose Free Whey Protein Egypt"
-        }
-      },
-      "lastUpdated": "2026-12-06T21:44:47.435Z",
-      "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين ايزو ايزوليت أيزو معزول سريع الامتصاص صفر سكر صفر فات",
       "externalCheaper": false
     },
     {
@@ -95646,42 +95561,6 @@
       "externalCheaper": false
     },
     {
-      "id": "power_fit_muscleadd_cre_add_creatine_monohydrate_3",
-      "title": "MuscleAdd CRE ADD Creatine Monohydrate 300g – 5g Creatine | 60 Servings",
-      "brand": "ماركة معتمدة",
-      "weight": "300G",
-      "size": "300g",
-      "form": "powder",
-      "category": "Creatine (كرياتين)",
-      "image": "https://cdn.shopify.com/s/files/1/0632/8215/1478/files/CRE_ADD_1.jpg?v=1788784277",
-      "lowestPrice": 950,
-      "cheapestStore": "Power Fit",
-      "lowestCorePrice": 950,
-      "cheapestCoreStore": "Power Fit",
-      "highestPrice": 950,
-      "maxSavings": 0,
-      "isExclusive": true,
-      "availableCount": 1,
-      "storeBreakdown": {
-        "power_fit": {
-          "storeId": "power_fit",
-          "storeName": "Power Fit",
-          "storeNameEn": "Power Fit",
-          "platform": "Shopify",
-          "available": true,
-          "inStock": false,
-          "price": 950,
-          "originalPrice": 1000,
-          "url": "https://powerfitsupplements.com/products/muscleadd-cre-add-creatine-monohydrate-300g-5g-creatine-60-servings",
-          "image": "https://cdn.shopify.com/s/files/1/0632/8215/1478/files/CRE_ADD_1.jpg?v=1788784277",
-          "titleInStore": "MuscleAdd CRE ADD Creatine Monohydrate 300g – 5g Creatine | 60 Servings"
-        }
-      },
-      "lastUpdated": "2026-11-10T19:45:51.399Z",
-      "arabicSearchTerms": "كرياتين كراتين كريتين مونو مونوهايدريت مونوهيدرات ضخامة قوة عضلية",
-      "externalCheaper": false
-    },
-    {
       "id": "power_fit_big_ramy_labs_red_rex_creatine_5000_mg_s",
       "title": "Big Ramy Labs Red Rex Creatine 5000 mg – Strength & Performance Support | Mango | 50 Servings",
       "brand": "Big Ramy Labs",
@@ -96197,24 +96076,11 @@
       "cheapestStore": "Train Hard",
       "lowestCorePrice": 1800,
       "cheapestCoreStore": "Train Hard",
-      "highestPrice": 2100,
-      "maxSavings": 300,
-      "isExclusive": false,
-      "availableCount": 2,
+      "highestPrice": 1800,
+      "maxSavings": 0,
+      "isExclusive": true,
+      "availableCount": 1,
       "storeBreakdown": {
-        "power_fit": {
-          "storeId": "power_fit",
-          "storeName": "Power Fit",
-          "storeNameEn": "Power Fit",
-          "platform": "Shopify",
-          "available": true,
-          "inStock": false,
-          "price": 2100,
-          "originalPrice": 2300,
-          "url": "https://powerfitsupplements.com/products/xtend-sport-bcaa-7g-electrolytes-blue-raspberry-ice-30-servings",
-          "image": "https://cdn.shopify.com/s/files/1/0632/8215/1478/files/XTEND.jpg?v=1787083025",
-          "titleInStore": "XTEND Sport BCAA 7g + Electrolytes – Blue Raspberry Ice | 30 Servings"
-        },
         "train_hard": {
           "storeId": "train_hard",
           "storeName": "Train Hard",
@@ -96738,42 +96604,6 @@
       },
       "lastUpdated": "2026-11-15T19:40:54.169Z",
       "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين بيج رامي ريد ريكس",
-      "externalCheaper": false
-    },
-    {
-      "id": "power_fit_big_ramy_labs_red_rex_all_in_isolate_whe",
-      "title": "Big Ramy Labs Red Rex All-In Isolate Whey Protein 2.25 lb – Chocolate | 30 Servings",
-      "brand": "Big Ramy Labs",
-      "weight": "1.02KG",
-      "size": "1.02kg",
-      "form": "powder",
-      "category": "Isolate (معزول)",
-      "image": "https://cdn.shopify.com/s/files/1/0632/8215/1478/files/All_in_Isolate_2.25lb_choco.jpg?v=1785435414",
-      "lowestPrice": 1800,
-      "cheapestStore": "Power Fit",
-      "lowestCorePrice": 1800,
-      "cheapestCoreStore": "Power Fit",
-      "highestPrice": 1800,
-      "maxSavings": 0,
-      "isExclusive": true,
-      "availableCount": 1,
-      "storeBreakdown": {
-        "power_fit": {
-          "storeId": "power_fit",
-          "storeName": "Power Fit",
-          "storeNameEn": "Power Fit",
-          "platform": "Shopify",
-          "available": true,
-          "inStock": false,
-          "price": 1800,
-          "originalPrice": 2000,
-          "url": "https://powerfitsupplements.com/products/big-ramy-labs-red-rex-all-in-isolate-whey-protein-2-25-lb-chocolate-30-servings",
-          "image": "https://cdn.shopify.com/s/files/1/0632/8215/1478/files/All_in_Isolate_2.25lb_choco.jpg?v=1785435414",
-          "titleInStore": "Big Ramy Labs Red Rex All-In Isolate Whey Protein 2.25 lb – Chocolate | 30 Servings"
-        }
-      },
-      "lastUpdated": "2026-11-29T20:19:38.377Z",
-      "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين ايزو ايزوليت أيزو معزول سريع الامتصاص صفر سكر صفر فات بيج رامي ريد ريكس",
       "externalCheaper": false
     },
     {
@@ -100898,7 +100728,7 @@
           "titleInStore": "Yava Labs Elite Whey Protein 2kg (66 Servings) | Premium Whey for Muscle Growth & Fast Recovery|In Power Fit Supplements Egypt"
         }
       },
-      "lastUpdated": "2026-12-12T14:31:00.101Z",
+      "lastUpdated": "2026-12-13T06:20:22.155Z",
       "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين",
       "externalCheaper": false
     },
@@ -101006,7 +100836,7 @@
           "titleInStore": "Max Fit Whey Protein 930g (30 Servings) | Premium Protein for Muscle Growth & Recovery|In Power Fit Supplements Egypt"
         }
       },
-      "lastUpdated": "2026-12-12T14:30:59.640Z",
+      "lastUpdated": "2026-12-13T06:20:21.632Z",
       "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين",
       "externalCheaper": false
     },
@@ -101466,7 +101296,7 @@
           "storeNameEn": "Power Fit",
           "platform": "Shopify",
           "available": true,
-          "inStock": false,
+          "inStock": true,
           "price": 1275,
           "originalPrice": 1400,
           "url": "https://powerfitsupplements.com/products/now-zinc-picolinate-50mg-120-tablets-immune-skin-hormonal-support-in-power-fit-supplements-egypt",
@@ -101474,7 +101304,7 @@
           "titleInStore": "NOW Zinc Picolinate 50mg – 120 Tablets | Immune, Skin & Hormonal Support| In Power Fit Supplements Egypt"
         }
       },
-      "lastUpdated": "2026-11-29T20:19:38.391Z",
+      "lastUpdated": "2026-12-13T06:20:21.630Z",
       "arabicSearchTerms": "فيتامين فيتامينات ملتي فيتامين زنك ماغنيسيوم كولاجين مناعة ناو فودز ناو",
       "externalCheaper": false
     },
@@ -102006,42 +101836,6 @@
       },
       "lastUpdated": "2026-11-10T19:45:51.421Z",
       "arabicSearchTerms": "انابول انابوليك بناء عضلات محفز بنائي هاردكور نيوتركس nutrex نوتركس نيوتريكس",
-      "externalCheaper": false
-    },
-    {
-      "id": "power_fit_bad_ass_whey_protein_2kg_chocolate_flavo",
-      "title": "Bad Ass Whey Protein 2kg – Chocolate Flavour",
-      "brand": "ماركة معتمدة",
-      "weight": "2KG",
-      "size": "2kg",
-      "form": "powder",
-      "category": "Whey Protein",
-      "image": "https://cdn.shopify.com/s/files/1/0632/8215/1478/files/IMG_3205.jpg?v=1755710237",
-      "lowestPrice": 3500,
-      "cheapestStore": "Power Fit",
-      "lowestCorePrice": 3500,
-      "cheapestCoreStore": "Power Fit",
-      "highestPrice": 3500,
-      "maxSavings": 0,
-      "isExclusive": true,
-      "availableCount": 1,
-      "storeBreakdown": {
-        "power_fit": {
-          "storeId": "power_fit",
-          "storeName": "Power Fit",
-          "storeNameEn": "Power Fit",
-          "platform": "Shopify",
-          "available": true,
-          "inStock": false,
-          "price": 3500,
-          "originalPrice": 3600,
-          "url": "https://powerfitsupplements.com/products/bad-ass-whey-protein-2kg-chocolate-flavour",
-          "image": "https://cdn.shopify.com/s/files/1/0632/8215/1478/files/IMG_3205.jpg?v=1755710237",
-          "titleInStore": "Bad Ass Whey Protein 2kg – Chocolate Flavour"
-        }
-      },
-      "lastUpdated": "2026-11-14T17:52:37.510Z",
-      "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين",
       "externalCheaper": false
     },
     {
@@ -102814,7 +102608,7 @@
           "storeNameEn": "Power Fit",
           "platform": "Shopify",
           "available": true,
-          "inStock": false,
+          "inStock": true,
           "price": 1200,
           "originalPrice": 1300,
           "url": "https://powerfitsupplements.com/products/nutrex-l-arginine-advanced-nitric-oxide-booster-for-muscle-pumps",
@@ -102822,7 +102616,7 @@
           "titleInStore": "Nutrex L-Arginine – Advanced Nitric Oxide Booster for Muscle Pumps"
         }
       },
-      "lastUpdated": "2026-11-28T10:06:07.737Z",
+      "lastUpdated": "2026-12-13T06:20:21.633Z",
       "arabicSearchTerms": "بري وورك اوت بري ورك اوت طاقة بمب ضخ دم عروق تركيز نيوتركس نوتركس نيوتريكس",
       "externalCheaper": false
     },
@@ -103220,42 +103014,6 @@
       },
       "lastUpdated": "2026-11-10T19:45:51.426Z",
       "arabicSearchTerms": "ماس ماس جينر جينر تضخيم زيادة وزن كالوري عالي ضخامة بري وورك اوت بري ورك اوت طاقة بمب ضخ دم عروق تركيز",
-      "externalCheaper": false
-    },
-    {
-      "id": "power_fit_upi_carboten_mass_gainer_high_protein_we",
-      "title": "UPI Carboten Mass Gainer – High-Protein Weight Gain Powder for Muscle Growth",
-      "brand": "ماركة معتمدة",
-      "weight": "",
-      "size": "",
-      "form": "powder",
-      "category": "Whey Protein",
-      "image": "https://cdn.shopify.com/s/files/1/0632/8215/1478/files/IMG_0326.jpg?v=1749407061",
-      "lowestPrice": 1000,
-      "cheapestStore": "Power Fit",
-      "lowestCorePrice": 1000,
-      "cheapestCoreStore": "Power Fit",
-      "highestPrice": 1000,
-      "maxSavings": 0,
-      "isExclusive": true,
-      "availableCount": 1,
-      "storeBreakdown": {
-        "power_fit": {
-          "storeId": "power_fit",
-          "storeName": "Power Fit",
-          "storeNameEn": "Power Fit",
-          "platform": "Shopify",
-          "available": true,
-          "inStock": true,
-          "price": 1000,
-          "originalPrice": 1100,
-          "url": "https://powerfitsupplements.com/products/upi-carboten-mass-gainer-high-protein-weight-gain-powder-for-muscle-growth",
-          "image": "https://cdn.shopify.com/s/files/1/0632/8215/1478/files/IMG_0326.jpg?v=1749407061",
-          "titleInStore": "UPI Carboten Mass Gainer – High-Protein Weight Gain Powder for Muscle Growth"
-        }
-      },
-      "lastUpdated": "2026-11-10T19:45:51.426Z",
-      "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين ماس ماس جينر جينر تضخيم زيادة وزن كالوري عالي ضخامة",
       "externalCheaper": false
     },
     {
@@ -108344,7 +108102,7 @@
           "titleInStore": "Universal Animal M-Stack 21Serv-21 Pack"
         }
       },
-      "lastUpdated": "2026-12-12T14:31:00.432Z",
+      "lastUpdated": "2026-12-13T06:20:22.504Z",
       "arabicSearchTerms": "",
       "externalCheaper": false
     },
@@ -109761,7 +109519,7 @@
           "titleInStore": "Carnivor Protein Hydration MuscleMeds – Powerful Beef Protein Isolate for Recovery & Hydration"
         }
       },
-      "lastUpdated": "2026-12-12T14:31:03.704Z",
+      "lastUpdated": "2026-12-13T06:20:25.140Z",
       "arabicSearchTerms": "ايزو ايزوليت أيزو معزول سريع الامتصاص صفر سكر صفر فات",
       "externalCheaper": false
     },
@@ -110422,7 +110180,7 @@
           "titleInStore": "Vertex Amino -V+Vertex Multvatmin+12 Bone Braker"
         }
       },
-      "lastUpdated": "2026-12-12T14:31:03.684Z",
+      "lastUpdated": "2026-12-13T06:20:25.128Z",
       "arabicSearchTerms": "امينو بي سي ايه احماض امينية استشفاء عضلي ريكفري جلوتامين",
       "externalCheaper": false
     },
@@ -112476,7 +112234,7 @@
           "titleInStore": "Muscle Tech Alpha Test - 120 Capsules 60 Servings"
         }
       },
-      "lastUpdated": "2026-12-12T14:31:03.709Z",
+      "lastUpdated": "2026-12-13T06:20:25.144Z",
       "arabicSearchTerms": "ماسل تك ماسيل تك ماستك",
       "externalCheaper": false
     },
@@ -117953,7 +117711,7 @@
           "titleInStore": "سيفور – C4 30srv"
         }
       },
-      "lastUpdated": "2026-12-12T14:31:09.048Z",
+      "lastUpdated": "2026-12-13T06:20:30.098Z",
       "arabicSearchTerms": "سي فور سيفور طاقة مشروب طاقة بمب باور قبل التمرين",
       "externalCheaper": false
     },
@@ -119393,7 +119151,7 @@
           "titleInStore": "شداد إنفنتي لوجو Under Armour"
         }
       },
-      "lastUpdated": "2026-12-12T14:31:09.043Z",
+      "lastUpdated": "2026-12-13T06:20:30.095Z",
       "arabicSearchTerms": "",
       "externalCheaper": false
     },
@@ -120431,10 +120189,10 @@
       "cheapestStore": "Fitness Tech",
       "lowestCorePrice": 1444,
       "cheapestCoreStore": "Fitness Tech",
-      "highestPrice": 1444,
-      "maxSavings": 0,
-      "isExclusive": true,
-      "availableCount": 1,
+      "highestPrice": 2000,
+      "maxSavings": 556,
+      "isExclusive": false,
+      "availableCount": 3,
       "storeBreakdown": {
         "fitness_tech": {
           "storeId": "fitness_tech",
@@ -120448,9 +120206,35 @@
           "url": "https://fitnesstechsupplements.com/product/nutrex-lipo-6-hardcore/",
           "image": "https://i0.wp.com/fitnesstechsupplements.com/wp-content/uploads/2026/07/libo6-hard-core-850005755654.png?fit=600%2C600&ssl=1",
           "titleInStore": "ليبو 6 هاردكور – Nutrex Lipo-6 Hardcore"
+        },
+        "mf_supplement": {
+          "storeId": "mf_supplement",
+          "storeName": "MF Supplement",
+          "storeNameEn": "MF Supplement",
+          "platform": "WooCommerce",
+          "available": true,
+          "inStock": false,
+          "price": 1500,
+          "originalPrice": 1700,
+          "url": "https://mfsupps.com/product/nutrex-research-lipo-6-hardcore-60-capsules-60-servings/",
+          "image": "https://mfsupps.com/wp-content/uploads/2024/06/Nutrex-Research-Lipo-6-Hardcore-60-Capsules-60-Servings.png",
+          "titleInStore": "Nutrex Research, Lipo-6 Hardcore, 60 Capsules, 60 Servings"
+        },
+        "max_muscle": {
+          "storeId": "max_muscle",
+          "storeName": "Max Muscle Elite",
+          "storeNameEn": "Max Muscle Elite",
+          "platform": "Shopify",
+          "available": true,
+          "inStock": false,
+          "price": 2000,
+          "originalPrice": null,
+          "url": "https://maxmuscleelite.com/products/lipo-6-hardcore-60serv-60caps-nutrex-research",
+          "image": "https://cdn.shopify.com/s/files/1/0887/2729/0162/files/nutrex-research-lipo-6-hardcore-60serv-60caps-850005755654.jpg?v=1791016595",
+          "titleInStore": "Lipo 6 Hardcore.-60Serv.-60Caps | Nutrex Research"
         }
       },
-      "lastUpdated": "2026-12-11T23:11:45.745Z",
+      "lastUpdated": "2026-12-13T06:20:19.885Z",
       "arabicSearchTerms": "حارق دهون حوارق تخسيس تنحيف سد شهية كارنتين ليبو 6 نيوتركس نوتركس نيوتريكس",
       "externalCheaper": false
     },
@@ -126965,7 +126749,7 @@
           "titleInStore": "Muscle Tech Creactor Creatine HCL, 120 Servings"
         }
       },
-      "lastUpdated": "2026-12-12T14:31:10.355Z",
+      "lastUpdated": "2026-12-13T06:20:31.399Z",
       "arabicSearchTerms": "كرياتين كراتين كريتين مونو مونوهايدريت مونوهيدرات ضخامة قوة عضلية ماسل تك ماسيل تك ماستك",
       "externalCheaper": false
     },
@@ -135122,7 +134906,7 @@
           "titleInStore": "Zoomad Labs Moonstruck Pre-Workout"
         }
       },
-      "lastUpdated": "2026-12-12T14:31:10.369Z",
+      "lastUpdated": "2026-12-13T06:20:31.409Z",
       "arabicSearchTerms": "بري وورك اوت بري ورك اوت طاقة بمب ضخ دم عروق تركيز",
       "externalCheaper": false
     },
@@ -148334,15 +148118,15 @@
           "storeNameEn": "Ox Muscle",
           "platform": "Shopify",
           "available": true,
-          "inStock": false,
+          "inStock": true,
           "price": 2200,
-          "originalPrice": null,
+          "originalPrice": 2350,
           "url": "https://oxmuscleeg.com/products/california-gold-nutrition-collagenup-41-servings",
           "image": "https://cdn.shopify.com/s/files/1/0665/3804/5525/files/477891b3-afe6-4a6b-a005-cda91b9da758.webp?v=1788451321",
           "titleInStore": "California Gold Nutrition CollagenUP, 206gm, 41 Servings"
         }
       },
-      "lastUpdated": "2026-11-10T19:46:03.568Z",
+      "lastUpdated": "2026-12-13T06:20:31.425Z",
       "arabicSearchTerms": "فيتامين فيتامينات ملتي فيتامين زنك ماغنيسيوم كولاجين مناعة",
       "externalCheaper": false
     },
@@ -156863,7 +156647,7 @@
           "titleInStore": "Centrum with Lutein 30 Tablets"
         }
       },
-      "lastUpdated": "2026-12-12T14:31:30.702Z",
+      "lastUpdated": "2026-12-13T06:20:50.971Z",
       "arabicSearchTerms": "سنترم مع لوتين 30 قرص ايطالي سنتروم لوتين، سعودي",
       "externalCheaper": false
     },
@@ -156899,7 +156683,7 @@
           "titleInStore": "Ginkgo Biloba 120 mg – 100 Capsules | Puritan's Pride"
         }
       },
-      "lastUpdated": "2026-12-12T14:31:30.703Z",
+      "lastUpdated": "2026-12-13T06:20:50.972Z",
       "arabicSearchTerms": "جينكو بيلوبا بيورتنز برايد 120 مجم 100 كبسولة",
       "externalCheaper": false
     },
@@ -156997,7 +156781,7 @@
           "titleInStore": "Vitamin E 1000 – 100 Softgels from Puritan's Pride"
         }
       },
-      "lastUpdated": "2026-12-12T14:31:38.215Z",
+      "lastUpdated": "2026-12-13T06:20:58.882Z",
       "arabicSearchTerms": "فيتامين هـ 1000 – 100 كبسولة من بيورتنز برايد فيتامينات ملتي زنك ماغنيسيوم كولاجين مناعة",
       "externalCheaper": false
     },
@@ -157082,7 +156866,7 @@
           "titleInStore": "Vitamin B12 – 500 mcg – 100 Tablets (Puritan’s Pride)"
         }
       },
-      "lastUpdated": "2026-12-12T14:31:30.699Z",
+      "lastUpdated": "2026-12-13T06:20:50.968Z",
       "arabicSearchTerms": "فيتامين بي 12-500 مجم بيورتنز برايد 100 قرص فيتامينات ملتي زنك ماغنيسيوم كولاجين مناعة ب12 500 مكجم – من بيوريتانز",
       "externalCheaper": false
     },
@@ -158908,7 +158692,7 @@
           "titleInStore": "Moov Fast Pain Relief Cream – 50g"
         }
       },
-      "lastUpdated": "2026-12-12T14:31:30.701Z",
+      "lastUpdated": "2026-12-13T06:20:50.970Z",
       "arabicSearchTerms": "كريم موف لتخفيف الألم السريع 50 جرام سبراي بسرعة",
       "externalCheaper": false
     },
@@ -165463,7 +165247,7 @@
           "titleInStore": "Euthyrox 100 mcg – 100 Tablets (German)"
         }
       },
-      "lastUpdated": "2026-12-12T14:31:30.712Z",
+      "lastUpdated": "2026-12-13T06:20:50.980Z",
       "arabicSearchTerms": "يوثيركس 50 مجم 100 قرص الماني",
       "externalCheaper": false
     },
@@ -165571,7 +165355,7 @@
           "titleInStore": "Eltroxin 50 mcg – 100 Tablets (Imported)"
         }
       },
-      "lastUpdated": "2026-12-12T14:31:30.713Z",
+      "lastUpdated": "2026-12-13T06:20:50.981Z",
       "arabicSearchTerms": "التروكسين 50 ميكروجرام – 100 قرص (مستورد) مستورد",
       "externalCheaper": false
     },
@@ -168981,7 +168765,7 @@
           "titleInStore": "Waterkind Sparkling Water (250ml Can)"
         }
       },
-      "lastUpdated": "2026-12-12T14:31:38.175Z",
+      "lastUpdated": "2026-12-13T06:20:58.861Z",
       "arabicSearchTerms": "",
       "externalCheaper": false
     },
@@ -169377,7 +169161,7 @@
           "titleInStore": "Natrol High Absorption Magnesium Glycinate"
         }
       },
-      "lastUpdated": "2026-12-12T14:31:38.210Z",
+      "lastUpdated": "2026-12-13T06:20:58.879Z",
       "arabicSearchTerms": "فيتامين فيتامينات ملتي فيتامين زنك ماغنيسيوم كولاجين مناعة",
       "externalCheaper": false
     },
@@ -169557,7 +169341,7 @@
           "titleInStore": "Nature's Way Alive! Zero Sugar Women's Gummy Multivitamin"
         }
       },
-      "lastUpdated": "2026-12-12T14:31:38.208Z",
+      "lastUpdated": "2026-12-13T06:20:58.878Z",
       "arabicSearchTerms": "فيتامين فيتامينات ملتي فيتامين زنك ماغنيسيوم كولاجين مناعة",
       "externalCheaper": false
     },
@@ -170083,7 +169867,7 @@
           "titleInStore": "MYVI My Energy Gummies"
         }
       },
-      "lastUpdated": "2026-12-12T14:31:38.185Z",
+      "lastUpdated": "2026-12-13T06:20:58.867Z",
       "arabicSearchTerms": "",
       "externalCheaper": false
     },
@@ -179089,7 +178873,7 @@
           "titleInStore": "Puritan's Pride Ginseng Complex"
         }
       },
-      "lastUpdated": "2026-12-12T14:31:38.216Z",
+      "lastUpdated": "2026-12-13T06:20:58.882Z",
       "arabicSearchTerms": "",
       "externalCheaper": false
     },
@@ -179696,7 +179480,7 @@
           "storeNameEn": "iFIT Egypt",
           "platform": "WooCommerce",
           "available": true,
-          "inStock": true,
+          "inStock": false,
           "price": 1650,
           "originalPrice": null,
           "url": "https://ifit-eg.com/product/now-probiotic-10-25-billion/",
@@ -179704,7 +179488,7 @@
           "titleInStore": "Now Probiotic-10 25 Billion"
         }
       },
-      "lastUpdated": "2026-12-07T14:59:11.993Z",
+      "lastUpdated": "2026-12-13T06:20:58.880Z",
       "arabicSearchTerms": "",
       "externalCheaper": false
     },
@@ -180344,7 +180128,7 @@
           "storeNameEn": "iFIT Egypt",
           "platform": "WooCommerce",
           "available": true,
-          "inStock": true,
+          "inStock": false,
           "price": 1100,
           "originalPrice": null,
           "url": "https://ifit-eg.com/product/big-ramy-labs-red-rex-creatine-5000mg-60-servings/",
@@ -180352,7 +180136,7 @@
           "titleInStore": "Big Ramy Labs Red Rex Creatine 5000Mg 60 Servings"
         }
       },
-      "lastUpdated": "2026-12-12T14:31:38.215Z",
+      "lastUpdated": "2026-12-13T06:20:58.882Z",
       "arabicSearchTerms": "كرياتين كراتين كريتين مونو مونوهايدريت مونوهيدرات ضخامة قوة عضلية بيج رامي ريد ريكس",
       "externalCheaper": false
     },
@@ -184852,7 +184636,7 @@
           "titleInStore": "MyProtein Stainless Steel Metal Shaker 750ml"
         }
       },
-      "lastUpdated": "2026-12-12T14:31:39.020Z",
+      "lastUpdated": "2026-12-13T06:20:59.786Z",
       "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين",
       "externalCheaper": false
     },
@@ -190977,7 +190761,7 @@
           "titleInStore": "QUEST PEANUT BUTTER CHOCOLATE CHIP PROTEIN COOKIE (60g)"
         }
       },
-      "lastUpdated": "2026-12-12T14:31:39.007Z",
+      "lastUpdated": "2026-12-13T06:20:59.780Z",
       "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين",
       "externalCheaper": false
     },
@@ -202492,7 +202276,7 @@
           "storeNameEn": "Zero Fat Supplements",
           "platform": "Shopify",
           "available": true,
-          "inStock": true,
+          "inStock": false,
           "price": 2590,
           "originalPrice": null,
           "url": "https://zerofatsupplements.com/products/عرض-ضخامة-عضلية-صافية-مكون-من-بروتين-ايزوليت-نوفوجين-1-كجم-2-جيلي-عالي-البروتين-بدون-سكر-شداد",
@@ -202500,7 +202284,7 @@
           "titleInStore": "عرض ضخامة عضلية صافية مكون من - بروتين ايزوليت نوفوجين 1 كجم - 2 جيلي عالي البروتين بدون سكر - شداد"
         }
       },
-      "lastUpdated": "2026-11-10T19:46:34.711Z",
+      "lastUpdated": "2026-12-13T06:21:00.472Z",
       "arabicSearchTerms": "ايزو ايزوليت أيزو معزول سريع الامتصاص صفر سكر صفر فات",
       "externalCheaper": false
     },
@@ -202860,7 +202644,7 @@
           "titleInStore": "CLA + CARNITINE - لتحويل الدهون الي طاقة - 50 جرعة"
         }
       },
-      "lastUpdated": "2026-12-12T14:31:39.536Z",
+      "lastUpdated": "2026-12-13T06:21:00.473Z",
       "arabicSearchTerms": "بري وورك اوت بري ورك اوت طاقة بمب ضخ دم عروق تركيز حارق دهون حوارق تخسيس تنحيف سد شهية كارنتين ليبو 6 ملح هيمالايا ملح الهيمالايا ملح وردي هيمالايا",
       "externalCheaper": false
     },
@@ -203428,7 +203212,7 @@
           "storeNameEn": "Zero Fat Supplements",
           "platform": "Shopify",
           "available": true,
-          "inStock": true,
+          "inStock": false,
           "price": 150,
           "originalPrice": null,
           "url": "https://zerofatsupplements.com/products/شداد-اوزان-زيرو-فات",
@@ -203436,7 +203220,7 @@
           "titleInStore": "شداد اوزان زيرو فات"
         }
       },
-      "lastUpdated": "2026-11-10T19:46:34.712Z",
+      "lastUpdated": "2026-12-13T06:21:00.472Z",
       "arabicSearchTerms": "",
       "externalCheaper": false
     },
@@ -204624,7 +204408,7 @@
           "titleInStore": "حبل قفز رياضي"
         }
       },
-      "lastUpdated": "2026-12-12T14:31:39.534Z",
+      "lastUpdated": "2026-12-13T06:21:00.472Z",
       "arabicSearchTerms": "",
       "externalCheaper": false
     },
@@ -206560,7 +206344,7 @@
           "storeNameEn": "Zero Fat Supplements",
           "platform": "Shopify",
           "available": true,
-          "inStock": true,
+          "inStock": false,
           "price": 2040,
           "originalPrice": 2350,
           "url": "https://zerofatsupplements.com/products/بوكس-الضخامة-العضلية-معمول-ليك-لو-جسمك-سريع-الحرق-بدون-شوفان",
@@ -206568,7 +206352,7 @@
           "titleInStore": "بوكس الضخامة العضلية - معمول ليك لو جسمك سريع الحرق"
         }
       },
-      "lastUpdated": "2026-12-06T21:45:28.498Z",
+      "lastUpdated": "2026-12-13T06:21:00.472Z",
       "arabicSearchTerms": "",
       "externalCheaper": false
     },
@@ -207036,7 +206820,7 @@
           "titleInStore": "بروتين ايزوليت ماصل ادد - خالي من اللاكتوز - 30 جرعة - وزن 1 كيلو"
         }
       },
-      "lastUpdated": "2026-12-12T14:31:39.534Z",
+      "lastUpdated": "2026-12-13T06:21:00.472Z",
       "arabicSearchTerms": "ايزو ايزوليت أيزو معزول سريع الامتصاص صفر سكر صفر فات",
       "externalCheaper": false
     },
@@ -209700,7 +209484,7 @@
           "titleInStore": "Nutrex ISOFIT Protein Powder | Premium Whey Isolate | 30 Servings"
         }
       },
-      "lastUpdated": "2026-12-12T14:31:45.054Z",
+      "lastUpdated": "2026-12-13T06:21:07.502Z",
       "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين ايزو ايزوليت أيزو معزول سريع الامتصاص صفر سكر صفر فات نيوتركس نوتركس نيوتريكس",
       "externalCheaper": false
     },
@@ -209880,7 +209664,7 @@
           "titleInStore": "Now B-50 Nervous System Support , 100 Veg Capsules"
         }
       },
-      "lastUpdated": "2026-12-12T14:31:03.693Z",
+      "lastUpdated": "2026-12-13T06:20:25.134Z",
       "arabicSearchTerms": "",
       "externalCheaper": false
     },
@@ -210636,7 +210420,7 @@
           "titleInStore": "XPEL Diuretic With 75mg Caffeine MHP , 80 Capsules"
         }
       },
-      "lastUpdated": "2026-12-12T14:31:03.696Z",
+      "lastUpdated": "2026-12-13T06:20:25.135Z",
       "arabicSearchTerms": "",
       "externalCheaper": false
     },
@@ -216088,7 +215872,7 @@
           "titleInStore": "Moroccan Soap by Moroccan Oil 250 ml (نسخ)"
         }
       },
-      "lastUpdated": "2026-12-12T14:31:30.680Z",
+      "lastUpdated": "2026-12-13T06:20:50.949Z",
       "arabicSearchTerms": "الصابون المغربي من موروكان أويل 250 مل",
       "externalCheaper": false
     },
@@ -216556,7 +216340,7 @@
           "titleInStore": "Nicorette 4 mg – 105 Fruit-Flavored Chewing Gums"
         }
       },
-      "lastUpdated": "2026-12-12T14:31:30.687Z",
+      "lastUpdated": "2026-12-13T06:20:50.955Z",
       "arabicSearchTerms": "نيكوريت 4 ملغ – 105 لبانة بنكهة الفواكه مللي بالنعناع",
       "externalCheaper": false
     },
@@ -217996,7 +217780,7 @@
           "titleInStore": "Mass Maker Protein 2.6 kg – Chocolate Flavor"
         }
       },
-      "lastUpdated": "2026-12-12T14:31:30.692Z",
+      "lastUpdated": "2026-12-13T06:20:50.960Z",
       "arabicSearchTerms": "ماس ميكر بروتين 2.6 كيلو – نكهة الفراولة واي مصل اللبن بودر عضلات صافية وي جينر تضخيم زيادة وزن كالوري عالي ضخامة الشوكولاتة الفانيليا",
       "externalCheaper": false
     },
@@ -219220,7 +219004,7 @@
           "titleInStore": "Whey Protein Isolate Limitless – 30 Servings – Creamy Chocolate"
         }
       },
-      "lastUpdated": "2026-12-12T14:31:30.698Z",
+      "lastUpdated": "2026-12-13T06:20:50.965Z",
       "arabicSearchTerms": "واي بروتين ايزوليت ليمت ليس 30 جرعة فانليا مصل اللبن بودر عضلات صافية وي ايزو أيزو معزول سريع الامتصاص صفر سكر فات كريمي شوكليت",
       "externalCheaper": false
     },
@@ -220770,42 +220554,6 @@
       },
       "lastUpdated": "2026-11-19T22:04:48.020Z",
       "arabicSearchTerms": "سي فور سيفور طاقة مشروب طاقة بمب باور قبل التمرين فيتامين فيتامينات ملتي فيتامين زنك ماغنيسيوم كولاجين مناعة",
-      "externalCheaper": false
-    },
-    {
-      "id": "power_fit_novogen_pharma_whey_protein_isolate_1kg_",
-      "title": "Novogen Pharma Whey Protein Isolate 1kg – 26g Protein Lean Muscle & Recovery Formula (30 Servings, Gluten Free)",
-      "brand": "Novogen Pharma",
-      "weight": "1KG",
-      "size": "1kg",
-      "form": "powder",
-      "category": "Isolate (معزول)",
-      "image": "https://cdn.shopify.com/s/files/1/0632/8215/1478/files/NewTemplate_87_b2fde29a-44d8-49aa-8a1f-05ba9b94a582.jpg?v=1772292349",
-      "lowestPrice": 1900,
-      "cheapestStore": "Power Fit",
-      "lowestCorePrice": 1900,
-      "cheapestCoreStore": "Power Fit",
-      "highestPrice": 1900,
-      "maxSavings": 0,
-      "isExclusive": true,
-      "availableCount": 1,
-      "storeBreakdown": {
-        "power_fit": {
-          "storeId": "power_fit",
-          "storeName": "Power Fit",
-          "storeNameEn": "Power Fit",
-          "platform": "Shopify",
-          "available": true,
-          "inStock": false,
-          "price": 1900,
-          "originalPrice": 2000,
-          "url": "https://powerfitsupplements.com/products/novogen-pharma-whey-protein-isolate-1kg-26g-protein-lean-muscle-recovery-formula-30-servings-gluten-free",
-          "image": "https://cdn.shopify.com/s/files/1/0632/8215/1478/files/NewTemplate_87_b2fde29a-44d8-49aa-8a1f-05ba9b94a582.jpg?v=1772292349",
-          "titleInStore": "Novogen Pharma Whey Protein Isolate 1kg – 26g Protein Lean Muscle & Recovery Formula (30 Servings, Gluten Free)"
-        }
-      },
-      "lastUpdated": "2026-12-08T04:54:52.300Z",
-      "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين ايزو ايزوليت أيزو معزول سريع الامتصاص صفر سكر صفر فات",
       "externalCheaper": false
     },
     {
@@ -223066,7 +222814,7 @@
           "available": true,
           "inStock": true,
           "price": 6000,
-          "originalPrice": null,
+          "originalPrice": 6300,
           "url": "https://powerfitsupplements.com/products/optimum-nutrition-serious-mass-high-calorie-weight-gainer-for-serious-muscle-gains",
           "image": "https://cdn.shopify.com/s/files/1/0632/8215/1478/files/IMG_0344.jpg?v=1770845861",
           "titleInStore": "Optimum Nutrition Serious Mass 5.44kg (16 Servings) | High-Calorie Mass Gainer for Muscle & Strength"
@@ -230518,42 +230266,6 @@
       "externalCheaper": false
     },
     {
-      "id": "gofit_egypt_rule1_glutamine_75_serv_unflavored_375_g",
-      "title": "Rule1 Glutamine 75 Serv Unflavored, 375 Gram",
-      "brand": "ماركة معتمدة",
-      "weight": "375G",
-      "size": "375g",
-      "form": "powder",
-      "category": "Amino & BCAA",
-      "image": "https://gofit-eg.com/wp-content/uploads/2026/02/Rule-1-Glutamin.png",
-      "lowestPrice": 600,
-      "cheapestStore": "GoFit Egypt",
-      "lowestCorePrice": 600,
-      "cheapestCoreStore": "GoFit Egypt",
-      "highestPrice": 600,
-      "maxSavings": 0,
-      "isExclusive": true,
-      "availableCount": 1,
-      "storeBreakdown": {
-        "gofit_egypt": {
-          "storeId": "gofit_egypt",
-          "storeName": "GoFit Egypt",
-          "storeNameEn": "GoFit Egypt",
-          "platform": "WooCommerce",
-          "available": true,
-          "inStock": true,
-          "price": 600,
-          "originalPrice": 1500,
-          "url": "https://gofit-eg.com/product/rule1-glutamine-75-serv-unflavored-375-gram/",
-          "image": "https://gofit-eg.com/wp-content/uploads/2026/02/Rule-1-Glutamin.png",
-          "titleInStore": "Rule1 Glutamine 75 Serv Unflavored, 375 Gram"
-        }
-      },
-      "lastUpdated": "2026-12-08T18:02:17.670Z",
-      "arabicSearchTerms": "امينو بي سي ايه احماض امينية استشفاء عضلي ريكفري جلوتامين",
-      "externalCheaper": false
-    },
-    {
       "id": "mf_supplement_muscle_add_cream_of_rice_900g_30_serving",
       "title": "Muscle Add, Cream Of Rice, 900g, 30 Servings",
       "brand": "Muscle Add",
@@ -234442,127 +234154,6 @@
       "externalCheaper": false
     },
     {
-      "id": "max_muscle_mass_tech_extreme_2000._5serv._2.72kg_mu",
-      "title": "Mass Tech Extreme 2000.-5Serv.-2.72Kg | MuscleTech",
-      "brand": "MuscleTech",
-      "weight": "2.72KG",
-      "size": "2.72kg",
-      "form": "powder",
-      "category": "Mass Gainer",
-      "image": "https://cdn.shopify.com/s/files/1/0887/2729/0162/files/muscletech-mass-tech-extreme-2000-5serv-2-72kg-triple-chocolate-brownie-631656716962.jpg?v=1791016591",
-      "lowestPrice": 2600,
-      "cheapestStore": "The Coach",
-      "lowestCorePrice": 2600,
-      "cheapestCoreStore": "The Coach",
-      "highestPrice": 2950,
-      "maxSavings": 350,
-      "isExclusive": false,
-      "availableCount": 2,
-      "storeBreakdown": {
-        "max_muscle": {
-          "storeId": "max_muscle",
-          "storeName": "Max Muscle Elite",
-          "storeNameEn": "Max Muscle Elite",
-          "platform": "Shopify",
-          "available": true,
-          "inStock": true,
-          "price": 2950,
-          "originalPrice": null,
-          "url": "https://maxmuscleelite.com/products/mass-tech-extreme-2000-5serv-2-72kg-muscletech",
-          "image": "https://cdn.shopify.com/s/files/1/0887/2729/0162/files/muscletech-mass-tech-extreme-2000-5serv-2-72kg-triple-chocolate-brownie-631656716962.jpg?v=1791016591",
-          "titleInStore": "Mass Tech Extreme 2000.-5Serv.-2.72Kg | MuscleTech"
-        },
-        "the_coach": {
-          "storeId": "the_coach",
-          "storeName": "The Coach",
-          "storeNameEn": "The Coach",
-          "platform": "Shopify",
-          "available": true,
-          "inStock": true,
-          "price": 2600,
-          "originalPrice": null,
-          "url": "https://www.thecoachsupp.com/products/muscletech-mass-tech-extreme-2000-2-72kg",
-          "image": "https://cdn.shopify.com/s/files/1/0997/6024/2978/files/MuscletechMassTechExtreme2000WeightGainer2.72kg-12Serv-TripleChocolateBrownie.png?v=1778023719",
-          "titleInStore": "MuscleTech Mass Tech Extreme 2000 2.72kg"
-        }
-      },
-      "lastUpdated": "2026-12-12T14:31:00.072Z",
-      "arabicSearchTerms": "ماس ماس جينر جينر تضخيم زيادة وزن كالوري عالي ضخامة ماسل تك ماسيل تك ماستك",
-      "externalCheaper": false
-    },
-    {
-      "id": "max_muscle_protein_isolate_hyper_trophy_blend._30se_3",
-      "title": "Protein Isolate Hyper Trophy Blend.-30Serv.-908G | Marvelous Nutrition",
-      "brand": "Marvelous Nutrition",
-      "weight": "908G",
-      "size": "908g",
-      "form": "powder",
-      "category": "Isolate (معزول)",
-      "image": "https://cdn.shopify.com/s/files/1/0887/2729/0162/files/marvelous-nutrition-hyper-trophy-protein-isolate-blend-30serv-908g-cookies-cream-0634240078408.jpg?v=1791055653",
-      "lowestPrice": 2100,
-      "cheapestStore": "Max Muscle Elite",
-      "lowestCorePrice": 2100,
-      "cheapestCoreStore": "Max Muscle Elite",
-      "highestPrice": 2100,
-      "maxSavings": 0,
-      "isExclusive": true,
-      "availableCount": 1,
-      "storeBreakdown": {
-        "max_muscle": {
-          "storeId": "max_muscle",
-          "storeName": "Max Muscle Elite",
-          "storeNameEn": "Max Muscle Elite",
-          "platform": "Shopify",
-          "available": true,
-          "inStock": false,
-          "price": 2100,
-          "originalPrice": null,
-          "url": "https://maxmuscleelite.com/products/protein-isolate-hyper-trophy-blend-30serv-908g-marvelous-nutrition",
-          "image": "https://cdn.shopify.com/s/files/1/0887/2729/0162/files/marvelous-nutrition-hyper-trophy-protein-isolate-blend-30serv-908g-cookies-cream-0634240078408.jpg?v=1791055653",
-          "titleInStore": "Protein Isolate Hyper Trophy Blend.-30Serv.-908G | Marvelous Nutrition"
-        }
-      },
-      "lastUpdated": "2026-12-12T14:30:57.712Z",
-      "arabicSearchTerms": "ايزو ايزوليت أيزو معزول سريع الامتصاص صفر سكر صفر فات",
-      "externalCheaper": false
-    },
-    {
-      "id": "max_muscle_big_extreme_weight_gainer._30serv._3kg_m_2",
-      "title": "Big Extreme Weight Gainer.-30Serv.-3Kg | Marvelous Nutrition",
-      "brand": "Marvelous Nutrition",
-      "weight": "3KG",
-      "size": "3kg",
-      "form": "powder",
-      "category": "Mass Gainer",
-      "image": "https://cdn.shopify.com/s/files/1/0887/2729/0162/files/marvelous-nutrition-big-extreme-weight-gainer-30serv-3kg-chocolate-634240078378.jpg?v=1791055652",
-      "lowestPrice": 2500,
-      "cheapestStore": "Max Muscle Elite",
-      "lowestCorePrice": 2500,
-      "cheapestCoreStore": "Max Muscle Elite",
-      "highestPrice": 2500,
-      "maxSavings": 0,
-      "isExclusive": true,
-      "availableCount": 1,
-      "storeBreakdown": {
-        "max_muscle": {
-          "storeId": "max_muscle",
-          "storeName": "Max Muscle Elite",
-          "storeNameEn": "Max Muscle Elite",
-          "platform": "Shopify",
-          "available": true,
-          "inStock": true,
-          "price": 2500,
-          "originalPrice": null,
-          "url": "https://maxmuscleelite.com/products/big-extreme-weight-gainer-30serv-3kg-marvelous-nutrition",
-          "image": "https://cdn.shopify.com/s/files/1/0887/2729/0162/files/marvelous-nutrition-big-extreme-weight-gainer-30serv-3kg-chocolate-634240078378.jpg?v=1791055652",
-          "titleInStore": "Big Extreme Weight Gainer.-30Serv.-3Kg | Marvelous Nutrition"
-        }
-      },
-      "lastUpdated": "2026-12-12T14:30:57.714Z",
-      "arabicSearchTerms": "ماس ماس جينر جينر تضخيم زيادة وزن كالوري عالي ضخامة",
-      "externalCheaper": false
-    },
-    {
       "id": "max_muscle_eaa_creatine_hcl._30serv._429g_big_ramy_",
       "title": "EAA + Creatine HCL.-30Serv.-429G | Big Ramy Labs",
       "brand": "Big Ramy Labs",
@@ -234596,942 +234187,6 @@
       },
       "lastUpdated": "2026-12-12T14:30:57.730Z",
       "arabicSearchTerms": "كرياتين كراتين كريتين مونو مونوهايدريت مونوهيدرات ضخامة قوة عضلية بيج رامي ريد ريكس",
-      "externalCheaper": false
-    },
-    {
-      "id": "power_fit_marvelous_isolate_lean_a.f_2kg_80_servin",
-      "title": "Marvelous Isolate Lean A.F 2kg (80 Servings) | Ultra-Lean Whey Isolate for Muscle Growth & Fat Loss|In Power Fit Supplements Egypt",
-      "brand": "Marvelous Nutrition",
-      "weight": "2KG",
-      "size": "2kg",
-      "form": "powder",
-      "category": "Isolate (معزول)",
-      "image": "https://cdn.shopify.com/s/files/1/0632/8215/1478/files/New_Template_33_13a7898d-af56-4070-aa4a-c666f642b16e.jpg?v=1770832470",
-      "lowestPrice": 4800,
-      "cheapestStore": "Power Fit",
-      "lowestCorePrice": 4800,
-      "cheapestCoreStore": "Power Fit",
-      "highestPrice": 4800,
-      "maxSavings": 0,
-      "isExclusive": true,
-      "availableCount": 1,
-      "storeBreakdown": {
-        "power_fit": {
-          "storeId": "power_fit",
-          "storeName": "Power Fit",
-          "storeNameEn": "Power Fit",
-          "platform": "Shopify",
-          "available": true,
-          "inStock": true,
-          "price": 4800,
-          "originalPrice": 5500,
-          "url": "https://powerfitsupplements.com/products/marvelous-lean-a-f-protein-is-a-premium-protein-supplement-designed-to-support-lean-muscle-growth",
-          "image": "https://cdn.shopify.com/s/files/1/0632/8215/1478/files/New_Template_33_13a7898d-af56-4070-aa4a-c666f642b16e.jpg?v=1770832470",
-          "titleInStore": "Marvelous Isolate Lean A.F 2kg (80 Servings) | Ultra-Lean Whey Isolate for Muscle Growth & Fat Loss|In Power Fit Supplements Egypt"
-        }
-      },
-      "lastUpdated": "2026-12-12T14:30:59.624Z",
-      "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين ايزو ايزوليت أيزو معزول سريع الامتصاص صفر سكر صفر فات",
-      "externalCheaper": false
-    },
-    {
-      "id": "power_fit_bad_ass_mass_gainer_7kg_high_calorie_mus",
-      "title": "BAD ASS Mass Gainer – 7kg High Calorie Muscle Mass Builder (70 Servings) | Egypt",
-      "brand": "ماركة معتمدة",
-      "weight": "7KG",
-      "size": "7kg",
-      "form": "powder",
-      "category": "Mass Gainer",
-      "image": "https://cdn.shopify.com/s/files/1/0632/8215/1478/files/MAG_2.jpg?v=1776013587",
-      "lowestPrice": 4500,
-      "cheapestStore": "Power Fit",
-      "lowestCorePrice": 4500,
-      "cheapestCoreStore": "Power Fit",
-      "highestPrice": 4500,
-      "maxSavings": 0,
-      "isExclusive": true,
-      "availableCount": 1,
-      "storeBreakdown": {
-        "power_fit": {
-          "storeId": "power_fit",
-          "storeName": "Power Fit",
-          "storeNameEn": "Power Fit",
-          "platform": "Shopify",
-          "available": true,
-          "inStock": true,
-          "price": 4500,
-          "originalPrice": 4700,
-          "url": "https://powerfitsupplements.com/products/bad-ass-mass-gainer-7kg-high-calorie-muscle-mass-builder-70-servings-egypt",
-          "image": "https://cdn.shopify.com/s/files/1/0632/8215/1478/files/MAG_2.jpg?v=1776013587",
-          "titleInStore": "BAD ASS Mass Gainer – 7kg High Calorie Muscle Mass Builder (70 Servings) | Egypt"
-        }
-      },
-      "lastUpdated": "2026-12-12T14:30:59.631Z",
-      "arabicSearchTerms": "ماس ماس جينر جينر تضخيم زيادة وزن كالوري عالي ضخامة",
-      "externalCheaper": false
-    },
-    {
-      "id": "power_fit_yava_labs_pure_iso_whey_2kg_66_servings_",
-      "title": "Yava Labs Pure Iso Whey 2kg (66 Servings) | Ultra-Pure Whey Isolate for Lean Muscle & Fast Recovery |In Power Fit Supplements Egypt",
-      "brand": "Yava Labs",
-      "weight": "2KG",
-      "size": "2kg",
-      "form": "powder",
-      "category": "Isolate (معزول)",
-      "image": "https://cdn.shopify.com/s/files/1/0632/8215/1478/files/st_7.jpg?v=1770660596",
-      "lowestPrice": 5250,
-      "cheapestStore": "Power Fit",
-      "lowestCorePrice": 5250,
-      "cheapestCoreStore": "Power Fit",
-      "highestPrice": 5250,
-      "maxSavings": 0,
-      "isExclusive": true,
-      "availableCount": 1,
-      "storeBreakdown": {
-        "power_fit": {
-          "storeId": "power_fit",
-          "storeName": "Power Fit",
-          "storeNameEn": "Power Fit",
-          "platform": "Shopify",
-          "available": true,
-          "inStock": true,
-          "price": 5250,
-          "originalPrice": 5500,
-          "url": "https://powerfitsupplements.com/products/yava-labs-pure-iso-whey-is-a-premium-whey-protein-isolate-supplement-designed-to-support-muscle-growth",
-          "image": "https://cdn.shopify.com/s/files/1/0632/8215/1478/files/st_7.jpg?v=1770660596",
-          "titleInStore": "Yava Labs Pure Iso Whey 2kg (66 Servings) | Ultra-Pure Whey Isolate for Lean Muscle & Fast Recovery |In Power Fit Supplements Egypt"
-        }
-      },
-      "lastUpdated": "2026-12-12T14:30:59.641Z",
-      "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين ايزو ايزوليت أيزو معزول سريع الامتصاص صفر سكر صفر فات",
-      "externalCheaper": false
-    },
-    {
-      "id": "the_coach_dy_whey_protein_shadowhey_isolate_2kg_66",
-      "title": "DY Whey Protein Shadowhey ISOLATE 2kg 66 Servings",
-      "brand": "DY Nutrition",
-      "weight": "2KG",
-      "size": "2kg",
-      "form": "powder",
-      "category": "Isolate (معزول)",
-      "image": "https://cdn.shopify.com/s/files/1/0997/6024/2978/files/Shadowhey_Isolate_Cookies_and_Cream.png?v=1777476037",
-      "lowestPrice": 5400,
-      "cheapestStore": "The Coach",
-      "lowestCorePrice": 5400,
-      "cheapestCoreStore": "The Coach",
-      "highestPrice": 5400,
-      "maxSavings": 0,
-      "isExclusive": true,
-      "availableCount": 1,
-      "storeBreakdown": {
-        "the_coach": {
-          "storeId": "the_coach",
-          "storeName": "The Coach",
-          "storeNameEn": "The Coach",
-          "platform": "Shopify",
-          "available": true,
-          "inStock": true,
-          "price": 5400,
-          "originalPrice": 6200,
-          "url": "https://www.thecoachsupp.com/products/dy-whey-protein-shadowhey-isolate-2kg-66-servings",
-          "image": "https://cdn.shopify.com/s/files/1/0997/6024/2978/files/Shadowhey_Isolate_Cookies_and_Cream.png?v=1777476037",
-          "titleInStore": "DY Whey Protein Shadowhey ISOLATE 2kg 66 Servings"
-        }
-      },
-      "lastUpdated": "2026-12-12T14:31:00.067Z",
-      "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين ايزو ايزوليت أيزو معزول سريع الامتصاص صفر سكر صفر فات",
-      "externalCheaper": false
-    },
-    {
-      "id": "the_coach_marvelous_muscles_lean_af_2kg",
-      "title": "Marvelous Muscles Lean AF 2kg",
-      "brand": "Marvelous Nutrition",
-      "weight": "2KG",
-      "size": "2kg",
-      "form": "powder",
-      "category": "مكملات غذائية متنوعة",
-      "image": "https://cdn.shopify.com/s/files/1/0997/6024/2978/files/MarvelousLEANAFprotein.png?v=1778079153",
-      "lowestPrice": 4600,
-      "cheapestStore": "The Coach",
-      "lowestCorePrice": 4600,
-      "cheapestCoreStore": "The Coach",
-      "highestPrice": 4600,
-      "maxSavings": 0,
-      "isExclusive": true,
-      "availableCount": 1,
-      "storeBreakdown": {
-        "the_coach": {
-          "storeId": "the_coach",
-          "storeName": "The Coach",
-          "storeNameEn": "The Coach",
-          "platform": "Shopify",
-          "available": true,
-          "inStock": true,
-          "price": 4600,
-          "originalPrice": 5350,
-          "url": "https://www.thecoachsupp.com/products/marvelous-muscles-lean-af-2kg",
-          "image": "https://cdn.shopify.com/s/files/1/0997/6024/2978/files/MarvelousLEANAFprotein.png?v=1778079153",
-          "titleInStore": "Marvelous Muscles Lean AF 2kg"
-        }
-      },
-      "lastUpdated": "2026-12-12T14:31:00.113Z",
-      "arabicSearchTerms": "",
-      "externalCheaper": false
-    },
-    {
-      "id": "power_store_azgard_nutrition_100_whey_high_quality_c",
-      "title": "Azgard Nutrition 100% Whey High Quality CFM Whey Protein-65Serv.-2270G",
-      "brand": "Azgard Nutrition",
-      "weight": "2.27KG",
-      "size": "2.27kg",
-      "form": "powder",
-      "category": "Whey Protein",
-      "image": "https://cdn.shopify.com/s/files/1/0651/2515/4867/files/Azgard-whey-banana-split.jpg?v=1748549917",
-      "lowestPrice": 4500,
-      "cheapestStore": "Power Store",
-      "lowestCorePrice": 4500,
-      "cheapestCoreStore": "Power Store",
-      "highestPrice": 4500,
-      "maxSavings": 0,
-      "isExclusive": true,
-      "availableCount": 1,
-      "storeBreakdown": {
-        "power_store": {
-          "storeId": "power_store",
-          "storeName": "Power Store",
-          "storeNameEn": "Power Store",
-          "platform": "Shopify",
-          "available": true,
-          "inStock": true,
-          "price": 4500,
-          "originalPrice": null,
-          "url": "https://powerstore-eg.com/products/azgard-nutrition-100-whey-high-quality-cfm-whey-protein-65serv-2270g",
-          "image": "https://cdn.shopify.com/s/files/1/0651/2515/4867/files/Azgard-whey-banana-split.jpg?v=1748549917",
-          "titleInStore": "Azgard Nutrition 100% Whey High Quality CFM Whey Protein-65Serv.-2270G"
-        }
-      },
-      "lastUpdated": "2026-12-12T14:31:00.425Z",
-      "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين",
-      "externalCheaper": false
-    },
-    {
-      "id": "power_store_dymatize_iso100_76serv._2.3kg",
-      "title": "Dymatize ISO100-76Serv.-2.3KG-",
-      "brand": "Dymatize",
-      "weight": "2.27KG",
-      "size": "2.27kg",
-      "form": "powder",
-      "category": "مكملات غذائية متنوعة",
-      "image": "https://cdn.shopify.com/s/files/1/0651/2515/4867/files/Dymatize-ISO100-Hydrolyzed-Whey-Protein-2.3-kg-Strawberry.png?v=1793797923",
-      "lowestPrice": 6500,
-      "cheapestStore": "Power Store",
-      "lowestCorePrice": 6500,
-      "cheapestCoreStore": "Power Store",
-      "highestPrice": 6500,
-      "maxSavings": 0,
-      "isExclusive": true,
-      "availableCount": 1,
-      "storeBreakdown": {
-        "power_store": {
-          "storeId": "power_store",
-          "storeName": "Power Store",
-          "storeNameEn": "Power Store",
-          "platform": "Shopify",
-          "available": true,
-          "inStock": true,
-          "price": 6500,
-          "originalPrice": null,
-          "url": "https://powerstore-eg.com/products/dymatize-iso100-hydrolyzed-whey-2-3kg-cookies-and-cream",
-          "image": "https://cdn.shopify.com/s/files/1/0651/2515/4867/files/Dymatize-ISO100-Hydrolyzed-Whey-Protein-2.3-kg-Strawberry.png?v=1793797923",
-          "titleInStore": "Dymatize ISO100-76Serv.-2.3KG-"
-        }
-      },
-      "lastUpdated": "2026-12-12T14:31:00.429Z",
-      "arabicSearchTerms": "ديماتايز دايماتايز",
-      "externalCheaper": false
-    },
-    {
-      "id": "power_store_marvelous_nutrition_bulk_whey_protein_is_3",
-      "title": "Marvelous Nutrition Bulk Whey Protein Isolate.-67Serv.-2KG",
-      "brand": "Marvelous Nutrition",
-      "weight": "2KG",
-      "size": "2kg",
-      "form": "powder",
-      "category": "Isolate (معزول)",
-      "image": "https://cdn.shopify.com/s/files/1/0651/2515/4867/files/09711dd1-4438-45bd-8de4-2054a1013347.png?v=1795018738",
-      "lowestPrice": 4000,
-      "cheapestStore": "Power Store",
-      "lowestCorePrice": 4000,
-      "cheapestCoreStore": "Power Store",
-      "highestPrice": 4000,
-      "maxSavings": 0,
-      "isExclusive": true,
-      "availableCount": 1,
-      "storeBreakdown": {
-        "power_store": {
-          "storeId": "power_store",
-          "storeName": "Power Store",
-          "storeNameEn": "Power Store",
-          "platform": "Shopify",
-          "available": true,
-          "inStock": true,
-          "price": 4000,
-          "originalPrice": 4200,
-          "url": "https://powerstore-eg.com/products/marvelous-nutrition-bulk-whey-isolate-2kg",
-          "image": "https://cdn.shopify.com/s/files/1/0651/2515/4867/files/09711dd1-4438-45bd-8de4-2054a1013347.png?v=1795018738",
-          "titleInStore": "Marvelous Nutrition Bulk Whey Protein Isolate.-67Serv.-2KG"
-        }
-      },
-      "lastUpdated": "2026-12-12T14:31:00.438Z",
-      "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين ايزو ايزوليت أيزو معزول سريع الامتصاص صفر سكر صفر فات",
-      "externalCheaper": false
-    },
-    {
-      "id": "power_store_yava_labs_pure_iso_whey_protein._66serv._3",
-      "title": "Yava Labs Pure iso Whey Protein.-66Serv.-2kg",
-      "brand": "Yava Labs",
-      "weight": "2KG",
-      "size": "2kg",
-      "form": "powder",
-      "category": "Whey Protein",
-      "image": "https://cdn.shopify.com/s/files/1/0651/2515/4867/files/yava_pure_iso_cookies_01.png?v=1748549173",
-      "lowestPrice": 4600,
-      "cheapestStore": "Power Store",
-      "lowestCorePrice": 4600,
-      "cheapestCoreStore": "Power Store",
-      "highestPrice": 4600,
-      "maxSavings": 0,
-      "isExclusive": true,
-      "availableCount": 1,
-      "storeBreakdown": {
-        "power_store": {
-          "storeId": "power_store",
-          "storeName": "Power Store",
-          "storeNameEn": "Power Store",
-          "platform": "Shopify",
-          "available": true,
-          "inStock": true,
-          "price": 4600,
-          "originalPrice": 5250,
-          "url": "https://powerstore-eg.com/products/yava-labs-pure-iso-whey-protein-66serv-2kg",
-          "image": "https://cdn.shopify.com/s/files/1/0651/2515/4867/files/yava_pure_iso_cookies_01.png?v=1748549173",
-          "titleInStore": "Yava Labs Pure iso Whey Protein.-66Serv.-2kg"
-        }
-      },
-      "lastUpdated": "2026-12-12T14:31:00.444Z",
-      "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين",
-      "externalCheaper": false
-    },
-    {
-      "id": "ox_muscle_azgard_nutrition_hulk_mass_extreme_8.1kg_2",
-      "title": "Azgard Nutrition Hulk Mass Extreme 8.1kg - 54 servings",
-      "brand": "Azgard Nutrition",
-      "weight": "8.1KG",
-      "size": "8.1kg",
-      "form": "powder",
-      "category": "Mass Gainer",
-      "image": "https://cdn.shopify.com/s/files/1/0665/3804/5525/files/6b57c5fa-317c-4f0e-8ff6-6cd1187ac589.webp?v=1788452096",
-      "lowestPrice": 4800,
-      "cheapestStore": "Ox Muscle",
-      "lowestCorePrice": 4800,
-      "cheapestCoreStore": "Ox Muscle",
-      "highestPrice": 4800,
-      "maxSavings": 0,
-      "isExclusive": true,
-      "availableCount": 1,
-      "storeBreakdown": {
-        "ox_muscle": {
-          "storeId": "ox_muscle",
-          "storeName": "Ox Muscle",
-          "storeNameEn": "Ox Muscle",
-          "platform": "Shopify",
-          "available": true,
-          "inStock": false,
-          "price": 4800,
-          "originalPrice": null,
-          "url": "https://oxmuscleeg.com/products/azgard-nutrition-hulk-mass-extreme-8-1kg-54-servings",
-          "image": "https://cdn.shopify.com/s/files/1/0665/3804/5525/files/6b57c5fa-317c-4f0e-8ff6-6cd1187ac589.webp?v=1788452096",
-          "titleInStore": "Azgard Nutrition Hulk Mass Extreme 8.1kg - 54 servings"
-        }
-      },
-      "lastUpdated": "2026-12-12T14:31:10.346Z",
-      "arabicSearchTerms": "ماس ماس جينر جينر تضخيم زيادة وزن كالوري عالي ضخامة",
-      "externalCheaper": false
-    },
-    {
-      "id": "ox_muscle_applied_nutrition_critical_whey_2kg_67_s_3",
-      "title": "Applied Nutrition Critical Whey 2kg - 67 serv",
-      "brand": "Applied Nutrition",
-      "weight": "2KG",
-      "size": "2kg",
-      "form": "powder",
-      "category": "Whey Protein",
-      "image": "https://cdn.shopify.com/s/files/1/0665/3804/5525/files/91f68d40-e772-441a-bb5b-70f953fa72ad.webp?v=1788451495",
-      "lowestPrice": 4400,
-      "cheapestStore": "Ox Muscle",
-      "lowestCorePrice": 4400,
-      "cheapestCoreStore": "Ox Muscle",
-      "highestPrice": 4400,
-      "maxSavings": 0,
-      "isExclusive": true,
-      "availableCount": 1,
-      "storeBreakdown": {
-        "ox_muscle": {
-          "storeId": "ox_muscle",
-          "storeName": "Ox Muscle",
-          "storeNameEn": "Ox Muscle",
-          "platform": "Shopify",
-          "available": true,
-          "inStock": false,
-          "price": 4400,
-          "originalPrice": null,
-          "url": "https://oxmuscleeg.com/products/applied-nutrition-critical-whey-2kg-67-serv",
-          "image": "https://cdn.shopify.com/s/files/1/0665/3804/5525/files/91f68d40-e772-441a-bb5b-70f953fa72ad.webp?v=1788451495",
-          "titleInStore": "Applied Nutrition Critical Whey 2kg - 67 serv"
-        }
-      },
-      "lastUpdated": "2026-12-12T14:31:10.364Z",
-      "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين ابلايد نيوتريشن ابلايد",
-      "externalCheaper": false
-    },
-    {
-      "id": "ox_muscle_zoomad_labs_moonstruck_whey_protein_1kg_",
-      "title": "Zoomad Labs Moonstruck Whey Protein - 1kg - 33 servings",
-      "brand": "Moons Truck",
-      "weight": "1KG",
-      "size": "1kg",
-      "form": "powder",
-      "category": "Whey Protein",
-      "image": "https://cdn.shopify.com/s/files/1/0665/3804/5525/files/25c378bc-466a-430d-b0ae-f722be566555.webp?v=1788451702",
-      "lowestPrice": 2650,
-      "cheapestStore": "Ox Muscle",
-      "lowestCorePrice": 2650,
-      "cheapestCoreStore": "Ox Muscle",
-      "highestPrice": 2650,
-      "maxSavings": 0,
-      "isExclusive": true,
-      "availableCount": 1,
-      "storeBreakdown": {
-        "ox_muscle": {
-          "storeId": "ox_muscle",
-          "storeName": "Ox Muscle",
-          "storeNameEn": "Ox Muscle",
-          "platform": "Shopify",
-          "available": true,
-          "inStock": true,
-          "price": 2650,
-          "originalPrice": null,
-          "url": "https://oxmuscleeg.com/products/moons-truck-whey-protein-1kg-33-servings",
-          "image": "https://cdn.shopify.com/s/files/1/0665/3804/5525/files/25c378bc-466a-430d-b0ae-f722be566555.webp?v=1788451702",
-          "titleInStore": "Zoomad Labs Moonstruck Whey Protein - 1kg - 33 servings"
-        }
-      },
-      "lastUpdated": "2026-12-12T14:31:10.383Z",
-      "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين",
-      "externalCheaper": false
-    },
-    {
-      "id": "ox_muscle_yava_labs_whey_elite_2kg_66_serv",
-      "title": "Yava Labs Whey Elite 2kg - 66 serv",
-      "brand": "Yava Labs",
-      "weight": "2KG",
-      "size": "2kg",
-      "form": "powder",
-      "category": "Whey Protein",
-      "image": "https://cdn.shopify.com/s/files/1/0665/3804/5525/files/4e677f05-9fce-4784-8f3c-d69a35b286d2.webp?v=1788451175",
-      "lowestPrice": 4400,
-      "cheapestStore": "Ox Muscle",
-      "lowestCorePrice": 4400,
-      "cheapestCoreStore": "Ox Muscle",
-      "highestPrice": 4400,
-      "maxSavings": 0,
-      "isExclusive": true,
-      "availableCount": 1,
-      "storeBreakdown": {
-        "ox_muscle": {
-          "storeId": "ox_muscle",
-          "storeName": "Ox Muscle",
-          "storeNameEn": "Ox Muscle",
-          "platform": "Shopify",
-          "available": true,
-          "inStock": true,
-          "price": 4400,
-          "originalPrice": null,
-          "url": "https://oxmuscleeg.com/products/yava-labs-whey-elite-2kg-66-serv",
-          "image": "https://cdn.shopify.com/s/files/1/0665/3804/5525/files/4e677f05-9fce-4784-8f3c-d69a35b286d2.webp?v=1788451175",
-          "titleInStore": "Yava Labs Whey Elite 2kg - 66 serv"
-        }
-      },
-      "lastUpdated": "2026-12-12T14:31:10.394Z",
-      "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين",
-      "externalCheaper": false
-    },
-    {
-      "id": "ox_muscle_marvelous_lean_a.f_protein_isolate_2kg_8",
-      "title": "Marvelous LEAN A.F Protein Isolate, 2kg, 80 servings",
-      "brand": "Marvelous Nutrition",
-      "weight": "2KG",
-      "size": "2kg",
-      "form": "powder",
-      "category": "Isolate (معزول)",
-      "image": "https://cdn.shopify.com/s/files/1/0665/3804/5525/files/3cb6371e-18e5-453c-89c7-2296e063d1d6.webp?v=1788451091",
-      "lowestPrice": 4300,
-      "cheapestStore": "Ox Muscle",
-      "lowestCorePrice": 4300,
-      "cheapestCoreStore": "Ox Muscle",
-      "highestPrice": 4300,
-      "maxSavings": 0,
-      "isExclusive": true,
-      "availableCount": 1,
-      "storeBreakdown": {
-        "ox_muscle": {
-          "storeId": "ox_muscle",
-          "storeName": "Ox Muscle",
-          "storeNameEn": "Ox Muscle",
-          "platform": "Shopify",
-          "available": true,
-          "inStock": false,
-          "price": 4300,
-          "originalPrice": 4500,
-          "url": "https://oxmuscleeg.com/products/marvelous-lean-a-f-protein-isolate-2000gm-80-servings",
-          "image": "https://cdn.shopify.com/s/files/1/0665/3804/5525/files/3cb6371e-18e5-453c-89c7-2296e063d1d6.webp?v=1788451091",
-          "titleInStore": "Marvelous LEAN A.F Protein Isolate, 2kg, 80 servings"
-        }
-      },
-      "lastUpdated": "2026-12-12T14:31:10.397Z",
-      "arabicSearchTerms": "ايزو ايزوليت أيزو معزول سريع الامتصاص صفر سكر صفر فات",
-      "externalCheaper": false
-    },
-    {
-      "id": "fit_spot_applied_nutrition_l_carnitine_liquid_sho",
-      "title": "Applied Nutrition L-Carnitine Liquid Shot",
-      "brand": "Applied Nutrition",
-      "weight": "",
-      "size": "",
-      "form": "powder",
-      "category": "Fat Burners & حوارق",
-      "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/L-Carnitine_Shot_60ml_-_SP_Twisted_Citrus_v2.webp?v=1785159850",
-      "lowestPrice": 200,
-      "cheapestStore": "Fit Spot",
-      "lowestCorePrice": 200,
-      "cheapestCoreStore": "Fit Spot",
-      "highestPrice": 200,
-      "maxSavings": 0,
-      "isExclusive": true,
-      "availableCount": 1,
-      "storeBreakdown": {
-        "fit_spot": {
-          "storeId": "fit_spot",
-          "storeName": "Fit Spot",
-          "storeNameEn": "Fit Spot",
-          "platform": "Shopify",
-          "available": true,
-          "inStock": true,
-          "price": 200,
-          "originalPrice": null,
-          "url": "https://fitspot-eg.com/products/applied-nutrition-l-carnitine-liquid-shot",
-          "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/L-Carnitine_Shot_60ml_-_SP_Twisted_Citrus_v2.webp?v=1785159850",
-          "titleInStore": "Applied Nutrition L-Carnitine Liquid Shot"
-        }
-      },
-      "lastUpdated": "2026-12-12T14:31:38.951Z",
-      "arabicSearchTerms": "حارق دهون حوارق تخسيس تنحيف سد شهية كارنتين ليبو 6 ابلايد نيوتريشن ابلايد",
-      "externalCheaper": false
-    },
-    {
-      "id": "fit_spot_raw_cream_of_rice_850g_25_servings",
-      "title": "RAW CREAM OF RICE - 850g | 25 servings",
-      "brand": "RAW",
-      "weight": "850G",
-      "size": "850g",
-      "form": "powder",
-      "category": "مكملات غذائية متنوعة",
-      "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/Untitled_design_9.png?v=1784464493",
-      "lowestPrice": 2600,
-      "cheapestStore": "Fit Spot",
-      "lowestCorePrice": 2600,
-      "cheapestCoreStore": "Fit Spot",
-      "highestPrice": 2600,
-      "maxSavings": 0,
-      "isExclusive": true,
-      "availableCount": 1,
-      "storeBreakdown": {
-        "fit_spot": {
-          "storeId": "fit_spot",
-          "storeName": "Fit Spot",
-          "storeNameEn": "Fit Spot",
-          "platform": "Shopify",
-          "available": true,
-          "inStock": true,
-          "price": 2600,
-          "originalPrice": null,
-          "url": "https://fitspot-eg.com/products/elev8-vanilla-cookie-cream-850g-25-servings",
-          "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/Untitled_design_9.png?v=1784464493",
-          "titleInStore": "RAW CREAM OF RICE - 850g | 25 servings"
-        }
-      },
-      "lastUpdated": "2026-12-12T14:31:38.951Z",
-      "arabicSearchTerms": "",
-      "externalCheaper": false
-    },
-    {
-      "id": "fit_spot_mutant_whey_2kg",
-      "title": "Mutant Whey 2kg",
-      "brand": "Mutant",
-      "weight": "2KG",
-      "size": "2kg",
-      "form": "powder",
-      "category": "Whey Protein",
-      "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/31053USMUTANTWHEYCookies_CreamFlavor5LB_2.27KG_v2.00_NS-L3.png?v=1780583789",
-      "lowestPrice": 3100,
-      "cheapestStore": "Fit Spot",
-      "lowestCorePrice": 3100,
-      "cheapestCoreStore": "Fit Spot",
-      "highestPrice": 3100,
-      "maxSavings": 0,
-      "isExclusive": true,
-      "availableCount": 1,
-      "storeBreakdown": {
-        "fit_spot": {
-          "storeId": "fit_spot",
-          "storeName": "Fit Spot",
-          "storeNameEn": "Fit Spot",
-          "platform": "Shopify",
-          "available": true,
-          "inStock": false,
-          "price": 3100,
-          "originalPrice": 3500,
-          "url": "https://fitspot-eg.com/products/mutant-whey-2kg",
-          "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/31053USMUTANTWHEYCookies_CreamFlavor5LB_2.27KG_v2.00_NS-L3.png?v=1780583789",
-          "titleInStore": "Mutant Whey 2kg"
-        }
-      },
-      "lastUpdated": "2026-12-12T14:31:38.954Z",
-      "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين",
-      "externalCheaper": false
-    },
-    {
-      "id": "fit_spot_ryse_loaded_protein_900g_27_servings",
-      "title": "RYSE Loaded Protein 900G (27 Servings)",
-      "brand": "RYSE",
-      "weight": "908G",
-      "size": "908g",
-      "form": "powder",
-      "category": "Whey Protein",
-      "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/ryse-ryse-protein-1004258-365398_362x700_cbfb6568-31dd-4374-bbf7-853712d3d2e8.jpg?v=1780934071",
-      "lowestPrice": 4900,
-      "cheapestStore": "Fit Spot",
-      "lowestCorePrice": 4900,
-      "cheapestCoreStore": "Fit Spot",
-      "highestPrice": 4900,
-      "maxSavings": 0,
-      "isExclusive": true,
-      "availableCount": 1,
-      "storeBreakdown": {
-        "fit_spot": {
-          "storeId": "fit_spot",
-          "storeName": "Fit Spot",
-          "storeNameEn": "Fit Spot",
-          "platform": "Shopify",
-          "available": true,
-          "inStock": true,
-          "price": 4900,
-          "originalPrice": null,
-          "url": "https://fitspot-eg.com/products/ryse-loaded-protein-900g-27-servings",
-          "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/ryse-ryse-protein-1004258-365398_362x700_cbfb6568-31dd-4374-bbf7-853712d3d2e8.jpg?v=1780934071",
-          "titleInStore": "RYSE Loaded Protein 900G (27 Servings)"
-        }
-      },
-      "lastUpdated": "2026-12-12T14:31:38.978Z",
-      "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين",
-      "externalCheaper": false
-    },
-    {
-      "id": "fit_spot_dy_shadow_whey_protein_2kg_66_servings",
-      "title": "DY Shadow Whey Protein 2KG (66 Servings)",
-      "brand": "DY Nutrition",
-      "weight": "2KG",
-      "size": "2kg",
-      "form": "powder",
-      "category": "Whey Protein",
-      "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/shadowwww-01.jpg?v=1779499288",
-      "lowestPrice": 3900,
-      "cheapestStore": "Fit Spot",
-      "lowestCorePrice": 3900,
-      "cheapestCoreStore": "Fit Spot",
-      "highestPrice": 3900,
-      "maxSavings": 0,
-      "isExclusive": true,
-      "availableCount": 1,
-      "storeBreakdown": {
-        "fit_spot": {
-          "storeId": "fit_spot",
-          "storeName": "Fit Spot",
-          "storeNameEn": "Fit Spot",
-          "platform": "Shopify",
-          "available": true,
-          "inStock": true,
-          "price": 3900,
-          "originalPrice": null,
-          "url": "https://fitspot-eg.com/products/dy-shadow-whey-protein-2kg-66-servings",
-          "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/shadowwww-01.jpg?v=1779499288",
-          "titleInStore": "DY Shadow Whey Protein 2KG (66 Servings)"
-        }
-      },
-      "lastUpdated": "2026-12-12T14:31:38.982Z",
-      "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين",
-      "externalCheaper": false
-    },
-    {
-      "id": "fit_spot_dy_shadowhey_isolate_2kg_66_servings",
-      "title": "DY Shadowhey Isolate 2KG (66 Servings)",
-      "brand": "DY Nutrition",
-      "weight": "2KG",
-      "size": "2kg",
-      "form": "powder",
-      "category": "Isolate (معزول)",
-      "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/isoooo_dy-02.jpg?v=1779499287",
-      "lowestPrice": 5500,
-      "cheapestStore": "Fit Spot",
-      "lowestCorePrice": 5500,
-      "cheapestCoreStore": "Fit Spot",
-      "highestPrice": 5500,
-      "maxSavings": 0,
-      "isExclusive": true,
-      "availableCount": 1,
-      "storeBreakdown": {
-        "fit_spot": {
-          "storeId": "fit_spot",
-          "storeName": "Fit Spot",
-          "storeNameEn": "Fit Spot",
-          "platform": "Shopify",
-          "available": true,
-          "inStock": true,
-          "price": 5500,
-          "originalPrice": null,
-          "url": "https://fitspot-eg.com/products/dy-shadowhey-isolate-2kg-66-servings",
-          "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/isoooo_dy-02.jpg?v=1779499287",
-          "titleInStore": "DY Shadowhey Isolate 2KG (66 Servings)"
-        }
-      },
-      "lastUpdated": "2026-12-12T14:31:38.983Z",
-      "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين ايزو ايزوليت أيزو معزول سريع الامتصاص صفر سكر صفر فات",
-      "externalCheaper": false
-    },
-    {
-      "id": "fit_spot_muscletech_mass_tech_extreme_2000_mass_g",
-      "title": "MuscleTech Mass Tech Extreme 2000 Mass Gainer 5.5kg (10 Servings)",
-      "brand": "MuscleTech",
-      "weight": "5.5KG",
-      "size": "5.5kg",
-      "form": "powder",
-      "category": "Mass Gainer",
-      "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/10738_1_80f45cdd-34ec-4bef-89d0-a79e8792be52.jpg?v=1779499265",
-      "lowestPrice": 4600,
-      "cheapestStore": "Fit Spot",
-      "lowestCorePrice": 4600,
-      "cheapestCoreStore": "Fit Spot",
-      "highestPrice": 4600,
-      "maxSavings": 0,
-      "isExclusive": true,
-      "availableCount": 1,
-      "storeBreakdown": {
-        "fit_spot": {
-          "storeId": "fit_spot",
-          "storeName": "Fit Spot",
-          "storeNameEn": "Fit Spot",
-          "platform": "Shopify",
-          "available": true,
-          "inStock": true,
-          "price": 4600,
-          "originalPrice": null,
-          "url": "https://fitspot-eg.com/products/muscletech-mass-tech-extreme-2000-mass-gainer-12lb-5-5kg-10-servings",
-          "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/10738_1_80f45cdd-34ec-4bef-89d0-a79e8792be52.jpg?v=1779499265",
-          "titleInStore": "MuscleTech Mass Tech Extreme 2000 Mass Gainer 5.5kg (10 Servings)"
-        }
-      },
-      "lastUpdated": "2026-12-12T14:31:38.996Z",
-      "arabicSearchTerms": "ماس ماس جينر جينر تضخيم زيادة وزن كالوري عالي ضخامة ماسل تك ماسيل تك ماستك",
-      "externalCheaper": false
-    },
-    {
-      "id": "fit_spot_applied_nutrition_critical_oats_protein_",
-      "title": "Applied Nutrition Critical Oats Protein Porridge 600g",
-      "brand": "Applied Nutrition",
-      "weight": "600G",
-      "size": "600g",
-      "form": "powder",
-      "category": "Whey Protein",
-      "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/ooaattsss-02.jpg?v=1779499194",
-      "lowestPrice": 1700,
-      "cheapestStore": "Fit Spot",
-      "lowestCorePrice": 1700,
-      "cheapestCoreStore": "Fit Spot",
-      "highestPrice": 1700,
-      "maxSavings": 0,
-      "isExclusive": true,
-      "availableCount": 1,
-      "storeBreakdown": {
-        "fit_spot": {
-          "storeId": "fit_spot",
-          "storeName": "Fit Spot",
-          "storeNameEn": "Fit Spot",
-          "platform": "Shopify",
-          "available": true,
-          "inStock": true,
-          "price": 1700,
-          "originalPrice": null,
-          "url": "https://fitspot-eg.com/products/applied-nutrition-critical-oats-protein-porridge-600g",
-          "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/ooaattsss-02.jpg?v=1779499194",
-          "titleInStore": "Applied Nutrition Critical Oats Protein Porridge 600g"
-        }
-      },
-      "lastUpdated": "2026-12-12T14:31:39.001Z",
-      "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين ابلايد نيوتريشن ابلايد",
-      "externalCheaper": false
-    },
-    {
-      "id": "fit_spot_myprotein_pop_rolls_pistachio_27g",
-      "title": "MyProtein Pop Rolls Pistachio | 27g",
-      "brand": "MyProtein",
-      "weight": "27G",
-      "size": "27g",
-      "form": "powder",
-      "category": "Whey Protein",
-      "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/images_f43cba52-d25b-4095-9781-42e00091232b.jpg?v=1779499107",
-      "lowestPrice": 150,
-      "cheapestStore": "Fit Spot",
-      "lowestCorePrice": 150,
-      "cheapestCoreStore": "Fit Spot",
-      "highestPrice": 150,
-      "maxSavings": 0,
-      "isExclusive": true,
-      "availableCount": 1,
-      "storeBreakdown": {
-        "fit_spot": {
-          "storeId": "fit_spot",
-          "storeName": "Fit Spot",
-          "storeNameEn": "Fit Spot",
-          "platform": "Shopify",
-          "available": true,
-          "inStock": true,
-          "price": 150,
-          "originalPrice": null,
-          "url": "https://fitspot-eg.com/products/myprotein-pop-rolls-pistachio",
-          "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/images_f43cba52-d25b-4095-9781-42e00091232b.jpg?v=1779499107",
-          "titleInStore": "MyProtein Pop Rolls Pistachio | 27g"
-        }
-      },
-      "lastUpdated": "2026-12-12T14:31:39.006Z",
-      "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين",
-      "externalCheaper": false
-    },
-    {
-      "id": "fit_spot_fitcrunch_peanut_butter_jelly_46g",
-      "title": "FITCRUNCH Peanut Butter & Jelly (46g)",
-      "brand": "FitCrunch",
-      "weight": "46G",
-      "size": "46g",
-      "form": "powder",
-      "category": "مكملات غذائية متنوعة",
-      "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/3_PBJ_46g_Bar-800x800_jpg_8c4c0ec7-e9e2-42f4-bf59-04131dedf145.webp?v=1779499041",
-      "lowestPrice": 175,
-      "cheapestStore": "Fit Spot",
-      "lowestCorePrice": 175,
-      "cheapestCoreStore": "Fit Spot",
-      "highestPrice": 175,
-      "maxSavings": 0,
-      "isExclusive": true,
-      "availableCount": 1,
-      "storeBreakdown": {
-        "fit_spot": {
-          "storeId": "fit_spot",
-          "storeName": "Fit Spot",
-          "storeNameEn": "Fit Spot",
-          "platform": "Shopify",
-          "available": true,
-          "inStock": true,
-          "price": 175,
-          "originalPrice": null,
-          "url": "https://fitspot-eg.com/products/fitcrunch-peanut-butter-jelly-46g",
-          "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/3_PBJ_46g_Bar-800x800_jpg_8c4c0ec7-e9e2-42f4-bf59-04131dedf145.webp?v=1779499041",
-          "titleInStore": "FITCRUNCH Peanut Butter & Jelly (46g)"
-        }
-      },
-      "lastUpdated": "2026-12-12T14:31:39.012Z",
-      "arabicSearchTerms": "",
-      "externalCheaper": false
-    },
-    {
-      "id": "fit_spot_fitcrunch_mint_chocolate_chip_46g",
-      "title": "FITCRUNCH Mint Chocolate Chip (46g)",
-      "brand": "FitCrunch",
-      "weight": "46G",
-      "size": "46g",
-      "form": "powder",
-      "category": "مكملات غذائية متنوعة",
-      "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/FC_MCC_46g_9ct_CLTray-800x800_png.webp?v=1779499040",
-      "lowestPrice": 175,
-      "cheapestStore": "Fit Spot",
-      "lowestCorePrice": 175,
-      "cheapestCoreStore": "Fit Spot",
-      "highestPrice": 175,
-      "maxSavings": 0,
-      "isExclusive": true,
-      "availableCount": 1,
-      "storeBreakdown": {
-        "fit_spot": {
-          "storeId": "fit_spot",
-          "storeName": "Fit Spot",
-          "storeNameEn": "Fit Spot",
-          "platform": "Shopify",
-          "available": true,
-          "inStock": true,
-          "price": 175,
-          "originalPrice": null,
-          "url": "https://fitspot-eg.com/products/fitcrunch-mint-chocolate-chip-46g",
-          "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/FC_MCC_46g_9ct_CLTray-800x800_png.webp?v=1779499040",
-          "titleInStore": "FITCRUNCH Mint Chocolate Chip (46g)"
-        }
-      },
-      "lastUpdated": "2026-12-12T14:31:39.012Z",
-      "arabicSearchTerms": "",
-      "externalCheaper": false
-    },
-    {
-      "id": "fit_spot_myprotein_origin_pre_workout_dry_scoop_1",
-      "title": "MyProtein Origin Pre-Workout Dry Scoop | 18 Servings",
-      "brand": "MyProtein",
-      "weight": "18SERV",
-      "size": "18serv",
-      "form": "powder",
-      "category": "Whey Protein",
-      "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/14024015-2135132278255974-01.jpg?v=1779498913",
-      "lowestPrice": 2700,
-      "cheapestStore": "Fit Spot",
-      "lowestCorePrice": 2700,
-      "cheapestCoreStore": "Fit Spot",
-      "highestPrice": 2700,
-      "maxSavings": 0,
-      "isExclusive": true,
-      "availableCount": 1,
-      "storeBreakdown": {
-        "fit_spot": {
-          "storeId": "fit_spot",
-          "storeName": "Fit Spot",
-          "storeNameEn": "Fit Spot",
-          "platform": "Shopify",
-          "available": true,
-          "inStock": true,
-          "price": 2700,
-          "originalPrice": null,
-          "url": "https://fitspot-eg.com/products/myprotein-origin-pre-workout-dry-scoop-18-servings",
-          "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/14024015-2135132278255974-01.jpg?v=1779498913",
-          "titleInStore": "MyProtein Origin Pre-Workout Dry Scoop | 18 Servings"
-        }
-      },
-      "lastUpdated": "2026-12-12T14:31:39.018Z",
-      "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين بري وورك اوت بري ورك اوت طاقة بمب ضخ دم عروق تركيز",
       "externalCheaper": false
     },
     {
@@ -236396,6 +235051,1099 @@
       },
       "lastUpdated": "2026-12-12T14:31:45.055Z",
       "arabicSearchTerms": "ماسل تك ماسيل تك ماستك",
+      "externalCheaper": false
+    },
+    {
+      "id": "max_muscle_mass_tech_extreme_2000._5serv._2.72kg_mu_2",
+      "title": "Mass Tech Extreme 2000.-5Serv.-2.72Kg | MuscleTech",
+      "brand": "MuscleTech",
+      "weight": "2.72KG",
+      "size": "2.72kg",
+      "form": "powder",
+      "category": "Mass Gainer",
+      "image": "https://cdn.shopify.com/s/files/1/0887/2729/0162/files/muscletech-mass-tech-extreme-2000-5serv-2-72kg-triple-chocolate-brownie-631656716962.jpg?v=1791016591",
+      "lowestPrice": 2600,
+      "cheapestStore": "The Coach",
+      "lowestCorePrice": 2600,
+      "cheapestCoreStore": "The Coach",
+      "highestPrice": 2950,
+      "maxSavings": 350,
+      "isExclusive": false,
+      "availableCount": 2,
+      "storeBreakdown": {
+        "max_muscle": {
+          "storeId": "max_muscle",
+          "storeName": "Max Muscle Elite",
+          "storeNameEn": "Max Muscle Elite",
+          "platform": "Shopify",
+          "available": true,
+          "inStock": true,
+          "price": 2950,
+          "originalPrice": null,
+          "url": "https://maxmuscleelite.com/products/mass-tech-extreme-2000-5serv-2-72kg-muscletech",
+          "image": "https://cdn.shopify.com/s/files/1/0887/2729/0162/files/muscletech-mass-tech-extreme-2000-5serv-2-72kg-triple-chocolate-brownie-631656716962.jpg?v=1791016591",
+          "titleInStore": "Mass Tech Extreme 2000.-5Serv.-2.72Kg | MuscleTech"
+        },
+        "the_coach": {
+          "storeId": "the_coach",
+          "storeName": "The Coach",
+          "storeNameEn": "The Coach",
+          "platform": "Shopify",
+          "available": true,
+          "inStock": true,
+          "price": 2600,
+          "originalPrice": null,
+          "url": "https://www.thecoachsupp.com/products/muscletech-mass-tech-extreme-2000-2-72kg",
+          "image": "https://cdn.shopify.com/s/files/1/0997/6024/2978/files/MuscletechMassTechExtreme2000WeightGainer2.72kg-12Serv-TripleChocolateBrownie.png?v=1778023719",
+          "titleInStore": "MuscleTech Mass Tech Extreme 2000 2.72kg"
+        }
+      },
+      "lastUpdated": "2026-12-13T06:20:22.133Z",
+      "arabicSearchTerms": "ماس ماس جينر جينر تضخيم زيادة وزن كالوري عالي ضخامة ماسل تك ماسيل تك ماستك",
+      "externalCheaper": false
+    },
+    {
+      "id": "max_muscle_protein_isolate_hyper_trophy_blend._30se_2",
+      "title": "Protein Isolate Hyper Trophy Blend.-30Serv.-908G | Marvelous Nutrition",
+      "brand": "Marvelous Nutrition",
+      "weight": "908G",
+      "size": "908g",
+      "form": "powder",
+      "category": "Isolate (معزول)",
+      "image": "https://cdn.shopify.com/s/files/1/0887/2729/0162/files/marvelous-nutrition-hyper-trophy-protein-isolate-blend-30serv-908g-cookies-cream-0634240078408.jpg?v=1791055653",
+      "lowestPrice": 2100,
+      "cheapestStore": "Max Muscle Elite",
+      "lowestCorePrice": 2100,
+      "cheapestCoreStore": "Max Muscle Elite",
+      "highestPrice": 2100,
+      "maxSavings": 0,
+      "isExclusive": true,
+      "availableCount": 1,
+      "storeBreakdown": {
+        "max_muscle": {
+          "storeId": "max_muscle",
+          "storeName": "Max Muscle Elite",
+          "storeNameEn": "Max Muscle Elite",
+          "platform": "Shopify",
+          "available": true,
+          "inStock": false,
+          "price": 2100,
+          "originalPrice": null,
+          "url": "https://maxmuscleelite.com/products/protein-isolate-hyper-trophy-blend-30serv-908g-marvelous-nutrition",
+          "image": "https://cdn.shopify.com/s/files/1/0887/2729/0162/files/marvelous-nutrition-hyper-trophy-protein-isolate-blend-30serv-908g-cookies-cream-0634240078408.jpg?v=1791055653",
+          "titleInStore": "Protein Isolate Hyper Trophy Blend.-30Serv.-908G | Marvelous Nutrition"
+        }
+      },
+      "lastUpdated": "2026-12-13T06:20:19.893Z",
+      "arabicSearchTerms": "ايزو ايزوليت أيزو معزول سريع الامتصاص صفر سكر صفر فات",
+      "externalCheaper": false
+    },
+    {
+      "id": "max_muscle_big_extreme_weight_gainer._30serv._3kg_m",
+      "title": "Big Extreme Weight Gainer.-30Serv.-3Kg | Marvelous Nutrition",
+      "brand": "Marvelous Nutrition",
+      "weight": "3KG",
+      "size": "3kg",
+      "form": "powder",
+      "category": "Mass Gainer",
+      "image": "https://cdn.shopify.com/s/files/1/0887/2729/0162/files/marvelous-nutrition-big-extreme-weight-gainer-30serv-3kg-chocolate-634240078378.jpg?v=1791055652",
+      "lowestPrice": 2500,
+      "cheapestStore": "Max Muscle Elite",
+      "lowestCorePrice": 2500,
+      "cheapestCoreStore": "Max Muscle Elite",
+      "highestPrice": 2500,
+      "maxSavings": 0,
+      "isExclusive": true,
+      "availableCount": 1,
+      "storeBreakdown": {
+        "max_muscle": {
+          "storeId": "max_muscle",
+          "storeName": "Max Muscle Elite",
+          "storeNameEn": "Max Muscle Elite",
+          "platform": "Shopify",
+          "available": true,
+          "inStock": true,
+          "price": 2500,
+          "originalPrice": null,
+          "url": "https://maxmuscleelite.com/products/big-extreme-weight-gainer-30serv-3kg-marvelous-nutrition",
+          "image": "https://cdn.shopify.com/s/files/1/0887/2729/0162/files/marvelous-nutrition-big-extreme-weight-gainer-30serv-3kg-chocolate-634240078378.jpg?v=1791055652",
+          "titleInStore": "Big Extreme Weight Gainer.-30Serv.-3Kg | Marvelous Nutrition"
+        }
+      },
+      "lastUpdated": "2026-12-13T06:20:19.894Z",
+      "arabicSearchTerms": "ماس ماس جينر جينر تضخيم زيادة وزن كالوري عالي ضخامة",
+      "externalCheaper": false
+    },
+    {
+      "id": "power_fit_marvelous_isolate_lean_a.f_2kg_80_servin_2",
+      "title": "Marvelous Isolate Lean A.F 2kg (80 Servings) | Ultra-Lean Whey Isolate for Muscle Growth & Fat Loss|In Power Fit Supplements Egypt",
+      "brand": "Marvelous Nutrition",
+      "weight": "2KG",
+      "size": "2kg",
+      "form": "powder",
+      "category": "Isolate (معزول)",
+      "image": "https://cdn.shopify.com/s/files/1/0632/8215/1478/files/New_Template_33_13a7898d-af56-4070-aa4a-c666f642b16e.jpg?v=1770832470",
+      "lowestPrice": 4800,
+      "cheapestStore": "Power Fit",
+      "lowestCorePrice": 4800,
+      "cheapestCoreStore": "Power Fit",
+      "highestPrice": 4800,
+      "maxSavings": 0,
+      "isExclusive": true,
+      "availableCount": 1,
+      "storeBreakdown": {
+        "power_fit": {
+          "storeId": "power_fit",
+          "storeName": "Power Fit",
+          "storeNameEn": "Power Fit",
+          "platform": "Shopify",
+          "available": true,
+          "inStock": true,
+          "price": 4800,
+          "originalPrice": 5500,
+          "url": "https://powerfitsupplements.com/products/marvelous-lean-a-f-protein-is-a-premium-protein-supplement-designed-to-support-lean-muscle-growth",
+          "image": "https://cdn.shopify.com/s/files/1/0632/8215/1478/files/New_Template_33_13a7898d-af56-4070-aa4a-c666f642b16e.jpg?v=1770832470",
+          "titleInStore": "Marvelous Isolate Lean A.F 2kg (80 Servings) | Ultra-Lean Whey Isolate for Muscle Growth & Fat Loss|In Power Fit Supplements Egypt"
+        }
+      },
+      "lastUpdated": "2026-12-13T06:20:21.623Z",
+      "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين ايزو ايزوليت أيزو معزول سريع الامتصاص صفر سكر صفر فات",
+      "externalCheaper": false
+    },
+    {
+      "id": "power_fit_bad_ass_mass_gainer_7kg_high_calorie_mus_2",
+      "title": "BAD ASS Mass Gainer – 7kg High Calorie Muscle Mass Builder (70 Servings) | Egypt",
+      "brand": "ماركة معتمدة",
+      "weight": "7KG",
+      "size": "7kg",
+      "form": "powder",
+      "category": "Mass Gainer",
+      "image": "https://cdn.shopify.com/s/files/1/0632/8215/1478/files/MAG_2.jpg?v=1776013587",
+      "lowestPrice": 4500,
+      "cheapestStore": "Power Fit",
+      "lowestCorePrice": 4500,
+      "cheapestCoreStore": "Power Fit",
+      "highestPrice": 4500,
+      "maxSavings": 0,
+      "isExclusive": true,
+      "availableCount": 1,
+      "storeBreakdown": {
+        "power_fit": {
+          "storeId": "power_fit",
+          "storeName": "Power Fit",
+          "storeNameEn": "Power Fit",
+          "platform": "Shopify",
+          "available": true,
+          "inStock": true,
+          "price": 4500,
+          "originalPrice": 4700,
+          "url": "https://powerfitsupplements.com/products/bad-ass-mass-gainer-7kg-high-calorie-muscle-mass-builder-70-servings-egypt",
+          "image": "https://cdn.shopify.com/s/files/1/0632/8215/1478/files/MAG_2.jpg?v=1776013587",
+          "titleInStore": "BAD ASS Mass Gainer – 7kg High Calorie Muscle Mass Builder (70 Servings) | Egypt"
+        }
+      },
+      "lastUpdated": "2026-12-13T06:20:21.629Z",
+      "arabicSearchTerms": "ماس ماس جينر جينر تضخيم زيادة وزن كالوري عالي ضخامة",
+      "externalCheaper": false
+    },
+    {
+      "id": "power_fit_yava_labs_pure_iso_whey_2kg_66_servings__2",
+      "title": "Yava Labs Pure Iso Whey 2kg (66 Servings) | Ultra-Pure Whey Isolate for Lean Muscle & Fast Recovery |In Power Fit Supplements Egypt",
+      "brand": "Yava Labs",
+      "weight": "2KG",
+      "size": "2kg",
+      "form": "powder",
+      "category": "Isolate (معزول)",
+      "image": "https://cdn.shopify.com/s/files/1/0632/8215/1478/files/st_7.jpg?v=1770660596",
+      "lowestPrice": 5250,
+      "cheapestStore": "Power Fit",
+      "lowestCorePrice": 5250,
+      "cheapestCoreStore": "Power Fit",
+      "highestPrice": 5250,
+      "maxSavings": 0,
+      "isExclusive": true,
+      "availableCount": 1,
+      "storeBreakdown": {
+        "power_fit": {
+          "storeId": "power_fit",
+          "storeName": "Power Fit",
+          "storeNameEn": "Power Fit",
+          "platform": "Shopify",
+          "available": true,
+          "inStock": true,
+          "price": 5250,
+          "originalPrice": 5500,
+          "url": "https://powerfitsupplements.com/products/yava-labs-pure-iso-whey-is-a-premium-whey-protein-isolate-supplement-designed-to-support-muscle-growth",
+          "image": "https://cdn.shopify.com/s/files/1/0632/8215/1478/files/st_7.jpg?v=1770660596",
+          "titleInStore": "Yava Labs Pure Iso Whey 2kg (66 Servings) | Ultra-Pure Whey Isolate for Lean Muscle & Fast Recovery |In Power Fit Supplements Egypt"
+        }
+      },
+      "lastUpdated": "2026-12-13T06:20:21.633Z",
+      "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين ايزو ايزوليت أيزو معزول سريع الامتصاص صفر سكر صفر فات",
+      "externalCheaper": false
+    },
+    {
+      "id": "the_coach_dy_whey_protein_shadowhey_isolate_2kg_66_2",
+      "title": "DY Whey Protein Shadowhey ISOLATE 2kg 66 Servings",
+      "brand": "DY Nutrition",
+      "weight": "2KG",
+      "size": "2kg",
+      "form": "powder",
+      "category": "Isolate (معزول)",
+      "image": "https://cdn.shopify.com/s/files/1/0997/6024/2978/files/Shadowhey_Isolate_Cookies_and_Cream.png?v=1777476037",
+      "lowestPrice": 5400,
+      "cheapestStore": "The Coach",
+      "lowestCorePrice": 5400,
+      "cheapestCoreStore": "The Coach",
+      "highestPrice": 5400,
+      "maxSavings": 0,
+      "isExclusive": true,
+      "availableCount": 1,
+      "storeBreakdown": {
+        "the_coach": {
+          "storeId": "the_coach",
+          "storeName": "The Coach",
+          "storeNameEn": "The Coach",
+          "platform": "Shopify",
+          "available": true,
+          "inStock": true,
+          "price": 5400,
+          "originalPrice": 6200,
+          "url": "https://www.thecoachsupp.com/products/dy-whey-protein-shadowhey-isolate-2kg-66-servings",
+          "image": "https://cdn.shopify.com/s/files/1/0997/6024/2978/files/Shadowhey_Isolate_Cookies_and_Cream.png?v=1777476037",
+          "titleInStore": "DY Whey Protein Shadowhey ISOLATE 2kg 66 Servings"
+        }
+      },
+      "lastUpdated": "2026-12-13T06:20:22.127Z",
+      "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين ايزو ايزوليت أيزو معزول سريع الامتصاص صفر سكر صفر فات",
+      "externalCheaper": false
+    },
+    {
+      "id": "the_coach_marvelous_muscles_lean_af_2kg_2",
+      "title": "Marvelous Muscles Lean AF 2kg",
+      "brand": "Marvelous Nutrition",
+      "weight": "2KG",
+      "size": "2kg",
+      "form": "powder",
+      "category": "مكملات غذائية متنوعة",
+      "image": "https://cdn.shopify.com/s/files/1/0997/6024/2978/files/MarvelousLEANAFprotein.png?v=1778079153",
+      "lowestPrice": 4600,
+      "cheapestStore": "The Coach",
+      "lowestCorePrice": 4600,
+      "cheapestCoreStore": "The Coach",
+      "highestPrice": 4600,
+      "maxSavings": 0,
+      "isExclusive": true,
+      "availableCount": 1,
+      "storeBreakdown": {
+        "the_coach": {
+          "storeId": "the_coach",
+          "storeName": "The Coach",
+          "storeNameEn": "The Coach",
+          "platform": "Shopify",
+          "available": true,
+          "inStock": true,
+          "price": 4600,
+          "originalPrice": 5350,
+          "url": "https://www.thecoachsupp.com/products/marvelous-muscles-lean-af-2kg",
+          "image": "https://cdn.shopify.com/s/files/1/0997/6024/2978/files/MarvelousLEANAFprotein.png?v=1778079153",
+          "titleInStore": "Marvelous Muscles Lean AF 2kg"
+        }
+      },
+      "lastUpdated": "2026-12-13T06:20:22.160Z",
+      "arabicSearchTerms": "",
+      "externalCheaper": false
+    },
+    {
+      "id": "power_store_zoomad_labs_one_raw_creatine_monohydrate",
+      "title": "ZooMad Labs One Raw Creatine Monohydrate, 300g, 100 Servings",
+      "brand": "Zoomad Labs",
+      "weight": "300G",
+      "size": "300g",
+      "form": "powder",
+      "category": "Creatine (كرياتين)",
+      "image": "https://cdn.shopify.com/s/files/1/0651/2515/4867/files/ZooMad-Labs-One-Raw-Creatine-Monohydrate-300g-100-Serving-Unflavourd_png.webp?v=1760619101",
+      "lowestPrice": 1100,
+      "cheapestStore": "Power Store",
+      "lowestCorePrice": 1100,
+      "cheapestCoreStore": "Power Store",
+      "highestPrice": 1100,
+      "maxSavings": 0,
+      "isExclusive": true,
+      "availableCount": 1,
+      "storeBreakdown": {
+        "power_store": {
+          "storeId": "power_store",
+          "storeName": "Power Store",
+          "storeNameEn": "Power Store",
+          "platform": "Shopify",
+          "available": true,
+          "inStock": false,
+          "price": 1100,
+          "originalPrice": null,
+          "url": "https://powerstore-eg.com/products/zoomad-labs-one-raw-creatine-monohydrate-300g",
+          "image": "https://cdn.shopify.com/s/files/1/0651/2515/4867/files/ZooMad-Labs-One-Raw-Creatine-Monohydrate-300g-100-Serving-Unflavourd_png.webp?v=1760619101",
+          "titleInStore": "ZooMad Labs One Raw Creatine Monohydrate, 300g, 100 Servings"
+        }
+      },
+      "lastUpdated": "2026-12-13T06:20:22.485Z",
+      "arabicSearchTerms": "كرياتين كراتين كريتين مونو مونوهايدريت مونوهيدرات ضخامة قوة عضلية",
+      "externalCheaper": false
+    },
+    {
+      "id": "power_store_azgard_nutrition_100_whey_high_quality_c_2",
+      "title": "Azgard Nutrition 100% Whey High Quality CFM Whey Protein-65Serv.-2270G",
+      "brand": "Azgard Nutrition",
+      "weight": "2.27KG",
+      "size": "2.27kg",
+      "form": "powder",
+      "category": "Whey Protein",
+      "image": "https://cdn.shopify.com/s/files/1/0651/2515/4867/files/Azgard-whey-banana-split.jpg?v=1748549917",
+      "lowestPrice": 4500,
+      "cheapestStore": "Power Store",
+      "lowestCorePrice": 4500,
+      "cheapestCoreStore": "Power Store",
+      "highestPrice": 4500,
+      "maxSavings": 0,
+      "isExclusive": true,
+      "availableCount": 1,
+      "storeBreakdown": {
+        "power_store": {
+          "storeId": "power_store",
+          "storeName": "Power Store",
+          "storeNameEn": "Power Store",
+          "platform": "Shopify",
+          "available": true,
+          "inStock": true,
+          "price": 4500,
+          "originalPrice": null,
+          "url": "https://powerstore-eg.com/products/azgard-nutrition-100-whey-high-quality-cfm-whey-protein-65serv-2270g",
+          "image": "https://cdn.shopify.com/s/files/1/0651/2515/4867/files/Azgard-whey-banana-split.jpg?v=1748549917",
+          "titleInStore": "Azgard Nutrition 100% Whey High Quality CFM Whey Protein-65Serv.-2270G"
+        }
+      },
+      "lastUpdated": "2026-12-13T06:20:22.486Z",
+      "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين",
+      "externalCheaper": false
+    },
+    {
+      "id": "power_store_dymatize_iso100_76serv._2.3kg_2",
+      "title": "Dymatize ISO100-76Serv.-2.3KG-",
+      "brand": "Dymatize",
+      "weight": "2.27KG",
+      "size": "2.27kg",
+      "form": "powder",
+      "category": "مكملات غذائية متنوعة",
+      "image": "https://cdn.shopify.com/s/files/1/0651/2515/4867/files/Dymatize-ISO100-Hydrolyzed-Whey-Protein-2.3-kg-Strawberry.png?v=1793797923",
+      "lowestPrice": 6500,
+      "cheapestStore": "Power Store",
+      "lowestCorePrice": 6500,
+      "cheapestCoreStore": "Power Store",
+      "highestPrice": 6500,
+      "maxSavings": 0,
+      "isExclusive": true,
+      "availableCount": 1,
+      "storeBreakdown": {
+        "power_store": {
+          "storeId": "power_store",
+          "storeName": "Power Store",
+          "storeNameEn": "Power Store",
+          "platform": "Shopify",
+          "available": true,
+          "inStock": true,
+          "price": 6500,
+          "originalPrice": null,
+          "url": "https://powerstore-eg.com/products/dymatize-iso100-hydrolyzed-whey-2-3kg-cookies-and-cream",
+          "image": "https://cdn.shopify.com/s/files/1/0651/2515/4867/files/Dymatize-ISO100-Hydrolyzed-Whey-Protein-2.3-kg-Strawberry.png?v=1793797923",
+          "titleInStore": "Dymatize ISO100-76Serv.-2.3KG-"
+        }
+      },
+      "lastUpdated": "2026-12-13T06:20:22.495Z",
+      "arabicSearchTerms": "ديماتايز دايماتايز",
+      "externalCheaper": false
+    },
+    {
+      "id": "power_store_marvelous_nutrition_bulk_whey_protein_is_2",
+      "title": "Marvelous Nutrition Bulk Whey Protein Isolate.-67Serv.-2KG",
+      "brand": "Marvelous Nutrition",
+      "weight": "2KG",
+      "size": "2kg",
+      "form": "powder",
+      "category": "Isolate (معزول)",
+      "image": "https://cdn.shopify.com/s/files/1/0651/2515/4867/files/09711dd1-4438-45bd-8de4-2054a1013347.png?v=1795018738",
+      "lowestPrice": 4000,
+      "cheapestStore": "Power Store",
+      "lowestCorePrice": 4000,
+      "cheapestCoreStore": "Power Store",
+      "highestPrice": 4000,
+      "maxSavings": 0,
+      "isExclusive": true,
+      "availableCount": 1,
+      "storeBreakdown": {
+        "power_store": {
+          "storeId": "power_store",
+          "storeName": "Power Store",
+          "storeNameEn": "Power Store",
+          "platform": "Shopify",
+          "available": true,
+          "inStock": true,
+          "price": 4000,
+          "originalPrice": 4200,
+          "url": "https://powerstore-eg.com/products/marvelous-nutrition-bulk-whey-isolate-2kg",
+          "image": "https://cdn.shopify.com/s/files/1/0651/2515/4867/files/09711dd1-4438-45bd-8de4-2054a1013347.png?v=1795018738",
+          "titleInStore": "Marvelous Nutrition Bulk Whey Protein Isolate.-67Serv.-2KG"
+        }
+      },
+      "lastUpdated": "2026-12-13T06:20:22.512Z",
+      "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين ايزو ايزوليت أيزو معزول سريع الامتصاص صفر سكر صفر فات",
+      "externalCheaper": false
+    },
+    {
+      "id": "power_store_yava_labs_pure_iso_whey_protein._66serv._2",
+      "title": "Yava Labs Pure iso Whey Protein.-66Serv.-2kg",
+      "brand": "Yava Labs",
+      "weight": "2KG",
+      "size": "2kg",
+      "form": "powder",
+      "category": "Whey Protein",
+      "image": "https://cdn.shopify.com/s/files/1/0651/2515/4867/files/yava_pure_iso_cookies_01.png?v=1748549173",
+      "lowestPrice": 4600,
+      "cheapestStore": "Power Store",
+      "lowestCorePrice": 4600,
+      "cheapestCoreStore": "Power Store",
+      "highestPrice": 4600,
+      "maxSavings": 0,
+      "isExclusive": true,
+      "availableCount": 1,
+      "storeBreakdown": {
+        "power_store": {
+          "storeId": "power_store",
+          "storeName": "Power Store",
+          "storeNameEn": "Power Store",
+          "platform": "Shopify",
+          "available": true,
+          "inStock": true,
+          "price": 4600,
+          "originalPrice": 5250,
+          "url": "https://powerstore-eg.com/products/yava-labs-pure-iso-whey-protein-66serv-2kg",
+          "image": "https://cdn.shopify.com/s/files/1/0651/2515/4867/files/yava_pure_iso_cookies_01.png?v=1748549173",
+          "titleInStore": "Yava Labs Pure iso Whey Protein.-66Serv.-2kg"
+        }
+      },
+      "lastUpdated": "2026-12-13T06:20:22.517Z",
+      "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين",
+      "externalCheaper": false
+    },
+    {
+      "id": "ox_muscle_azgard_nutrition_hulk_mass_extreme_8.1kg_3",
+      "title": "Azgard Nutrition Hulk Mass Extreme 8.1kg - 54 servings",
+      "brand": "Azgard Nutrition",
+      "weight": "8.1KG",
+      "size": "8.1kg",
+      "form": "powder",
+      "category": "Mass Gainer",
+      "image": "https://cdn.shopify.com/s/files/1/0665/3804/5525/files/6b57c5fa-317c-4f0e-8ff6-6cd1187ac589.webp?v=1788452096",
+      "lowestPrice": 4800,
+      "cheapestStore": "Ox Muscle",
+      "lowestCorePrice": 4800,
+      "cheapestCoreStore": "Ox Muscle",
+      "highestPrice": 4800,
+      "maxSavings": 0,
+      "isExclusive": true,
+      "availableCount": 1,
+      "storeBreakdown": {
+        "ox_muscle": {
+          "storeId": "ox_muscle",
+          "storeName": "Ox Muscle",
+          "storeNameEn": "Ox Muscle",
+          "platform": "Shopify",
+          "available": true,
+          "inStock": false,
+          "price": 4800,
+          "originalPrice": null,
+          "url": "https://oxmuscleeg.com/products/azgard-nutrition-hulk-mass-extreme-8-1kg-54-servings",
+          "image": "https://cdn.shopify.com/s/files/1/0665/3804/5525/files/6b57c5fa-317c-4f0e-8ff6-6cd1187ac589.webp?v=1788452096",
+          "titleInStore": "Azgard Nutrition Hulk Mass Extreme 8.1kg - 54 servings"
+        }
+      },
+      "lastUpdated": "2026-12-13T06:20:31.394Z",
+      "arabicSearchTerms": "ماس ماس جينر جينر تضخيم زيادة وزن كالوري عالي ضخامة",
+      "externalCheaper": false
+    },
+    {
+      "id": "ox_muscle_applied_nutrition_critical_whey_2kg_67_s_2",
+      "title": "Applied Nutrition Critical Whey 2kg - 67 serv",
+      "brand": "Applied Nutrition",
+      "weight": "2KG",
+      "size": "2kg",
+      "form": "powder",
+      "category": "Whey Protein",
+      "image": "https://cdn.shopify.com/s/files/1/0665/3804/5525/files/91f68d40-e772-441a-bb5b-70f953fa72ad.webp?v=1788451495",
+      "lowestPrice": 4400,
+      "cheapestStore": "Ox Muscle",
+      "lowestCorePrice": 4400,
+      "cheapestCoreStore": "Ox Muscle",
+      "highestPrice": 4400,
+      "maxSavings": 0,
+      "isExclusive": true,
+      "availableCount": 1,
+      "storeBreakdown": {
+        "ox_muscle": {
+          "storeId": "ox_muscle",
+          "storeName": "Ox Muscle",
+          "storeNameEn": "Ox Muscle",
+          "platform": "Shopify",
+          "available": true,
+          "inStock": false,
+          "price": 4400,
+          "originalPrice": null,
+          "url": "https://oxmuscleeg.com/products/applied-nutrition-critical-whey-2kg-67-serv",
+          "image": "https://cdn.shopify.com/s/files/1/0665/3804/5525/files/91f68d40-e772-441a-bb5b-70f953fa72ad.webp?v=1788451495",
+          "titleInStore": "Applied Nutrition Critical Whey 2kg - 67 serv"
+        }
+      },
+      "lastUpdated": "2026-12-13T06:20:31.405Z",
+      "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين ابلايد نيوتريشن ابلايد",
+      "externalCheaper": false
+    },
+    {
+      "id": "ox_muscle_zoomad_labs_moonstruck_whey_protein_1kg__2",
+      "title": "Zoomad Labs Moonstruck Whey Protein - 1kg - 33 servings",
+      "brand": "Moons Truck",
+      "weight": "1KG",
+      "size": "1kg",
+      "form": "powder",
+      "category": "Whey Protein",
+      "image": "https://cdn.shopify.com/s/files/1/0665/3804/5525/files/25c378bc-466a-430d-b0ae-f722be566555.webp?v=1788451702",
+      "lowestPrice": 2650,
+      "cheapestStore": "Ox Muscle",
+      "lowestCorePrice": 2650,
+      "cheapestCoreStore": "Ox Muscle",
+      "highestPrice": 2650,
+      "maxSavings": 0,
+      "isExclusive": true,
+      "availableCount": 1,
+      "storeBreakdown": {
+        "ox_muscle": {
+          "storeId": "ox_muscle",
+          "storeName": "Ox Muscle",
+          "storeNameEn": "Ox Muscle",
+          "platform": "Shopify",
+          "available": true,
+          "inStock": true,
+          "price": 2650,
+          "originalPrice": null,
+          "url": "https://oxmuscleeg.com/products/moons-truck-whey-protein-1kg-33-servings",
+          "image": "https://cdn.shopify.com/s/files/1/0665/3804/5525/files/25c378bc-466a-430d-b0ae-f722be566555.webp?v=1788451702",
+          "titleInStore": "Zoomad Labs Moonstruck Whey Protein - 1kg - 33 servings"
+        }
+      },
+      "lastUpdated": "2026-12-13T06:20:31.419Z",
+      "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين",
+      "externalCheaper": false
+    },
+    {
+      "id": "ox_muscle_yava_labs_whey_elite_2kg_66_serv_2",
+      "title": "Yava Labs Whey Elite 2kg - 66 serv",
+      "brand": "Yava Labs",
+      "weight": "2KG",
+      "size": "2kg",
+      "form": "powder",
+      "category": "Whey Protein",
+      "image": "https://cdn.shopify.com/s/files/1/0665/3804/5525/files/4e677f05-9fce-4784-8f3c-d69a35b286d2.webp?v=1788451175",
+      "lowestPrice": 4400,
+      "cheapestStore": "Ox Muscle",
+      "lowestCorePrice": 4400,
+      "cheapestCoreStore": "Ox Muscle",
+      "highestPrice": 4400,
+      "maxSavings": 0,
+      "isExclusive": true,
+      "availableCount": 1,
+      "storeBreakdown": {
+        "ox_muscle": {
+          "storeId": "ox_muscle",
+          "storeName": "Ox Muscle",
+          "storeNameEn": "Ox Muscle",
+          "platform": "Shopify",
+          "available": true,
+          "inStock": true,
+          "price": 4400,
+          "originalPrice": null,
+          "url": "https://oxmuscleeg.com/products/yava-labs-whey-elite-2kg-66-serv",
+          "image": "https://cdn.shopify.com/s/files/1/0665/3804/5525/files/4e677f05-9fce-4784-8f3c-d69a35b286d2.webp?v=1788451175",
+          "titleInStore": "Yava Labs Whey Elite 2kg - 66 serv"
+        }
+      },
+      "lastUpdated": "2026-12-13T06:20:31.427Z",
+      "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين",
+      "externalCheaper": false
+    },
+    {
+      "id": "ox_muscle_marvelous_lean_a.f_protein_isolate_2kg_8_2",
+      "title": "Marvelous LEAN A.F Protein Isolate, 2kg, 80 servings",
+      "brand": "Marvelous Nutrition",
+      "weight": "2KG",
+      "size": "2kg",
+      "form": "powder",
+      "category": "Isolate (معزول)",
+      "image": "https://cdn.shopify.com/s/files/1/0665/3804/5525/files/3cb6371e-18e5-453c-89c7-2296e063d1d6.webp?v=1788451091",
+      "lowestPrice": 4300,
+      "cheapestStore": "Ox Muscle",
+      "lowestCorePrice": 4300,
+      "cheapestCoreStore": "Ox Muscle",
+      "highestPrice": 4300,
+      "maxSavings": 0,
+      "isExclusive": true,
+      "availableCount": 1,
+      "storeBreakdown": {
+        "ox_muscle": {
+          "storeId": "ox_muscle",
+          "storeName": "Ox Muscle",
+          "storeNameEn": "Ox Muscle",
+          "platform": "Shopify",
+          "available": true,
+          "inStock": false,
+          "price": 4300,
+          "originalPrice": 4500,
+          "url": "https://oxmuscleeg.com/products/marvelous-lean-a-f-protein-isolate-2000gm-80-servings",
+          "image": "https://cdn.shopify.com/s/files/1/0665/3804/5525/files/3cb6371e-18e5-453c-89c7-2296e063d1d6.webp?v=1788451091",
+          "titleInStore": "Marvelous LEAN A.F Protein Isolate, 2kg, 80 servings"
+        }
+      },
+      "lastUpdated": "2026-12-13T06:20:31.428Z",
+      "arabicSearchTerms": "ايزو ايزوليت أيزو معزول سريع الامتصاص صفر سكر صفر فات",
+      "externalCheaper": false
+    },
+    {
+      "id": "fit_spot_applied_nutrition_l_carnitine_liquid_sho_2",
+      "title": "Applied Nutrition L-Carnitine Liquid Shot",
+      "brand": "Applied Nutrition",
+      "weight": "",
+      "size": "",
+      "form": "powder",
+      "category": "Fat Burners & حوارق",
+      "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/L-Carnitine_Shot_60ml_-_SP_Twisted_Citrus_v2.webp?v=1785159850",
+      "lowestPrice": 200,
+      "cheapestStore": "Fit Spot",
+      "lowestCorePrice": 200,
+      "cheapestCoreStore": "Fit Spot",
+      "highestPrice": 200,
+      "maxSavings": 0,
+      "isExclusive": true,
+      "availableCount": 1,
+      "storeBreakdown": {
+        "fit_spot": {
+          "storeId": "fit_spot",
+          "storeName": "Fit Spot",
+          "storeNameEn": "Fit Spot",
+          "platform": "Shopify",
+          "available": true,
+          "inStock": true,
+          "price": 200,
+          "originalPrice": null,
+          "url": "https://fitspot-eg.com/products/applied-nutrition-l-carnitine-liquid-shot",
+          "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/L-Carnitine_Shot_60ml_-_SP_Twisted_Citrus_v2.webp?v=1785159850",
+          "titleInStore": "Applied Nutrition L-Carnitine Liquid Shot"
+        }
+      },
+      "lastUpdated": "2026-12-13T06:20:59.768Z",
+      "arabicSearchTerms": "حارق دهون حوارق تخسيس تنحيف سد شهية كارنتين ليبو 6 ابلايد نيوتريشن ابلايد",
+      "externalCheaper": false
+    },
+    {
+      "id": "fit_spot_raw_cream_of_rice_850g_25_servings_2",
+      "title": "RAW CREAM OF RICE - 850g | 25 servings",
+      "brand": "RAW",
+      "weight": "850G",
+      "size": "850g",
+      "form": "powder",
+      "category": "مكملات غذائية متنوعة",
+      "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/Untitled_design_9.png?v=1784464493",
+      "lowestPrice": 2600,
+      "cheapestStore": "Fit Spot",
+      "lowestCorePrice": 2600,
+      "cheapestCoreStore": "Fit Spot",
+      "highestPrice": 2600,
+      "maxSavings": 0,
+      "isExclusive": true,
+      "availableCount": 1,
+      "storeBreakdown": {
+        "fit_spot": {
+          "storeId": "fit_spot",
+          "storeName": "Fit Spot",
+          "storeNameEn": "Fit Spot",
+          "platform": "Shopify",
+          "available": true,
+          "inStock": true,
+          "price": 2600,
+          "originalPrice": null,
+          "url": "https://fitspot-eg.com/products/elev8-vanilla-cookie-cream-850g-25-servings",
+          "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/Untitled_design_9.png?v=1784464493",
+          "titleInStore": "RAW CREAM OF RICE - 850g | 25 servings"
+        }
+      },
+      "lastUpdated": "2026-12-13T06:20:59.768Z",
+      "arabicSearchTerms": "",
+      "externalCheaper": false
+    },
+    {
+      "id": "fit_spot_mutant_whey_2kg_2",
+      "title": "Mutant Whey 2kg",
+      "brand": "Mutant",
+      "weight": "2KG",
+      "size": "2kg",
+      "form": "powder",
+      "category": "Whey Protein",
+      "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/31053USMUTANTWHEYCookies_CreamFlavor5LB_2.27KG_v2.00_NS-L3.png?v=1780583789",
+      "lowestPrice": 3100,
+      "cheapestStore": "Fit Spot",
+      "lowestCorePrice": 3100,
+      "cheapestCoreStore": "Fit Spot",
+      "highestPrice": 3100,
+      "maxSavings": 0,
+      "isExclusive": true,
+      "availableCount": 1,
+      "storeBreakdown": {
+        "fit_spot": {
+          "storeId": "fit_spot",
+          "storeName": "Fit Spot",
+          "storeNameEn": "Fit Spot",
+          "platform": "Shopify",
+          "available": true,
+          "inStock": false,
+          "price": 3100,
+          "originalPrice": 3500,
+          "url": "https://fitspot-eg.com/products/mutant-whey-2kg",
+          "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/31053USMUTANTWHEYCookies_CreamFlavor5LB_2.27KG_v2.00_NS-L3.png?v=1780583789",
+          "titleInStore": "Mutant Whey 2kg"
+        }
+      },
+      "lastUpdated": "2026-12-13T06:20:59.769Z",
+      "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين",
+      "externalCheaper": false
+    },
+    {
+      "id": "fit_spot_ryse_loaded_protein_900g_27_servings_2",
+      "title": "RYSE Loaded Protein 900G (27 Servings)",
+      "brand": "RYSE",
+      "weight": "908G",
+      "size": "908g",
+      "form": "powder",
+      "category": "Whey Protein",
+      "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/ryse-ryse-protein-1004258-365398_362x700_cbfb6568-31dd-4374-bbf7-853712d3d2e8.jpg?v=1780934071",
+      "lowestPrice": 4900,
+      "cheapestStore": "Fit Spot",
+      "lowestCorePrice": 4900,
+      "cheapestCoreStore": "Fit Spot",
+      "highestPrice": 4900,
+      "maxSavings": 0,
+      "isExclusive": true,
+      "availableCount": 1,
+      "storeBreakdown": {
+        "fit_spot": {
+          "storeId": "fit_spot",
+          "storeName": "Fit Spot",
+          "storeNameEn": "Fit Spot",
+          "platform": "Shopify",
+          "available": true,
+          "inStock": true,
+          "price": 4900,
+          "originalPrice": null,
+          "url": "https://fitspot-eg.com/products/ryse-loaded-protein-900g-27-servings",
+          "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/ryse-ryse-protein-1004258-365398_362x700_cbfb6568-31dd-4374-bbf7-853712d3d2e8.jpg?v=1780934071",
+          "titleInStore": "RYSE Loaded Protein 900G (27 Servings)"
+        }
+      },
+      "lastUpdated": "2026-12-13T06:20:59.774Z",
+      "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين",
+      "externalCheaper": false
+    },
+    {
+      "id": "fit_spot_dy_shadow_whey_protein_2kg_66_servings_2",
+      "title": "DY Shadow Whey Protein 2KG (66 Servings)",
+      "brand": "DY Nutrition",
+      "weight": "2KG",
+      "size": "2kg",
+      "form": "powder",
+      "category": "Whey Protein",
+      "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/shadowwww-01.jpg?v=1779499288",
+      "lowestPrice": 3900,
+      "cheapestStore": "Fit Spot",
+      "lowestCorePrice": 3900,
+      "cheapestCoreStore": "Fit Spot",
+      "highestPrice": 3900,
+      "maxSavings": 0,
+      "isExclusive": true,
+      "availableCount": 1,
+      "storeBreakdown": {
+        "fit_spot": {
+          "storeId": "fit_spot",
+          "storeName": "Fit Spot",
+          "storeNameEn": "Fit Spot",
+          "platform": "Shopify",
+          "available": true,
+          "inStock": true,
+          "price": 3900,
+          "originalPrice": null,
+          "url": "https://fitspot-eg.com/products/dy-shadow-whey-protein-2kg-66-servings",
+          "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/shadowwww-01.jpg?v=1779499288",
+          "titleInStore": "DY Shadow Whey Protein 2KG (66 Servings)"
+        }
+      },
+      "lastUpdated": "2026-12-13T06:20:59.775Z",
+      "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين",
+      "externalCheaper": false
+    },
+    {
+      "id": "fit_spot_dy_shadowhey_isolate_2kg_66_servings_2",
+      "title": "DY Shadowhey Isolate 2KG (66 Servings)",
+      "brand": "DY Nutrition",
+      "weight": "2KG",
+      "size": "2kg",
+      "form": "powder",
+      "category": "Isolate (معزول)",
+      "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/isoooo_dy-02.jpg?v=1779499287",
+      "lowestPrice": 5500,
+      "cheapestStore": "Fit Spot",
+      "lowestCorePrice": 5500,
+      "cheapestCoreStore": "Fit Spot",
+      "highestPrice": 5500,
+      "maxSavings": 0,
+      "isExclusive": true,
+      "availableCount": 1,
+      "storeBreakdown": {
+        "fit_spot": {
+          "storeId": "fit_spot",
+          "storeName": "Fit Spot",
+          "storeNameEn": "Fit Spot",
+          "platform": "Shopify",
+          "available": true,
+          "inStock": true,
+          "price": 5500,
+          "originalPrice": null,
+          "url": "https://fitspot-eg.com/products/dy-shadowhey-isolate-2kg-66-servings",
+          "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/isoooo_dy-02.jpg?v=1779499287",
+          "titleInStore": "DY Shadowhey Isolate 2KG (66 Servings)"
+        }
+      },
+      "lastUpdated": "2026-12-13T06:20:59.775Z",
+      "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين ايزو ايزوليت أيزو معزول سريع الامتصاص صفر سكر صفر فات",
+      "externalCheaper": false
+    },
+    {
+      "id": "fit_spot_muscletech_mass_tech_extreme_2000_mass_g_2",
+      "title": "MuscleTech Mass Tech Extreme 2000 Mass Gainer 5.5kg (10 Servings)",
+      "brand": "MuscleTech",
+      "weight": "5.5KG",
+      "size": "5.5kg",
+      "form": "powder",
+      "category": "Mass Gainer",
+      "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/10738_1_80f45cdd-34ec-4bef-89d0-a79e8792be52.jpg?v=1779499265",
+      "lowestPrice": 4600,
+      "cheapestStore": "Fit Spot",
+      "lowestCorePrice": 4600,
+      "cheapestCoreStore": "Fit Spot",
+      "highestPrice": 4600,
+      "maxSavings": 0,
+      "isExclusive": true,
+      "availableCount": 1,
+      "storeBreakdown": {
+        "fit_spot": {
+          "storeId": "fit_spot",
+          "storeName": "Fit Spot",
+          "storeNameEn": "Fit Spot",
+          "platform": "Shopify",
+          "available": true,
+          "inStock": true,
+          "price": 4600,
+          "originalPrice": null,
+          "url": "https://fitspot-eg.com/products/muscletech-mass-tech-extreme-2000-mass-gainer-12lb-5-5kg-10-servings",
+          "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/10738_1_80f45cdd-34ec-4bef-89d0-a79e8792be52.jpg?v=1779499265",
+          "titleInStore": "MuscleTech Mass Tech Extreme 2000 Mass Gainer 5.5kg (10 Servings)"
+        }
+      },
+      "lastUpdated": "2026-12-13T06:20:59.776Z",
+      "arabicSearchTerms": "ماس ماس جينر جينر تضخيم زيادة وزن كالوري عالي ضخامة ماسل تك ماسيل تك ماستك",
+      "externalCheaper": false
+    },
+    {
+      "id": "fit_spot_applied_nutrition_critical_oats_protein__2",
+      "title": "Applied Nutrition Critical Oats Protein Porridge 600g",
+      "brand": "Applied Nutrition",
+      "weight": "600G",
+      "size": "600g",
+      "form": "powder",
+      "category": "Whey Protein",
+      "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/ooaattsss-02.jpg?v=1779499194",
+      "lowestPrice": 1700,
+      "cheapestStore": "Fit Spot",
+      "lowestCorePrice": 1700,
+      "cheapestCoreStore": "Fit Spot",
+      "highestPrice": 1700,
+      "maxSavings": 0,
+      "isExclusive": true,
+      "availableCount": 1,
+      "storeBreakdown": {
+        "fit_spot": {
+          "storeId": "fit_spot",
+          "storeName": "Fit Spot",
+          "storeNameEn": "Fit Spot",
+          "platform": "Shopify",
+          "available": true,
+          "inStock": true,
+          "price": 1700,
+          "originalPrice": null,
+          "url": "https://fitspot-eg.com/products/applied-nutrition-critical-oats-protein-porridge-600g",
+          "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/ooaattsss-02.jpg?v=1779499194",
+          "titleInStore": "Applied Nutrition Critical Oats Protein Porridge 600g"
+        }
+      },
+      "lastUpdated": "2026-12-13T06:20:59.778Z",
+      "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين ابلايد نيوتريشن ابلايد",
+      "externalCheaper": false
+    },
+    {
+      "id": "fit_spot_myprotein_pop_rolls_pistachio_27g_2",
+      "title": "MyProtein Pop Rolls Pistachio | 27g",
+      "brand": "MyProtein",
+      "weight": "27G",
+      "size": "27g",
+      "form": "powder",
+      "category": "Whey Protein",
+      "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/images_f43cba52-d25b-4095-9781-42e00091232b.jpg?v=1779499107",
+      "lowestPrice": 150,
+      "cheapestStore": "Fit Spot",
+      "lowestCorePrice": 150,
+      "cheapestCoreStore": "Fit Spot",
+      "highestPrice": 150,
+      "maxSavings": 0,
+      "isExclusive": true,
+      "availableCount": 1,
+      "storeBreakdown": {
+        "fit_spot": {
+          "storeId": "fit_spot",
+          "storeName": "Fit Spot",
+          "storeNameEn": "Fit Spot",
+          "platform": "Shopify",
+          "available": true,
+          "inStock": true,
+          "price": 150,
+          "originalPrice": null,
+          "url": "https://fitspot-eg.com/products/myprotein-pop-rolls-pistachio",
+          "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/images_f43cba52-d25b-4095-9781-42e00091232b.jpg?v=1779499107",
+          "titleInStore": "MyProtein Pop Rolls Pistachio | 27g"
+        }
+      },
+      "lastUpdated": "2026-12-13T06:20:59.780Z",
+      "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين",
+      "externalCheaper": false
+    },
+    {
+      "id": "fit_spot_fitcrunch_peanut_butter_jelly_46g_2",
+      "title": "FITCRUNCH Peanut Butter & Jelly (46g)",
+      "brand": "FitCrunch",
+      "weight": "46G",
+      "size": "46g",
+      "form": "powder",
+      "category": "مكملات غذائية متنوعة",
+      "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/3_PBJ_46g_Bar-800x800_jpg_8c4c0ec7-e9e2-42f4-bf59-04131dedf145.webp?v=1779499041",
+      "lowestPrice": 175,
+      "cheapestStore": "Fit Spot",
+      "lowestCorePrice": 175,
+      "cheapestCoreStore": "Fit Spot",
+      "highestPrice": 175,
+      "maxSavings": 0,
+      "isExclusive": true,
+      "availableCount": 1,
+      "storeBreakdown": {
+        "fit_spot": {
+          "storeId": "fit_spot",
+          "storeName": "Fit Spot",
+          "storeNameEn": "Fit Spot",
+          "platform": "Shopify",
+          "available": true,
+          "inStock": true,
+          "price": 175,
+          "originalPrice": null,
+          "url": "https://fitspot-eg.com/products/fitcrunch-peanut-butter-jelly-46g",
+          "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/3_PBJ_46g_Bar-800x800_jpg_8c4c0ec7-e9e2-42f4-bf59-04131dedf145.webp?v=1779499041",
+          "titleInStore": "FITCRUNCH Peanut Butter & Jelly (46g)"
+        }
+      },
+      "lastUpdated": "2026-12-13T06:20:59.782Z",
+      "arabicSearchTerms": "",
+      "externalCheaper": false
+    },
+    {
+      "id": "fit_spot_fitcrunch_mint_chocolate_chip_46g_2",
+      "title": "FITCRUNCH Mint Chocolate Chip (46g)",
+      "brand": "FitCrunch",
+      "weight": "46G",
+      "size": "46g",
+      "form": "powder",
+      "category": "مكملات غذائية متنوعة",
+      "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/FC_MCC_46g_9ct_CLTray-800x800_png.webp?v=1779499040",
+      "lowestPrice": 175,
+      "cheapestStore": "Fit Spot",
+      "lowestCorePrice": 175,
+      "cheapestCoreStore": "Fit Spot",
+      "highestPrice": 175,
+      "maxSavings": 0,
+      "isExclusive": true,
+      "availableCount": 1,
+      "storeBreakdown": {
+        "fit_spot": {
+          "storeId": "fit_spot",
+          "storeName": "Fit Spot",
+          "storeNameEn": "Fit Spot",
+          "platform": "Shopify",
+          "available": true,
+          "inStock": true,
+          "price": 175,
+          "originalPrice": null,
+          "url": "https://fitspot-eg.com/products/fitcrunch-mint-chocolate-chip-46g",
+          "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/FC_MCC_46g_9ct_CLTray-800x800_png.webp?v=1779499040",
+          "titleInStore": "FITCRUNCH Mint Chocolate Chip (46g)"
+        }
+      },
+      "lastUpdated": "2026-12-13T06:20:59.783Z",
+      "arabicSearchTerms": "",
+      "externalCheaper": false
+    },
+    {
+      "id": "fit_spot_myprotein_origin_pre_workout_dry_scoop_1_2",
+      "title": "MyProtein Origin Pre-Workout Dry Scoop | 18 Servings",
+      "brand": "MyProtein",
+      "weight": "18SERV",
+      "size": "18serv",
+      "form": "powder",
+      "category": "Whey Protein",
+      "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/14024015-2135132278255974-01.jpg?v=1779498913",
+      "lowestPrice": 2700,
+      "cheapestStore": "Fit Spot",
+      "lowestCorePrice": 2700,
+      "cheapestCoreStore": "Fit Spot",
+      "highestPrice": 2700,
+      "maxSavings": 0,
+      "isExclusive": true,
+      "availableCount": 1,
+      "storeBreakdown": {
+        "fit_spot": {
+          "storeId": "fit_spot",
+          "storeName": "Fit Spot",
+          "storeNameEn": "Fit Spot",
+          "platform": "Shopify",
+          "available": true,
+          "inStock": true,
+          "price": 2700,
+          "originalPrice": null,
+          "url": "https://fitspot-eg.com/products/myprotein-origin-pre-workout-dry-scoop-18-servings",
+          "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/14024015-2135132278255974-01.jpg?v=1779498913",
+          "titleInStore": "MyProtein Origin Pre-Workout Dry Scoop | 18 Servings"
+        }
+      },
+      "lastUpdated": "2026-12-13T06:20:59.785Z",
+      "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين بري وورك اوت بري ورك اوت طاقة بمب ضخ دم عروق تركيز",
       "externalCheaper": false
     }
   ]
