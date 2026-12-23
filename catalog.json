@@ -1,20 +1,20 @@
 {
   "metadata": {
-    "lastCatalogSync": "2026-12-23T02:04:45.769Z",
-    "lastUpdated": "2026-12-23T02:04:45.769Z",
-    "totalProducts": 6159,
-    "totalComparedItems": 6159,
-    "externalDealsFound": 79,
-    "exclusiveItemsCount": 5433,
+    "lastCatalogSync": "2026-12-23T11:21:27.911Z",
+    "lastUpdated": "2026-12-23T11:21:27.911Z",
+    "totalProducts": 6170,
+    "totalComparedItems": 6170,
+    "externalDealsFound": 78,
+    "exclusiveItemsCount": 5444,
     "monitoredCoreStores": 11,
     "syncEngineStatus": "24/7 Live Active",
     "stats": {
       "storesChecked": 14,
       "storesSuccessful": 13,
-      "totalOffersCollected": 6575,
-      "pricesUpdatedCount": 82,
-      "newProductsAddedCount": 29,
-      "durationSeconds": 72
+      "totalOffersCollected": 6590,
+      "pricesUpdatedCount": 104,
+      "newProductsAddedCount": 40,
+      "durationSeconds": 88
     }
   },
   "products": [
@@ -14609,7 +14609,7 @@
           "titleInStore": "Fat Burner Extreme.-60Caps | Yava Labs"
         }
       },
-      "lastUpdated": "2026-12-23T02:03:56.836Z",
+      "lastUpdated": "2026-12-23T11:20:34.610Z",
       "arabicSearchTerms": "حارق دهون حوارق تخسيس تنحيف سد شهية كارنتين ليبو 6",
       "externalCheaper": false
     },
@@ -19608,7 +19608,7 @@
           "titleInStore": "CHALLENGER NUTRITION WHEY PROTEIN"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:38.870Z",
+      "lastUpdated": "2026-12-23T11:21:21.797Z",
       "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين",
       "externalCheaper": {
         "storeId": "ifit_egypt",
@@ -20313,7 +20313,7 @@
           "titleInStore": "Universal Nutrition Animal Flex 44 Packs"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:00.446Z",
+      "lastUpdated": "2026-12-23T11:20:37.859Z",
       "arabicSearchTerms": "",
       "externalCheaper": false
     },
@@ -21891,7 +21891,7 @@
           "storeNameEn": "iFIT Egypt",
           "platform": "WooCommerce",
           "available": true,
-          "inStock": false,
+          "inStock": true,
           "price": 3499,
           "originalPrice": null,
           "url": "https://ifit-eg.com/product/red-rex-big-mass-gainer-16-servings/",
@@ -21899,7 +21899,7 @@
           "titleInStore": "RED REX BIG MASS GAINER (16 Servings)"
         }
       },
-      "lastUpdated": "2026-12-20T14:18:15.974Z",
+      "lastUpdated": "2026-12-23T11:21:21.783Z",
       "arabicSearchTerms": "ماس ماس جينر جينر تضخيم زيادة وزن كالوري عالي ضخامة بيج رامي ريد ريكس",
       "externalCheaper": false
     },
@@ -22343,7 +22343,7 @@
           "titleInStore": "Rule One Energized Amino 30 servings"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:07.918Z",
+      "lastUpdated": "2026-12-23T11:20:45.082Z",
       "arabicSearchTerms": "امينو بي سي ايه احماض امينية استشفاء عضلي ريكفري جلوتامين",
       "externalCheaper": false
     },
@@ -25422,7 +25422,7 @@
           "titleInStore": "Marvelous Nutrition Creatine Monohydrate | 60 Servings | New Edition"
         }
       },
-      "lastUpdated": "2026-12-23T02:03:53.275Z",
+      "lastUpdated": "2026-12-23T11:20:30.905Z",
       "arabicSearchTerms": "كرياتين كراتين كريتين مونو مونوهايدريت مونوهيدرات ضخامة قوة عضلية",
       "externalCheaper": false
     },
@@ -27937,7 +27937,7 @@
           "titleInStore": "Nutrex Lipo-6 Black Hers Ultra Concentrate"
         }
       },
-      "lastUpdated": "2026-12-23T02:03:54.513Z",
+      "lastUpdated": "2026-12-23T11:20:31.916Z",
       "arabicSearchTerms": "حارق دهون حوارق تخسيس تنحيف سد شهية كارنتين ليبو 6 نيوتركس نوتركس نيوتريكس",
       "externalCheaper": false
     },
@@ -33310,7 +33310,7 @@
           "titleInStore": "Universal Nutrition Animal Pak, 30 Packs"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:07.922Z",
+      "lastUpdated": "2026-12-23T11:20:45.087Z",
       "arabicSearchTerms": "",
       "externalCheaper": false
     },
@@ -34049,7 +34049,7 @@
       "highestPrice": 1500,
       "maxSavings": 600,
       "isExclusive": false,
-      "availableCount": 7,
+      "availableCount": 8,
       "storeBreakdown": {
         "super_supplement": {
           "storeId": "super_supplement",
@@ -34141,9 +34141,22 @@
           "url": "https://powerstore-eg.com/products/kevin-levrone-gold-creatine-300g-60-servings-1",
           "image": "https://cdn.shopify.com/s/files/1/0651/2515/4867/files/Kevin-Levrone-Gold-Creatine-300G-60-Servings_png_0af43b3b-67fd-4120-ae99-dd3dd84ac722.webp?v=1794925346",
           "titleInStore": "Kevin Levrone, Gold Creatine, 300G, 60 Servings"
+        },
+        "max_muscle": {
+          "storeId": "max_muscle",
+          "storeName": "Max Muscle Elite",
+          "storeNameEn": "Max Muscle Elite",
+          "platform": "Shopify",
+          "available": true,
+          "inStock": false,
+          "price": 1200,
+          "originalPrice": null,
+          "url": "https://maxmuscleelite.com/products/gold-creatine-60serv-300g-kevin-levrone",
+          "image": "https://cdn.shopify.com/s/files/1/0887/2729/0162/files/Kevin_Levrone_Gold_Creatine-60Serv.-300G.png?v=1798019401",
+          "titleInStore": "Gold Creatine.-60Serv.-300G | Kevin Levrone"
         }
       },
-      "lastUpdated": "2026-12-21T14:50:28.595Z",
+      "lastUpdated": "2026-12-23T11:20:31.867Z",
       "arabicSearchTerms": "كرياتين كراتين كريتين مونو مونوهايدريت مونوهيدرات ضخامة قوة عضلية كيفين ليفرون ليفرون",
       "externalCheaper": false
     },
@@ -35787,10 +35800,10 @@
       "cheapestStore": "Super Supplement",
       "lowestCorePrice": 1899,
       "cheapestCoreStore": "Super Supplement",
-      "highestPrice": 3500,
-      "maxSavings": 1601,
+      "highestPrice": 1980,
+      "maxSavings": 81,
       "isExclusive": false,
-      "availableCount": 4,
+      "availableCount": 3,
       "storeBreakdown": {
         "super_supplement": {
           "storeId": "super_supplement",
@@ -35818,34 +35831,21 @@
           "image": "https://ifit-eg.com/wp-content/uploads/2023/07/NOVOGEN-WHEY-PROTIEN-ISOLATE-CHOCOLATE1KG.webp",
           "titleInStore": "Novogen Pharma Whey Protein Isolate"
         },
-        "max_muscle": {
-          "storeId": "max_muscle",
-          "storeName": "Max Muscle Elite",
-          "storeNameEn": "Max Muscle Elite",
-          "platform": "Shopify",
-          "available": true,
-          "inStock": false,
-          "price": 2200,
-          "originalPrice": null,
-          "url": "https://maxmuscleelite.com/products/whey-protein-isolate-novogen",
-          "image": "https://cdn.shopify.com/s/files/1/0887/2729/0162/files/novogen-pharma-whey-isolate-60serv-2kg-double-chocolate-6224009328017.jpg?v=1791016594",
-          "titleInStore": "Whey Protein Isolate | Novogen - 30Serv / Double Chocolate"
-        },
-        "train_hard": {
-          "storeId": "train_hard",
-          "storeName": "Train Hard",
-          "storeNameEn": "Train Hard",
+        "gofit_egypt": {
+          "storeId": "gofit_egypt",
+          "storeName": "GoFit Egypt",
+          "storeNameEn": "GoFit Egypt",
           "platform": "WooCommerce",
           "available": true,
           "inStock": true,
-          "price": 3500,
-          "originalPrice": null,
-          "url": "https://trainhardeg.com/product/novogen-whey-protein-isolate-2kg-premium-whey-isolate-for-lean-muscle-growth/",
-          "image": "https://trainhardeg.com/wp-content/uploads/2026/10/Novogen-Whey-Protein-Isolate-2KG-1.webp",
-          "titleInStore": "Novogen Whey Protein Isolate 2KG"
+          "price": 1980,
+          "originalPrice": 2200,
+          "url": "https://gofit-eg.com/product/novogen-whey-protein-isolate-1kg-30servings/",
+          "image": "https://gofit-eg.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-08-at-3.13.02-PM.jpeg",
+          "titleInStore": "Novogen-Whey protein isolate-1kg-30servings"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:00.437Z",
+      "lastUpdated": "2026-12-23T11:21:27.887Z",
       "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين ايزو ايزوليت أيزو معزول سريع الامتصاص صفر سكر صفر فات",
       "externalCheaper": false
     },
@@ -36646,10 +36646,10 @@
       "cheapestStore": "Super Supplement",
       "lowestCorePrice": 899,
       "cheapestCoreStore": "Super Supplement",
-      "highestPrice": 1500,
-      "maxSavings": 601,
+      "highestPrice": 2000,
+      "maxSavings": 1101,
       "isExclusive": false,
-      "availableCount": 5,
+      "availableCount": 7,
       "storeBreakdown": {
         "super_supplement": {
           "storeId": "super_supplement",
@@ -36715,9 +36715,35 @@
           "url": "https://fitspot-eg.com/products/nutrex-reserch-lipo6-hardcore",
           "image": "https://cdn.shopify.com/s/files/1/0812/9816/1913/files/Lipo6-HC_png.webp?v=1779499356",
           "titleInStore": "Nutrex Reserch Lipo-6 Hardcore | 60 Capsules - 60 Capsules (60 serving)"
+        },
+        "mf_supplement": {
+          "storeId": "mf_supplement",
+          "storeName": "MF Supplement",
+          "storeNameEn": "MF Supplement",
+          "platform": "WooCommerce",
+          "available": true,
+          "inStock": false,
+          "price": 1500,
+          "originalPrice": 1700,
+          "url": "https://mfsupps.com/product/nutrex-research-lipo-6-hardcore-60-capsules-60-servings/",
+          "image": "https://mfsupps.com/wp-content/uploads/2024/06/Nutrex-Research-Lipo-6-Hardcore-60-Capsules-60-Servings.png",
+          "titleInStore": "Nutrex Research, Lipo-6 Hardcore, 60 Capsules, 60 Servings"
+        },
+        "max_muscle": {
+          "storeId": "max_muscle",
+          "storeName": "Max Muscle Elite",
+          "storeNameEn": "Max Muscle Elite",
+          "platform": "Shopify",
+          "available": true,
+          "inStock": false,
+          "price": 2000,
+          "originalPrice": null,
+          "url": "https://maxmuscleelite.com/products/lipo-6-hardcore-60serv-60caps-nutrex-research",
+          "image": "https://cdn.shopify.com/s/files/1/0887/2729/0162/files/nutrex-research-lipo-6-hardcore-60serv-60caps-850005755654.jpg?v=1791016595",
+          "titleInStore": "Lipo 6 Hardcore.-60Serv.-60Caps | Nutrex Research"
         }
       },
-      "lastUpdated": "2026-12-22T21:21:15.359Z",
+      "lastUpdated": "2026-12-23T11:20:31.916Z",
       "arabicSearchTerms": "حارق دهون حوارق تخسيس تنحيف سد شهية كارنتين ليبو 6 نيوتركس نوتركس نيوتريكس",
       "externalCheaper": false
     },
@@ -38948,7 +38974,7 @@
           "titleInStore": "Universal Nutrition Animal M-Stak - 21 Packs (21 Servings)"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:00.446Z",
+      "lastUpdated": "2026-12-23T11:20:37.858Z",
       "arabicSearchTerms": "",
       "externalCheaper": false
     },
@@ -39874,7 +39900,7 @@
       "highestPrice": 2700,
       "maxSavings": 500,
       "isExclusive": false,
-      "availableCount": 6,
+      "availableCount": 7,
       "storeBreakdown": {
         "super_supplement": {
           "storeId": "super_supplement",
@@ -39953,9 +39979,22 @@
           "url": "https://ifit-eg.com/product/allmax-citrulline-malate-300g/",
           "image": "https://ifit-eg.com/wp-content/uploads/2026/11/1798-allmax-citrulline-malate-300g.webp",
           "titleInStore": "AllMax Citrulline Malate 2:1 Powder (300 g, 150 Servings)"
+        },
+        "max_muscle": {
+          "storeId": "max_muscle",
+          "storeName": "Max Muscle Elite",
+          "storeNameEn": "Max Muscle Elite",
+          "platform": "Shopify",
+          "available": true,
+          "inStock": false,
+          "price": 2350,
+          "originalPrice": null,
+          "url": "https://maxmuscleelite.com/products/citrulline-malate-2-1-150serv-300g-allmax-nutrition",
+          "image": "https://cdn.shopify.com/s/files/1/0887/2729/0162/files/Allmax_Nutrition_Citrulline_Malate.png?v=1798015095",
+          "titleInStore": "Citrulline Malate 2:1.-150Serv.-300G | Allmax Nutrition"
         }
       },
-      "lastUpdated": "2026-12-09T20:31:42.751Z",
+      "lastUpdated": "2026-12-23T11:20:31.870Z",
       "arabicSearchTerms": "",
       "externalCheaper": {
         "storeId": "fit_spot",
@@ -44107,7 +44146,7 @@
           "titleInStore": "DR.Mohamed Mahmoud, Evolution Preworkout DECAF, 660g, 30 Servings"
         }
       },
-      "lastUpdated": "2026-12-23T02:03:53.213Z",
+      "lastUpdated": "2026-12-23T11:20:30.845Z",
       "arabicSearchTerms": "بري وورك اوت بري ورك اوت طاقة بمب ضخ دم عروق تركيز",
       "externalCheaper": false
     },
@@ -51839,7 +51878,7 @@
           "titleInStore": "ZooMad Labs, One Raw Creatine Monohydrate, 300g, 100 Servings"
         }
       },
-      "lastUpdated": "2026-12-22T06:22:56.103Z",
+      "lastUpdated": "2026-12-23T11:20:30.898Z",
       "arabicSearchTerms": "كرياتين كراتين كريتين مونو مونوهايدريت مونوهيدرات ضخامة قوة عضلية",
       "externalCheaper": false
     },
@@ -57087,7 +57126,7 @@
           "titleInStore": "NeoCell Super Collagen Peptides"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:38.868Z",
+      "lastUpdated": "2026-12-23T11:21:21.795Z",
       "arabicSearchTerms": "فيتامين فيتامينات ملتي فيتامين زنك ماغنيسيوم كولاجين مناعة",
       "externalCheaper": false
     },
@@ -57319,7 +57358,7 @@
           "titleInStore": "Organic Nation, Guilt Free High Protein Chocolate Spread, 370 gm"
         }
       },
-      "lastUpdated": "2026-12-23T02:03:53.254Z",
+      "lastUpdated": "2026-12-23T11:20:30.891Z",
       "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين اورجانيك نيشن أورجانيك نيشن",
       "externalCheaper": false
     },
@@ -59267,12 +59306,12 @@
       "form": "powder",
       "category": "Isolate (معزول)",
       "image": "https://mfsupps.com/wp-content/uploads/2025/04/Novogen-Pharma-Whey-Isolate-1kg-30-Servings-chocolate-ice-cream.png",
-      "lowestPrice": 1980,
-      "cheapestStore": "GoFit Egypt",
+      "lowestPrice": 2000,
+      "cheapestStore": "MF Supplement",
       "lowestCorePrice": 2000,
       "cheapestCoreStore": "MF Supplement",
       "highestPrice": 2200,
-      "maxSavings": 220,
+      "maxSavings": 200,
       "isExclusive": false,
       "availableCount": 3,
       "storeBreakdown": {
@@ -59302,32 +59341,23 @@
           "image": "https://cdn.shopify.com/s/files/1/0651/2515/4867/files/Novogen-Pharma-Whey-Isolate-30Serv.-1Kg-Double-Chocolate.jpg?v=1748549675",
           "titleInStore": "Novogen Pharma Whey Isolate-30Serv.-1Kg"
         },
-        "gofit_egypt": {
-          "storeId": "gofit_egypt",
-          "storeName": "GoFit Egypt",
-          "storeNameEn": "GoFit Egypt",
-          "platform": "WooCommerce",
+        "max_muscle": {
+          "storeId": "max_muscle",
+          "storeName": "Max Muscle Elite",
+          "storeNameEn": "Max Muscle Elite",
+          "platform": "Shopify",
           "available": true,
-          "inStock": true,
-          "price": 1980,
-          "originalPrice": 2200,
-          "url": "https://gofit-eg.com/product/novogen-whey-protein-isolate-1kg-30servings/",
-          "image": "https://gofit-eg.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-08-at-3.13.02-PM.jpeg",
-          "titleInStore": "Novogen-Whey protein isolate-1kg-30servings"
+          "inStock": false,
+          "price": 2200,
+          "originalPrice": null,
+          "url": "https://maxmuscleelite.com/products/whey-protein-isolate-novogen",
+          "image": "https://cdn.shopify.com/s/files/1/0887/2729/0162/files/novogen-pharma-whey-isolate-60serv-2kg-double-chocolate-6224009328017.jpg?v=1791016594",
+          "titleInStore": "Whey Protein Isolate | Novogen - 30Serv / Double Chocolate"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:45.750Z",
+      "lastUpdated": "2026-12-23T11:20:31.919Z",
       "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين ايزو ايزوليت أيزو معزول سريع الامتصاص صفر سكر صفر فات",
-      "externalCheaper": {
-        "storeId": "gofit_egypt",
-        "storeName": "GoFit Egypt",
-        "storeNameEn": "GoFit Egypt",
-        "price": 1980,
-        "originalPrice": 2200,
-        "url": "https://gofit-eg.com/product/novogen-whey-protein-isolate-1kg-30servings/",
-        "image": "https://gofit-eg.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-08-at-3.13.02-PM.jpeg",
-        "savingsVsCore": 20
-      }
+      "externalCheaper": false
     },
     {
       "id": "mf_supplement_marvelous_nutrition_l_arginine_unflavour",
@@ -67607,7 +67637,7 @@
           "titleInStore": "Animal, Stak Hormone Booster, Pill Packs, 21 Packs"
         }
       },
-      "lastUpdated": "2026-12-23T02:03:53.271Z",
+      "lastUpdated": "2026-12-23T11:20:30.903Z",
       "arabicSearchTerms": "",
       "externalCheaper": false
     },
@@ -68268,7 +68298,7 @@
           "originalPrice": null,
           "url": "https://maxmuscleelite.com/products/beef-mass-14serv-2722g-big-ramy-labs",
           "image": "https://cdn.shopify.com/s/files/1/0887/2729/0162/files/Big_Ramy_Labs_Building_Bigger_Bodies_Beef_Mass.-14Serv.-2722G-CHOCO.png?v=1790718125",
-          "titleInStore": "Beef Mass | Big Ramy Labs - Chocolate / 14Serv"
+          "titleInStore": "Beef Mass | Big Ramy Labs - 14Serv / Chocolate"
         }
       },
       "lastUpdated": "2026-11-24T17:26:11.607Z",
@@ -69679,14 +69709,14 @@
       "form": "powder",
       "category": "Isolate (معزول)",
       "image": "https://mfsupps.com/wp-content/uploads/2024/06/Novogen-pharma-Whey-protein-Isolate-2kg-60-Serving-front.png",
-      "lowestPrice": 3750,
-      "cheapestStore": "MF Supplement",
-      "lowestCorePrice": 3750,
-      "cheapestCoreStore": "MF Supplement",
+      "lowestPrice": 3500,
+      "cheapestStore": "Train Hard",
+      "lowestCorePrice": 3500,
+      "cheapestCoreStore": "Train Hard",
       "highestPrice": 4300,
-      "maxSavings": 550,
+      "maxSavings": 800,
       "isExclusive": false,
-      "availableCount": 3,
+      "availableCount": 4,
       "storeBreakdown": {
         "mf_supplement": {
           "storeId": "mf_supplement",
@@ -69726,9 +69756,22 @@
           "url": "https://powerstore-eg.com/products/novogen-pharma-whey-isolate-2kg",
           "image": "https://cdn.shopify.com/s/files/1/0651/2515/4867/files/Novogen-Pharma-Whey-Isolate-60Serv.-2Kg-Double-Chocolate.jpg?v=1748549898",
           "titleInStore": "Novogen Pharma Whey Isolate-60Serv.-2Kg"
+        },
+        "train_hard": {
+          "storeId": "train_hard",
+          "storeName": "Train Hard",
+          "storeNameEn": "Train Hard",
+          "platform": "WooCommerce",
+          "available": true,
+          "inStock": true,
+          "price": 3500,
+          "originalPrice": null,
+          "url": "https://trainhardeg.com/product/novogen-whey-protein-isolate-2kg-premium-whey-isolate-for-lean-muscle-growth/",
+          "image": "https://trainhardeg.com/wp-content/uploads/2026/10/Novogen-Whey-Protein-Isolate-2KG-1.webp",
+          "titleInStore": "Novogen Whey Protein Isolate 2KG"
         }
       },
-      "lastUpdated": "2026-12-22T21:21:21.638Z",
+      "lastUpdated": "2026-12-23T11:20:37.849Z",
       "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين ايزو ايزوليت أيزو معزول سريع الامتصاص صفر سكر صفر فات",
       "externalCheaper": false
     },
@@ -72981,7 +73024,7 @@
           "storeNameEn": "Max Muscle Elite",
           "platform": "Shopify",
           "available": true,
-          "inStock": true,
+          "inStock": false,
           "price": 790,
           "originalPrice": null,
           "url": "https://maxmuscleelite.com/products/cream-of-rice-30serv-900g-muscle-add",
@@ -72989,7 +73032,7 @@
           "titleInStore": "Cream Of Rice.-30Serv.-900G | Muscle Add"
         }
       },
-      "lastUpdated": "2026-11-10T19:45:50.764Z",
+      "lastUpdated": "2026-12-23T11:20:31.888Z",
       "arabicSearchTerms": "",
       "externalCheaper": false
     },
@@ -75383,7 +75426,7 @@
           "titleInStore": "Coconut Oil Jar-250Ml | Organic Nation"
         }
       },
-      "lastUpdated": "2026-12-23T02:03:54.500Z",
+      "lastUpdated": "2026-12-23T11:20:31.908Z",
       "arabicSearchTerms": "اورجانيك نيشن أورجانيك نيشن",
       "externalCheaper": false
     },
@@ -78160,7 +78203,7 @@
           "titleInStore": "Syntrax Goliath Protein Gainer, 5.44kg, 41 Servings"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:07.934Z",
+      "lastUpdated": "2026-12-23T11:20:45.098Z",
       "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين ماس ماس جينر جينر تضخيم زيادة وزن كالوري عالي ضخامة",
       "externalCheaper": false
     },
@@ -85945,7 +85988,7 @@
           "titleInStore": "Arm Blaster Biceps | Max Muscle"
         }
       },
-      "lastUpdated": "2026-12-23T02:03:54.520Z",
+      "lastUpdated": "2026-12-23T11:20:31.921Z",
       "arabicSearchTerms": "",
       "externalCheaper": false
     },
@@ -86125,7 +86168,7 @@
           "titleInStore": "Creatine HCL 750 | Max Muscle - 120Serv"
         }
       },
-      "lastUpdated": "2026-12-23T02:03:54.519Z",
+      "lastUpdated": "2026-12-23T11:20:31.921Z",
       "arabicSearchTerms": "كرياتين كراتين كريتين مونو مونوهايدريت مونوهيدرات ضخامة قوة عضلية",
       "externalCheaper": false
     },
@@ -100529,7 +100572,7 @@
           "titleInStore": "Yava Labs Elite Whey Protein.-66Serv.-2kg.-Vanilla Ice Cream"
         }
       },
-      "lastUpdated": "2026-12-23T02:03:56.835Z",
+      "lastUpdated": "2026-12-23T11:20:34.608Z",
       "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين",
       "externalCheaper": false
     },
@@ -100637,7 +100680,7 @@
           "titleInStore": "Max Power Whey Protein"
         }
       },
-      "lastUpdated": "2026-12-23T02:03:56.374Z",
+      "lastUpdated": "2026-12-23T11:20:34.113Z",
       "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين",
       "externalCheaper": false
     },
@@ -107880,7 +107923,7 @@
           "titleInStore": "Universal Animal M-Stack 21Serv-21 Pack"
         }
       },
-      "lastUpdated": "2026-12-23T02:03:57.329Z",
+      "lastUpdated": "2026-12-23T11:20:34.940Z",
       "arabicSearchTerms": "",
       "externalCheaper": false
     },
@@ -109189,7 +109232,7 @@
           "titleInStore": "Carnivor Protein Hydration MuscleMeds – Powerful Beef Protein Isolate for Recovery & Hydration"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:00.444Z",
+      "lastUpdated": "2026-12-23T11:20:37.856Z",
       "arabicSearchTerms": "ايزو ايزوليت أيزو معزول سريع الامتصاص صفر سكر صفر فات",
       "externalCheaper": false
     },
@@ -109850,7 +109893,7 @@
           "titleInStore": "Vertex Amino -V+Vertex Multvatmin+12 Bone Braker"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:00.430Z",
+      "lastUpdated": "2026-12-23T11:20:37.843Z",
       "arabicSearchTerms": "امينو بي سي ايه احماض امينية استشفاء عضلي ريكفري جلوتامين",
       "externalCheaper": false
     },
@@ -111904,7 +111947,7 @@
           "titleInStore": "Muscle Tech Alpha Test - 120 Capsules 60 Servings"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:00.447Z",
+      "lastUpdated": "2026-12-23T11:20:37.859Z",
       "arabicSearchTerms": "ماسل تك ماسيل تك ماستك",
       "externalCheaper": false
     },
@@ -117372,7 +117415,7 @@
           "titleInStore": "سيفور – C4 30srv"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:06.035Z",
+      "lastUpdated": "2026-12-23T11:20:43.142Z",
       "arabicSearchTerms": "سي فور سيفور طاقة مشروب طاقة بمب باور قبل التمرين",
       "externalCheaper": false
     },
@@ -118812,7 +118855,7 @@
           "titleInStore": "شداد إنفنتي لوجو Under Armour"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:06.032Z",
+      "lastUpdated": "2026-12-23T11:20:43.138Z",
       "arabicSearchTerms": "",
       "externalCheaper": false
     },
@@ -119850,10 +119893,10 @@
       "cheapestStore": "Fitness Tech",
       "lowestCorePrice": 1444,
       "cheapestCoreStore": "Fitness Tech",
-      "highestPrice": 2000,
-      "maxSavings": 556,
-      "isExclusive": false,
-      "availableCount": 3,
+      "highestPrice": 1444,
+      "maxSavings": 0,
+      "isExclusive": true,
+      "availableCount": 1,
       "storeBreakdown": {
         "fitness_tech": {
           "storeId": "fitness_tech",
@@ -119867,32 +119910,6 @@
           "url": "https://fitnesstechsupplements.com/product/nutrex-lipo-6-hardcore/",
           "image": "https://i0.wp.com/fitnesstechsupplements.com/wp-content/uploads/2026/07/libo6-hard-core-850005755654.png?fit=600%2C600&ssl=1",
           "titleInStore": "ليبو 6 هاردكور – Nutrex Lipo-6 Hardcore"
-        },
-        "mf_supplement": {
-          "storeId": "mf_supplement",
-          "storeName": "MF Supplement",
-          "storeNameEn": "MF Supplement",
-          "platform": "WooCommerce",
-          "available": true,
-          "inStock": false,
-          "price": 1500,
-          "originalPrice": 1700,
-          "url": "https://mfsupps.com/product/nutrex-research-lipo-6-hardcore-60-capsules-60-servings/",
-          "image": "https://mfsupps.com/wp-content/uploads/2024/06/Nutrex-Research-Lipo-6-Hardcore-60-Capsules-60-Servings.png",
-          "titleInStore": "Nutrex Research, Lipo-6 Hardcore, 60 Capsules, 60 Servings"
-        },
-        "max_muscle": {
-          "storeId": "max_muscle",
-          "storeName": "Max Muscle Elite",
-          "storeNameEn": "Max Muscle Elite",
-          "platform": "Shopify",
-          "available": true,
-          "inStock": false,
-          "price": 2000,
-          "originalPrice": null,
-          "url": "https://maxmuscleelite.com/products/lipo-6-hardcore-60serv-60caps-nutrex-research",
-          "image": "https://cdn.shopify.com/s/files/1/0887/2729/0162/files/nutrex-research-lipo-6-hardcore-60serv-60caps-850005755654.jpg?v=1791016595",
-          "titleInStore": "Lipo 6 Hardcore.-60Serv.-60Caps | Nutrex Research"
         }
       },
       "lastUpdated": "2026-12-23T02:03:54.513Z",
@@ -126419,7 +126436,7 @@
           "titleInStore": "Muscle Tech Creactor Creatine HCL, 120 Servings"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:07.905Z",
+      "lastUpdated": "2026-12-23T11:20:45.069Z",
       "arabicSearchTerms": "كرياتين كراتين كريتين مونو مونوهايدريت مونوهيدرات ضخامة قوة عضلية ماسل تك ماسيل تك ماستك",
       "externalCheaper": false
     },
@@ -134504,7 +134521,7 @@
           "titleInStore": "Zoomad Labs Moonstruck Pre-Workout"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:07.915Z",
+      "lastUpdated": "2026-12-23T11:20:45.079Z",
       "arabicSearchTerms": "بري وورك اوت بري ورك اوت طاقة بمب ضخ دم عروق تركيز",
       "externalCheaper": false
     },
@@ -156159,7 +156176,7 @@
           "titleInStore": "Centrum with Lutein 30 Tablets"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:30.089Z",
+      "lastUpdated": "2026-12-23T11:21:12.729Z",
       "arabicSearchTerms": "سنترم مع لوتين 30 قرص ايطالي سنتروم لوتين، سعودي",
       "externalCheaper": false
     },
@@ -156195,7 +156212,7 @@
           "titleInStore": "Ginkgo Biloba 120 mg – 100 Capsules | Puritan's Pride"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:30.090Z",
+      "lastUpdated": "2026-12-23T11:21:12.729Z",
       "arabicSearchTerms": "جينكو بيلوبا بيورتنز برايد 120 مجم 100 كبسولة",
       "externalCheaper": false
     },
@@ -156293,7 +156310,7 @@
           "titleInStore": "Vitamin E 1000 – 100 Softgels from Puritan's Pride"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:38.866Z",
+      "lastUpdated": "2026-12-23T11:21:21.793Z",
       "arabicSearchTerms": "فيتامين هـ 1000 – 100 كبسولة من بيورتنز برايد فيتامينات ملتي زنك ماغنيسيوم كولاجين مناعة",
       "externalCheaper": false
     },
@@ -156378,7 +156395,7 @@
           "titleInStore": "Vitamin B12 500 mcg – 100 Tablets | Puritan's Pride"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:30.085Z",
+      "lastUpdated": "2026-12-23T11:21:12.726Z",
       "arabicSearchTerms": "فيتامين بي 12-500 مجم بيورتنز برايد 100 قرص فيتامينات ملتي زنك ماغنيسيوم كولاجين مناعة ب12 500 مكجم – من بيوريتانز",
       "externalCheaper": false
     },
@@ -158204,7 +158221,7 @@
           "titleInStore": "Moov Fast Pain Relief Cream – 50g"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:30.088Z",
+      "lastUpdated": "2026-12-23T11:21:12.728Z",
       "arabicSearchTerms": "كريم موف لتخفيف الألم السريع 50 جرام سبراي بسرعة",
       "externalCheaper": false
     },
@@ -164759,7 +164776,7 @@
           "titleInStore": "Euthyrox 100 mcg – 100 Tablets (German)"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:30.102Z",
+      "lastUpdated": "2026-12-23T11:21:12.738Z",
       "arabicSearchTerms": "يوثيركس 50 مجم 100 قرص الماني",
       "externalCheaper": false
     },
@@ -164867,7 +164884,7 @@
           "titleInStore": "Eltroxin 50 mcg – 100 Tablets (Imported)"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:30.103Z",
+      "lastUpdated": "2026-12-23T11:21:12.740Z",
       "arabicSearchTerms": "التروكسين 50 ميكروجرام – 100 قرص (مستورد) مستورد",
       "externalCheaper": false
     },
@@ -166623,7 +166640,7 @@
           "storeNameEn": "iFIT Egypt",
           "platform": "WooCommerce",
           "available": true,
-          "inStock": false,
+          "inStock": true,
           "price": 500,
           "originalPrice": null,
           "url": "https://ifit-eg.com/product/dailyvit-chromium-picolinate-200-mcg-60-tablets/",
@@ -166631,7 +166648,7 @@
           "titleInStore": "SofiLife DailyVit Chromium Picolinate 200 mcg (60 Tablets)"
         }
       },
-      "lastUpdated": "2026-11-10T19:46:32.740Z",
+      "lastUpdated": "2026-12-23T11:21:21.772Z",
       "arabicSearchTerms": "",
       "externalCheaper": false
     },
@@ -166659,7 +166676,7 @@
           "storeNameEn": "iFIT Egypt",
           "platform": "WooCommerce",
           "available": true,
-          "inStock": false,
+          "inStock": true,
           "price": 870,
           "originalPrice": null,
           "url": "https://ifit-eg.com/product/dailyvit-korean-ginseng-200-50-capsules/",
@@ -166667,7 +166684,7 @@
           "titleInStore": "DailyVit Korean Ginseng 200"
         }
       },
-      "lastUpdated": "2026-11-10T19:46:32.741Z",
+      "lastUpdated": "2026-12-23T11:21:21.772Z",
       "arabicSearchTerms": "",
       "externalCheaper": false
     },
@@ -166731,7 +166748,7 @@
           "storeNameEn": "iFIT Egypt",
           "platform": "WooCommerce",
           "available": true,
-          "inStock": false,
+          "inStock": true,
           "price": 650,
           "originalPrice": null,
           "url": "https://ifit-eg.com/product/dailyvit-zinc-max-25mg-60-tablets/",
@@ -166739,7 +166756,7 @@
           "titleInStore": "Sofi Life DailyVit Zinc Max 25mg"
         }
       },
-      "lastUpdated": "2026-11-10T19:46:32.741Z",
+      "lastUpdated": "2026-12-23T11:21:21.772Z",
       "arabicSearchTerms": "فيتامين فيتامينات ملتي فيتامين زنك ماغنيسيوم كولاجين مناعة",
       "externalCheaper": false
     },
@@ -166803,7 +166820,7 @@
           "storeNameEn": "iFIT Egypt",
           "platform": "WooCommerce",
           "available": true,
-          "inStock": false,
+          "inStock": true,
           "price": 399,
           "originalPrice": null,
           "url": "https://ifit-eg.com/product/snoozzz-melatonin-2-mg-90-capsules/",
@@ -166811,7 +166828,7 @@
           "titleInStore": "SofiLife SnooZzz Melatonin 2 mg"
         }
       },
-      "lastUpdated": "2026-11-10T19:46:32.742Z",
+      "lastUpdated": "2026-12-23T11:21:21.772Z",
       "arabicSearchTerms": "",
       "externalCheaper": false
     },
@@ -166947,7 +166964,7 @@
           "storeNameEn": "iFIT Egypt",
           "platform": "WooCommerce",
           "available": true,
-          "inStock": false,
+          "inStock": true,
           "price": 390,
           "originalPrice": null,
           "url": "https://ifit-eg.com/product/dailyvit-biotin-5000-mcg-30-capsules/",
@@ -166955,7 +166972,7 @@
           "titleInStore": "SofiLife DailyVit Biotin 5000mg."
         }
       },
-      "lastUpdated": "2026-11-10T19:46:32.743Z",
+      "lastUpdated": "2026-12-23T11:21:21.772Z",
       "arabicSearchTerms": "",
       "externalCheaper": false
     },
@@ -167477,7 +167494,7 @@
           "storeNameEn": "iFIT Egypt",
           "platform": "WooCommerce",
           "available": true,
-          "inStock": false,
+          "inStock": true,
           "price": 580,
           "originalPrice": null,
           "url": "https://ifit-eg.com/product/fizz-plus-turmeric-and-ginger-25-tablets/",
@@ -167485,7 +167502,7 @@
           "titleInStore": "Fizz Plus Turmeric &#38; Ginger"
         }
       },
-      "lastUpdated": "2026-11-10T19:46:32.745Z",
+      "lastUpdated": "2026-12-23T11:21:21.773Z",
       "arabicSearchTerms": "",
       "externalCheaper": false
     },
@@ -167549,7 +167566,7 @@
           "storeNameEn": "iFIT Egypt",
           "platform": "WooCommerce",
           "available": true,
-          "inStock": false,
+          "inStock": true,
           "price": 250,
           "originalPrice": null,
           "url": "https://ifit-eg.com/product/fizz-plus-forte-magnesium-vitamin-b6-20-tablets/",
@@ -167557,7 +167574,7 @@
           "titleInStore": "Fizz Plus Forte Magnesium + Vitamin B6"
         }
       },
-      "lastUpdated": "2026-11-10T19:46:32.746Z",
+      "lastUpdated": "2026-12-23T11:21:21.773Z",
       "arabicSearchTerms": "فيتامين فيتامينات ملتي فيتامين زنك ماغنيسيوم كولاجين مناعة",
       "externalCheaper": false
     },
@@ -167765,7 +167782,7 @@
           "storeNameEn": "iFIT Egypt",
           "platform": "WooCommerce",
           "available": true,
-          "inStock": false,
+          "inStock": true,
           "price": 640,
           "originalPrice": null,
           "url": "https://ifit-eg.com/product/sofi-life-jelly-vit-woman-14-ampoules/",
@@ -167773,7 +167790,7 @@
           "titleInStore": "Sofi Life Jelly Vit Woman"
         }
       },
-      "lastUpdated": "2026-11-10T19:46:32.748Z",
+      "lastUpdated": "2026-12-23T11:21:21.774Z",
       "arabicSearchTerms": "",
       "externalCheaper": false
     },
@@ -167801,7 +167818,7 @@
           "storeNameEn": "iFIT Egypt",
           "platform": "WooCommerce",
           "available": true,
-          "inStock": false,
+          "inStock": true,
           "price": 700,
           "originalPrice": null,
           "url": "https://ifit-eg.com/product/sofilife-jellyvit-1500-intense-14-ampoules/",
@@ -167809,7 +167826,7 @@
           "titleInStore": "SofiLife JellyVit 1500 Intense"
         }
       },
-      "lastUpdated": "2026-11-10T19:46:32.748Z",
+      "lastUpdated": "2026-12-23T11:21:21.774Z",
       "arabicSearchTerms": "",
       "externalCheaper": false
     },
@@ -167837,7 +167854,7 @@
           "storeNameEn": "iFIT Egypt",
           "platform": "WooCommerce",
           "available": true,
-          "inStock": false,
+          "inStock": true,
           "price": 640,
           "originalPrice": null,
           "url": "https://ifit-eg.com/product/sofi-life-jelly-vit-man-14-ampoules/",
@@ -167845,7 +167862,7 @@
           "titleInStore": "Sofi Life Jelly Vit Man"
         }
       },
-      "lastUpdated": "2026-11-10T19:46:32.749Z",
+      "lastUpdated": "2026-12-23T11:21:21.774Z",
       "arabicSearchTerms": "",
       "externalCheaper": false
     },
@@ -167873,7 +167890,7 @@
           "storeNameEn": "iFIT Egypt",
           "platform": "WooCommerce",
           "available": true,
-          "inStock": false,
+          "inStock": true,
           "price": 700,
           "originalPrice": null,
           "url": "https://ifit-eg.com/product/sofilife-jellyvit-senior-14-ampoules/",
@@ -167881,7 +167898,7 @@
           "titleInStore": "SofiLife JellyVit Senior"
         }
       },
-      "lastUpdated": "2026-11-10T19:46:32.749Z",
+      "lastUpdated": "2026-12-23T11:21:21.774Z",
       "arabicSearchTerms": "",
       "externalCheaper": false
     },
@@ -167909,7 +167926,7 @@
           "storeNameEn": "iFIT Egypt",
           "platform": "WooCommerce",
           "available": true,
-          "inStock": false,
+          "inStock": true,
           "price": 799,
           "originalPrice": null,
           "url": "https://ifit-eg.com/product/kidzvit-chewable-multivitamins-100-tablets/",
@@ -167917,7 +167934,7 @@
           "titleInStore": "KidzVit Chewable Multivitamins"
         }
       },
-      "lastUpdated": "2026-11-10T19:46:32.749Z",
+      "lastUpdated": "2026-12-23T11:21:21.774Z",
       "arabicSearchTerms": "فيتامين فيتامينات ملتي فيتامين زنك ماغنيسيوم كولاجين مناعة",
       "externalCheaper": false
     },
@@ -168017,7 +168034,7 @@
           "storeNameEn": "iFIT Egypt",
           "platform": "WooCommerce",
           "available": true,
-          "inStock": false,
+          "inStock": true,
           "price": 1100,
           "originalPrice": null,
           "url": "https://ifit-eg.com/product/sparkle-plus-collagen-c-90-capsules/",
@@ -168025,7 +168042,7 @@
           "titleInStore": "Sparkle Plus Collagen-C"
         }
       },
-      "lastUpdated": "2026-11-10T19:46:32.750Z",
+      "lastUpdated": "2026-12-23T11:21:21.774Z",
       "arabicSearchTerms": "فيتامين فيتامينات ملتي فيتامين زنك ماغنيسيوم كولاجين مناعة",
       "externalCheaper": false
     },
@@ -168089,7 +168106,7 @@
           "storeNameEn": "iFIT Egypt",
           "platform": "WooCommerce",
           "available": true,
-          "inStock": false,
+          "inStock": true,
           "price": 690,
           "originalPrice": null,
           "url": "https://ifit-eg.com/product/life-line-triple-omega-60-softgels/",
@@ -168097,7 +168114,7 @@
           "titleInStore": "Life Line Triple Omega"
         }
       },
-      "lastUpdated": "2026-11-10T19:46:32.751Z",
+      "lastUpdated": "2026-12-23T11:21:21.775Z",
       "arabicSearchTerms": "اوميجا 3 اوميجا زيت سمك صحة القلب مفاصل",
       "externalCheaper": false
     },
@@ -168161,7 +168178,7 @@
           "storeNameEn": "iFIT Egypt",
           "platform": "WooCommerce",
           "available": true,
-          "inStock": false,
+          "inStock": true,
           "price": 560,
           "originalPrice": null,
           "url": "https://ifit-eg.com/product/dailyvit-cal-d3-60-tablets/",
@@ -168169,7 +168186,7 @@
           "titleInStore": "DailyVit Cal-D3"
         }
       },
-      "lastUpdated": "2026-11-10T19:46:32.752Z",
+      "lastUpdated": "2026-12-23T11:21:21.775Z",
       "arabicSearchTerms": "",
       "externalCheaper": false
     },
@@ -168197,7 +168214,7 @@
           "storeNameEn": "iFIT Egypt",
           "platform": "WooCommerce",
           "available": true,
-          "inStock": false,
+          "inStock": true,
           "price": 900,
           "originalPrice": null,
           "url": "https://ifit-eg.com/product/dailyvit-omega-3-plus-d-60-softgels/",
@@ -168205,7 +168222,7 @@
           "titleInStore": "DailyVit Omega 3 Plus D"
         }
       },
-      "lastUpdated": "2026-11-10T19:46:32.752Z",
+      "lastUpdated": "2026-12-23T11:21:21.775Z",
       "arabicSearchTerms": "اوميجا 3 اوميجا زيت سمك صحة القلب مفاصل",
       "externalCheaper": false
     },
@@ -168277,7 +168294,7 @@
           "titleInStore": "Waterkind Sparkling Water (250ml Can)"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:38.849Z",
+      "lastUpdated": "2026-12-23T11:21:21.777Z",
       "arabicSearchTerms": "",
       "externalCheaper": false
     },
@@ -168673,7 +168690,7 @@
           "titleInStore": "Natrol High Absorption Magnesium Glycinate"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:38.862Z",
+      "lastUpdated": "2026-12-23T11:21:21.789Z",
       "arabicSearchTerms": "فيتامين فيتامينات ملتي فيتامين زنك ماغنيسيوم كولاجين مناعة",
       "externalCheaper": false
     },
@@ -168853,7 +168870,7 @@
           "titleInStore": "Nature's Way Alive! Zero Sugar Women's Gummy Multivitamin"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:38.861Z",
+      "lastUpdated": "2026-12-23T11:21:21.788Z",
       "arabicSearchTerms": "فيتامين فيتامينات ملتي فيتامين زنك ماغنيسيوم كولاجين مناعة",
       "externalCheaper": false
     },
@@ -169379,7 +169396,7 @@
           "titleInStore": "MYVI My Energy Gummies"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:38.852Z",
+      "lastUpdated": "2026-12-23T11:21:21.779Z",
       "arabicSearchTerms": "",
       "externalCheaper": false
     },
@@ -169803,7 +169820,7 @@
           "storeNameEn": "iFIT Egypt",
           "platform": "WooCommerce",
           "available": true,
-          "inStock": true,
+          "inStock": false,
           "price": 1890,
           "originalPrice": null,
           "url": "https://ifit-eg.com/product/natures-way-organic-mct-oil/",
@@ -169811,7 +169828,7 @@
           "titleInStore": "Nature's Way Organic MCT Oil"
         }
       },
-      "lastUpdated": "2026-12-01T06:39:13.267Z",
+      "lastUpdated": "2026-12-23T11:21:21.779Z",
       "arabicSearchTerms": "",
       "externalCheaper": false
     },
@@ -178385,7 +178402,7 @@
           "titleInStore": "Puritan's Pride Ginseng Complex"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:38.867Z",
+      "lastUpdated": "2026-12-23T11:21:21.793Z",
       "arabicSearchTerms": "",
       "externalCheaper": false
     },
@@ -179631,8 +179648,8 @@
       "cheapestCoreStore": "iFIT Egypt",
       "highestPrice": 1100,
       "maxSavings": 0,
-      "isExclusive": true,
-      "availableCount": 1,
+      "isExclusive": false,
+      "availableCount": 2,
       "storeBreakdown": {
         "ifit_egypt": {
           "storeId": "ifit_egypt",
@@ -179646,9 +179663,22 @@
           "url": "https://ifit-eg.com/product/big-ramy-labs-red-rex-creatine-5000mg-60-servings/",
           "image": "https://ifit-eg.com/wp-content/uploads/2023/07/image111.webp",
           "titleInStore": "Big Ramy Labs Red Rex Creatine 5000Mg 60 Servings"
+        },
+        "max_muscle": {
+          "storeId": "max_muscle",
+          "storeName": "Max Muscle Elite",
+          "storeNameEn": "Max Muscle Elite",
+          "platform": "Shopify",
+          "available": true,
+          "inStock": false,
+          "price": 1100,
+          "originalPrice": null,
+          "url": "https://maxmuscleelite.com/products/creatine-5000mg-big-ramy-labs",
+          "image": "https://cdn.shopify.com/s/files/1/0887/2729/0162/files/Creatine_5000Mg-30Serv-150G.png?v=1798015696",
+          "titleInStore": "Creatine 5000Mg | Big Ramy Labs - 60Serv"
         }
       },
-      "lastUpdated": "2026-12-13T06:20:58.882Z",
+      "lastUpdated": "2026-12-23T11:20:31.869Z",
       "arabicSearchTerms": "كرياتين كراتين كريتين مونو مونوهايدريت مونوهيدرات ضخامة قوة عضلية بيج رامي ريد ريكس",
       "externalCheaper": false
     },
@@ -184148,7 +184178,7 @@
           "titleInStore": "MyProtein Stainless Steel Metal Shaker 750ml"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:39.977Z",
+      "lastUpdated": "2026-12-23T11:21:23.131Z",
       "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين",
       "externalCheaper": false
     },
@@ -187866,7 +187896,7 @@
       "highestPrice": 2300,
       "maxSavings": 150,
       "isExclusive": false,
-      "availableCount": 2,
+      "availableCount": 3,
       "storeBreakdown": {
         "fit_spot": {
           "storeId": "fit_spot",
@@ -187893,9 +187923,22 @@
           "url": "https://ifit-eg.com/product/allmax-arginine-hcl-400g/",
           "image": "https://ifit-eg.com/wp-content/uploads/2026/11/1797-allmax-arginine-hcl-400g.webp",
           "titleInStore": "AllMax Arginine HCl Powder (400 g, 80 Servings)"
+        },
+        "max_muscle": {
+          "storeId": "max_muscle",
+          "storeName": "Max Muscle Elite",
+          "storeNameEn": "Max Muscle Elite",
+          "platform": "Shopify",
+          "available": true,
+          "inStock": false,
+          "price": 2150,
+          "originalPrice": null,
+          "url": "https://maxmuscleelite.com/products/arginine-hcl-80serv-400g-allmax-nutrition",
+          "image": "https://cdn.shopify.com/s/files/1/0887/2729/0162/files/AllMax_Nutrition_Arginine_HCL-80serv.-400G.png?v=1798013422",
+          "titleInStore": "Arginine HCL.-80Serv.-400G | AllMax Nutrition"
         }
       },
-      "lastUpdated": "2026-12-08T18:02:11.684Z",
+      "lastUpdated": "2026-12-23T11:20:31.872Z",
       "arabicSearchTerms": "",
       "externalCheaper": false
     },
@@ -190273,7 +190316,7 @@
           "titleInStore": "QUEST PEANUT BUTTER CHOCOLATE CHIP PROTEIN COOKIE (60g)"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:39.971Z",
+      "lastUpdated": "2026-12-23T11:21:23.126Z",
       "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين",
       "externalCheaper": false
     },
@@ -202156,7 +202199,7 @@
           "titleInStore": "CLA + CARNITINE - لتحويل الدهون الي طاقة - 50 جرعة"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:40.656Z",
+      "lastUpdated": "2026-12-23T11:21:23.772Z",
       "arabicSearchTerms": "بري وورك اوت بري ورك اوت طاقة بمب ضخ دم عروق تركيز حارق دهون حوارق تخسيس تنحيف سد شهية كارنتين ليبو 6 ملح هيمالايا ملح الهيمالايا ملح وردي هيمالايا",
       "externalCheaper": false
     },
@@ -203920,7 +203963,7 @@
           "titleInStore": "حبل قفز رياضي"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:40.654Z",
+      "lastUpdated": "2026-12-23T11:21:23.770Z",
       "arabicSearchTerms": "",
       "externalCheaper": false
     },
@@ -206332,7 +206375,7 @@
           "titleInStore": "بروتين ايزوليت ماصل ادد - خالي من اللاكتوز - 30 جرعة - وزن 1 كيلو"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:40.654Z",
+      "lastUpdated": "2026-12-23T11:21:23.771Z",
       "arabicSearchTerms": "ايزو ايزوليت أيزو معزول سريع الامتصاص صفر سكر صفر فات",
       "externalCheaper": false
     },
@@ -208888,7 +208931,7 @@
           "titleInStore": "Nutrex ISOFIT Protein Powder | Premium Whey Isolate | 30 Servings"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:45.758Z",
+      "lastUpdated": "2026-12-23T11:21:27.896Z",
       "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين ايزو ايزوليت أيزو معزول سريع الامتصاص صفر سكر صفر فات نيوتركس نوتركس نيوتريكس",
       "externalCheaper": false
     },
@@ -209068,7 +209111,7 @@
           "titleInStore": "Now B-50 Nervous System Support , 100 Veg Capsules"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:00.436Z",
+      "lastUpdated": "2026-12-23T11:20:37.849Z",
       "arabicSearchTerms": "",
       "externalCheaper": false
     },
@@ -209824,7 +209867,7 @@
           "titleInStore": "XPEL Diuretic With 75mg Caffeine MHP , 80 Capsules"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:00.438Z",
+      "lastUpdated": "2026-12-23T11:20:37.850Z",
       "arabicSearchTerms": "",
       "externalCheaper": false
     },
@@ -215276,7 +215319,7 @@
           "titleInStore": "Moroccan Soap by Moroccan Oil 250 ml (نسخ)"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:30.068Z",
+      "lastUpdated": "2026-12-23T11:21:12.706Z",
       "arabicSearchTerms": "الصابون المغربي من موروكان أويل 250 مل",
       "externalCheaper": false
     },
@@ -215744,7 +215787,7 @@
           "titleInStore": "Nicorette 4 mg – 105 Mint-Flavored Chewing Gums"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:30.074Z",
+      "lastUpdated": "2026-12-23T11:21:12.715Z",
       "arabicSearchTerms": "نيكوريت 4 ملغ – 105 لبانة بنكهة الفواكه مللي بالنعناع",
       "externalCheaper": false
     },
@@ -217184,7 +217227,7 @@
           "titleInStore": "Mass Maker Protein 2.6 kg – Chocolate Flavor"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:30.079Z",
+      "lastUpdated": "2026-12-23T11:21:12.719Z",
       "arabicSearchTerms": "ماس ميكر بروتين 2.6 كيلو – نكهة الفراولة واي مصل اللبن بودر عضلات صافية وي جينر تضخيم زيادة وزن كالوري عالي ضخامة الشوكولاتة الفانيليا",
       "externalCheaper": false
     },
@@ -218408,7 +218451,7 @@
           "titleInStore": "Whey Protein Isolate Limitless – 30 Servings – Creamy Chocolate"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:30.083Z",
+      "lastUpdated": "2026-12-23T11:21:12.725Z",
       "arabicSearchTerms": "واي بروتين ايزوليت ليمت ليس 30 جرعة فانليا مصل اللبن بودر عضلات صافية وي ايزو أيزو معزول سريع الامتصاص صفر سكر فات كريمي شوكليت",
       "externalCheaper": false
     },
@@ -222882,7 +222925,7 @@
           "originalPrice": null,
           "url": "https://maxmuscleelite.com/products/beef-mass-14serv-2722g-big-ramy-labs",
           "image": "https://cdn.shopify.com/s/files/1/0887/2729/0162/files/Big_Ramy_Labs_Building_Bigger_Bodies_Beef_Mass.-14Serv.-2722G-CHOCO.png?v=1790718125",
-          "titleInStore": "Beef Mass | Big Ramy Labs - Chocolate / 8Serv"
+          "titleInStore": "Beef Mass | Big Ramy Labs - 8Serv / Chocolate"
         }
       },
       "lastUpdated": "2026-11-25T14:07:07.499Z",
@@ -236932,7 +236975,367 @@
       "externalCheaper": false
     },
     {
-      "id": "max_muscle_guilt_free_cashew_spread._200g_organic_n",
+      "id": "max_muscle_protein_puffs._40g_lite_bite",
+      "title": "Protein Puffs.-40G | Lite Bite",
+      "brand": "Lite Bite",
+      "weight": "40G",
+      "size": "40g",
+      "form": "powder",
+      "category": "Whey Protein",
+      "image": "https://cdn.shopify.com/s/files/1/0887/2729/0162/files/Lite_Bite_Protein_Puffs_40G.-Chili_Lime.png?v=1798023498",
+      "lowestPrice": 21,
+      "cheapestStore": "Max Muscle Elite",
+      "lowestCorePrice": 21,
+      "cheapestCoreStore": "Max Muscle Elite",
+      "highestPrice": 21,
+      "maxSavings": 0,
+      "isExclusive": true,
+      "availableCount": 1,
+      "storeBreakdown": {
+        "max_muscle": {
+          "storeId": "max_muscle",
+          "storeName": "Max Muscle Elite",
+          "storeNameEn": "Max Muscle Elite",
+          "platform": "Shopify",
+          "available": true,
+          "inStock": false,
+          "price": 21,
+          "originalPrice": null,
+          "url": "https://maxmuscleelite.com/products/protein-puffs-40g-lite-bite",
+          "image": "https://cdn.shopify.com/s/files/1/0887/2729/0162/files/Lite_Bite_Protein_Puffs_40G.-Chili_Lime.png?v=1798023498",
+          "titleInStore": "Protein Puffs.-40G | Lite Bite"
+        }
+      },
+      "lastUpdated": "2026-12-23T11:20:31.865Z",
+      "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين",
+      "externalCheaper": false
+    },
+    {
+      "id": "max_muscle_test_booster._60caps_yava_labs",
+      "title": "Test-Booster.-60Caps | Yava Labs",
+      "brand": "Yava Labs",
+      "weight": "60CAPS",
+      "size": "60caps",
+      "form": "capsules",
+      "category": "مكملات غذائية متنوعة",
+      "image": "https://cdn.shopify.com/s/files/1/0887/2729/0162/files/Yava_Labs_Test-Booster.-60Capsules.png?v=1798023206",
+      "lowestPrice": 1700,
+      "cheapestStore": "Max Muscle Elite",
+      "lowestCorePrice": 1700,
+      "cheapestCoreStore": "Max Muscle Elite",
+      "highestPrice": 1700,
+      "maxSavings": 0,
+      "isExclusive": true,
+      "availableCount": 1,
+      "storeBreakdown": {
+        "max_muscle": {
+          "storeId": "max_muscle",
+          "storeName": "Max Muscle Elite",
+          "storeNameEn": "Max Muscle Elite",
+          "platform": "Shopify",
+          "available": true,
+          "inStock": false,
+          "price": 1700,
+          "originalPrice": null,
+          "url": "https://maxmuscleelite.com/products/test-booster-60caps-yava-labs",
+          "image": "https://cdn.shopify.com/s/files/1/0887/2729/0162/files/Yava_Labs_Test-Booster.-60Capsules.png?v=1798023206",
+          "titleInStore": "Test-Booster.-60Caps | Yava Labs"
+        }
+      },
+      "lastUpdated": "2026-12-23T11:20:31.865Z",
+      "arabicSearchTerms": "",
+      "externalCheaper": false
+    },
+    {
+      "id": "max_muscle_creatine._60serv._300g_san_nutrition",
+      "title": "Creatine.-60Serv.-300G | SAN Nutrition",
+      "brand": "SAN Nutrition",
+      "weight": "300G",
+      "size": "300g",
+      "form": "powder",
+      "category": "Creatine (كرياتين)",
+      "image": "https://cdn.shopify.com/s/files/1/0887/2729/0162/files/San_Performance_Creatine-60Serv.-300G.png?v=1798022901",
+      "lowestPrice": 1300,
+      "cheapestStore": "Max Muscle Elite",
+      "lowestCorePrice": 1300,
+      "cheapestCoreStore": "Max Muscle Elite",
+      "highestPrice": 1300,
+      "maxSavings": 0,
+      "isExclusive": true,
+      "availableCount": 1,
+      "storeBreakdown": {
+        "max_muscle": {
+          "storeId": "max_muscle",
+          "storeName": "Max Muscle Elite",
+          "storeNameEn": "Max Muscle Elite",
+          "platform": "Shopify",
+          "available": true,
+          "inStock": false,
+          "price": 1300,
+          "originalPrice": null,
+          "url": "https://maxmuscleelite.com/products/creatine-60serv-300g-san-nutrition",
+          "image": "https://cdn.shopify.com/s/files/1/0887/2729/0162/files/San_Performance_Creatine-60Serv.-300G.png?v=1798022901",
+          "titleInStore": "Creatine.-60Serv.-300G | SAN Nutrition"
+        }
+      },
+      "lastUpdated": "2026-12-23T11:20:31.865Z",
+      "arabicSearchTerms": "كرياتين كراتين كريتين مونو مونوهايدريت مونوهيدرات ضخامة قوة عضلية",
+      "externalCheaper": false
+    },
+    {
+      "id": "max_muscle_yohimbine._240serv._240caps_nutricost",
+      "title": "Yohimbine.-240Serv.-240Caps | Nutricost",
+      "brand": "Nutricost",
+      "weight": "240CAPS",
+      "size": "240caps",
+      "form": "capsules",
+      "category": "مكملات غذائية متنوعة",
+      "image": "https://cdn.shopify.com/s/files/1/0887/2729/0162/files/Nutricost_Yohimbine.-240Serv.-240Caps.png?v=1798021669",
+      "lowestPrice": 4000,
+      "cheapestStore": "Max Muscle Elite",
+      "lowestCorePrice": 4000,
+      "cheapestCoreStore": "Max Muscle Elite",
+      "highestPrice": 4000,
+      "maxSavings": 0,
+      "isExclusive": true,
+      "availableCount": 1,
+      "storeBreakdown": {
+        "max_muscle": {
+          "storeId": "max_muscle",
+          "storeName": "Max Muscle Elite",
+          "storeNameEn": "Max Muscle Elite",
+          "platform": "Shopify",
+          "available": true,
+          "inStock": false,
+          "price": 4000,
+          "originalPrice": null,
+          "url": "https://maxmuscleelite.com/products/yohimbine-240serv-240caps-nutricost",
+          "image": "https://cdn.shopify.com/s/files/1/0887/2729/0162/files/Nutricost_Yohimbine.-240Serv.-240Caps.png?v=1798021669",
+          "titleInStore": "Yohimbine.-240Serv.-240Caps | Nutricost"
+        }
+      },
+      "lastUpdated": "2026-12-23T11:20:31.865Z",
+      "arabicSearchTerms": "",
+      "externalCheaper": false
+    },
+    {
+      "id": "max_muscle_creatine._30serv._270g_crea_x",
+      "title": "Creatine.-30Serv.-270G | Crea-X",
+      "brand": "Crea-X",
+      "weight": "270G",
+      "size": "270g",
+      "form": "powder",
+      "category": "Creatine (كرياتين)",
+      "image": "https://cdn.shopify.com/s/files/1/0887/2729/0162/files/6225007674052_Mountain_Crea-x_Triple.-30Serv.-270G.png?v=1798020956",
+      "lowestPrice": 550,
+      "cheapestStore": "Max Muscle Elite",
+      "lowestCorePrice": 550,
+      "cheapestCoreStore": "Max Muscle Elite",
+      "highestPrice": 550,
+      "maxSavings": 0,
+      "isExclusive": true,
+      "availableCount": 1,
+      "storeBreakdown": {
+        "max_muscle": {
+          "storeId": "max_muscle",
+          "storeName": "Max Muscle Elite",
+          "storeNameEn": "Max Muscle Elite",
+          "platform": "Shopify",
+          "available": true,
+          "inStock": false,
+          "price": 550,
+          "originalPrice": null,
+          "url": "https://maxmuscleelite.com/products/creatine-30serv-270g-crea-x",
+          "image": "https://cdn.shopify.com/s/files/1/0887/2729/0162/files/6225007674052_Mountain_Crea-x_Triple.-30Serv.-270G.png?v=1798020956",
+          "titleInStore": "Creatine.-30Serv.-270G | Crea-X"
+        }
+      },
+      "lastUpdated": "2026-12-23T11:20:31.865Z",
+      "arabicSearchTerms": "كرياتين كراتين كريتين مونو مونوهايدريت مونوهيدرات ضخامة قوة عضلية",
+      "externalCheaper": false
+    },
+    {
+      "id": "max_muscle_stainless_steel_shaker._900ml_max_muscle",
+      "title": "Stainless Steel Shaker.-900Ml | Max Muscle",
+      "brand": "Max Muscle",
+      "weight": "900ML",
+      "size": "900ml",
+      "form": "powder",
+      "category": "مكملات غذائية متنوعة",
+      "image": "https://cdn.shopify.com/s/files/1/0887/2729/0162/files/Pink_Camo.png?v=1798020011",
+      "lowestPrice": 700,
+      "cheapestStore": "Max Muscle Elite",
+      "lowestCorePrice": 700,
+      "cheapestCoreStore": "Max Muscle Elite",
+      "highestPrice": 700,
+      "maxSavings": 0,
+      "isExclusive": true,
+      "availableCount": 1,
+      "storeBreakdown": {
+        "max_muscle": {
+          "storeId": "max_muscle",
+          "storeName": "Max Muscle Elite",
+          "storeNameEn": "Max Muscle Elite",
+          "platform": "Shopify",
+          "available": true,
+          "inStock": false,
+          "price": 700,
+          "originalPrice": null,
+          "url": "https://maxmuscleelite.com/products/stainless-steel-shaker-900ml-max-muscle",
+          "image": "https://cdn.shopify.com/s/files/1/0887/2729/0162/files/Pink_Camo.png?v=1798020011",
+          "titleInStore": "Stainless Steel Shaker.-900Ml | Max Muscle"
+        }
+      },
+      "lastUpdated": "2026-12-23T11:20:31.867Z",
+      "arabicSearchTerms": "",
+      "externalCheaper": false
+    },
+    {
+      "id": "max_muscle_creatine_5000mg._50serv._300g_big_ramy_l",
+      "title": "Creatine 5000Mg.-50Serv.-300G | Big Ramy Labs",
+      "brand": "Big Ramy Labs",
+      "weight": "300G",
+      "size": "300g",
+      "form": "powder",
+      "category": "Creatine (كرياتين)",
+      "image": "https://cdn.shopify.com/s/files/1/0887/2729/0162/files/Mango_9d5797aa-a342-4423-86f9-68894b1bb8f0.png?v=1798016347",
+      "lowestPrice": 1199,
+      "cheapestStore": "Max Muscle Elite",
+      "lowestCorePrice": 1199,
+      "cheapestCoreStore": "Max Muscle Elite",
+      "highestPrice": 1199,
+      "maxSavings": 0,
+      "isExclusive": true,
+      "availableCount": 1,
+      "storeBreakdown": {
+        "max_muscle": {
+          "storeId": "max_muscle",
+          "storeName": "Max Muscle Elite",
+          "storeNameEn": "Max Muscle Elite",
+          "platform": "Shopify",
+          "available": true,
+          "inStock": false,
+          "price": 1199,
+          "originalPrice": null,
+          "url": "https://maxmuscleelite.com/products/creatine-5000mg-50serv-300g-big-ramy-labs",
+          "image": "https://cdn.shopify.com/s/files/1/0887/2729/0162/files/Mango_9d5797aa-a342-4423-86f9-68894b1bb8f0.png?v=1798016347",
+          "titleInStore": "Creatine 5000Mg.-50Serv.-300G | Big Ramy Labs"
+        }
+      },
+      "lastUpdated": "2026-12-23T11:20:31.868Z",
+      "arabicSearchTerms": "كرياتين كراتين كريتين مونو مونوهايدريت مونوهيدرات ضخامة قوة عضلية بيج رامي ريد ريكس",
+      "externalCheaper": false
+    },
+    {
+      "id": "max_muscle_creatine_5000mg_big_ramy_labs_30serv",
+      "title": "Creatine 5000Mg | Big Ramy Labs - 30Serv",
+      "brand": "Big Ramy Labs",
+      "weight": "30SERV",
+      "size": "30serv",
+      "form": "powder",
+      "category": "Creatine (كرياتين)",
+      "image": "https://cdn.shopify.com/s/files/1/0887/2729/0162/files/Creatine_5000Mg-30Serv-150G.png?v=1798015696",
+      "lowestPrice": 590,
+      "cheapestStore": "Max Muscle Elite",
+      "lowestCorePrice": 590,
+      "cheapestCoreStore": "Max Muscle Elite",
+      "highestPrice": 590,
+      "maxSavings": 0,
+      "isExclusive": true,
+      "availableCount": 1,
+      "storeBreakdown": {
+        "max_muscle": {
+          "storeId": "max_muscle",
+          "storeName": "Max Muscle Elite",
+          "storeNameEn": "Max Muscle Elite",
+          "platform": "Shopify",
+          "available": true,
+          "inStock": false,
+          "price": 590,
+          "originalPrice": null,
+          "url": "https://maxmuscleelite.com/products/creatine-5000mg-big-ramy-labs",
+          "image": "https://cdn.shopify.com/s/files/1/0887/2729/0162/files/Creatine_5000Mg-30Serv-150G.png?v=1798015696",
+          "titleInStore": "Creatine 5000Mg | Big Ramy Labs - 30Serv"
+        }
+      },
+      "lastUpdated": "2026-12-23T11:20:31.869Z",
+      "arabicSearchTerms": "كرياتين كراتين كريتين مونو مونوهايدريت مونوهيدرات ضخامة قوة عضلية بيج رامي ريد ريكس",
+      "externalCheaper": false
+    },
+    {
+      "id": "max_muscle_glutamine._80serv._400g_allmax_nutrition",
+      "title": "Glutamine.-80serv.-400G | AllMax Nutrition",
+      "brand": "ALLMAX",
+      "weight": "400G",
+      "size": "400g",
+      "form": "powder",
+      "category": "Amino & BCAA",
+      "image": "https://cdn.shopify.com/s/files/1/0887/2729/0162/files/AllMax_Nutrition_Glutamine-80serv.-400G.png?v=1798014760",
+      "lowestPrice": 1750,
+      "cheapestStore": "Max Muscle Elite",
+      "lowestCorePrice": 1750,
+      "cheapestCoreStore": "Max Muscle Elite",
+      "highestPrice": 1750,
+      "maxSavings": 0,
+      "isExclusive": true,
+      "availableCount": 1,
+      "storeBreakdown": {
+        "max_muscle": {
+          "storeId": "max_muscle",
+          "storeName": "Max Muscle Elite",
+          "storeNameEn": "Max Muscle Elite",
+          "platform": "Shopify",
+          "available": true,
+          "inStock": false,
+          "price": 1750,
+          "originalPrice": null,
+          "url": "https://maxmuscleelite.com/products/glutamine-80serv-400g-allmax-nutrition",
+          "image": "https://cdn.shopify.com/s/files/1/0887/2729/0162/files/AllMax_Nutrition_Glutamine-80serv.-400G.png?v=1798014760",
+          "titleInStore": "Glutamine.-80serv.-400G | AllMax Nutrition"
+        }
+      },
+      "lastUpdated": "2026-12-23T11:20:31.870Z",
+      "arabicSearchTerms": "امينو بي سي ايه احماض امينية استشفاء عضلي ريكفري جلوتامين",
+      "externalCheaper": false
+    },
+    {
+      "id": "max_muscle_creatine_micronized._80serv._400g_allmax",
+      "title": "Creatine Micronized.-80Serv.-400G | AllMax Nutrition",
+      "brand": "ALLMAX",
+      "weight": "400G",
+      "size": "400g",
+      "form": "powder",
+      "category": "Creatine (كرياتين)",
+      "image": "https://cdn.shopify.com/s/files/1/0887/2729/0162/files/AllMax_Nutrition_Creatine_100_Micronized-80Serv.-400G.png?v=1798013748",
+      "lowestPrice": 1850,
+      "cheapestStore": "Max Muscle Elite",
+      "lowestCorePrice": 1850,
+      "cheapestCoreStore": "Max Muscle Elite",
+      "highestPrice": 1850,
+      "maxSavings": 0,
+      "isExclusive": true,
+      "availableCount": 1,
+      "storeBreakdown": {
+        "max_muscle": {
+          "storeId": "max_muscle",
+          "storeName": "Max Muscle Elite",
+          "storeNameEn": "Max Muscle Elite",
+          "platform": "Shopify",
+          "available": true,
+          "inStock": false,
+          "price": 1850,
+          "originalPrice": null,
+          "url": "https://maxmuscleelite.com/products/creatine-micronized-80serv-400g-allmax-nutrition",
+          "image": "https://cdn.shopify.com/s/files/1/0887/2729/0162/files/AllMax_Nutrition_Creatine_100_Micronized-80Serv.-400G.png?v=1798013748",
+          "titleInStore": "Creatine Micronized.-80Serv.-400G | AllMax Nutrition"
+        }
+      },
+      "lastUpdated": "2026-12-23T11:20:31.871Z",
+      "arabicSearchTerms": "كرياتين كراتين كريتين مونو مونوهايدريت مونوهيدرات ضخامة قوة عضلية",
+      "externalCheaper": false
+    },
+    {
+      "id": "max_muscle_guilt_free_cashew_spread._200g_organic_n_2",
       "title": "Guilt Free Cashew Spread.-200G | Organic Nation",
       "brand": "Organic Nation",
       "weight": "200G",
@@ -236963,12 +237366,12 @@
           "titleInStore": "Guilt Free Cashew Spread.-200G | Organic Nation"
         }
       },
-      "lastUpdated": "2026-12-23T02:03:54.484Z",
+      "lastUpdated": "2026-12-23T11:20:31.896Z",
       "arabicSearchTerms": "بروتين بار سناك صحي شوكولاته صحية سناكس تريجو بار اورجانيك نيشن أورجانيك نيشن",
       "externalCheaper": false
     },
     {
-      "id": "max_muscle_mass_tech_extreme_2000._5serv._2.72kg_mu_2",
+      "id": "max_muscle_mass_tech_extreme_2000._5serv._2.72kg_mu",
       "title": "Mass Tech Extreme 2000.-5Serv.-2.72Kg | MuscleTech",
       "brand": "MuscleTech",
       "weight": "2.72KG",
@@ -237012,12 +237415,12 @@
           "titleInStore": "MuscleTech Mass Tech Extreme 2000 2.72kg"
         }
       },
-      "lastUpdated": "2026-12-23T02:03:56.814Z",
+      "lastUpdated": "2026-12-23T11:20:34.588Z",
       "arabicSearchTerms": "ماس ماس جينر جينر تضخيم زيادة وزن كالوري عالي ضخامة ماسل تك ماسيل تك ماستك",
       "externalCheaper": false
     },
     {
-      "id": "max_muscle_protein_isolate_hyper_trophy_blend._30se_2",
+      "id": "max_muscle_protein_isolate_hyper_trophy_blend._30se_3",
       "title": "Protein Isolate Hyper Trophy Blend.-30Serv.-908G | Marvelous Nutrition",
       "brand": "Marvelous Nutrition",
       "weight": "908G",
@@ -237048,12 +237451,12 @@
           "titleInStore": "Protein Isolate Hyper Trophy Blend.-30Serv.-908G | Marvelous Nutrition"
         }
       },
-      "lastUpdated": "2026-12-23T02:03:54.521Z",
+      "lastUpdated": "2026-12-23T11:20:31.922Z",
       "arabicSearchTerms": "ايزو ايزوليت أيزو معزول سريع الامتصاص صفر سكر صفر فات",
       "externalCheaper": false
     },
     {
-      "id": "power_fit_marvelous_isolate_lean_a.f_2kg_80_servin_2",
+      "id": "power_fit_marvelous_isolate_lean_a.f_2kg_80_servin",
       "title": "Marvelous Isolate Lean A.F 2kg (80 Servings) | Ultra-Lean Whey Isolate for Muscle Growth & Fat Loss|In Power Fit Supplements Egypt",
       "brand": "Marvelous Nutrition",
       "weight": "2KG",
@@ -237084,12 +237487,12 @@
           "titleInStore": "Marvelous Isolate Lean A.F 2kg (80 Servings) | Ultra-Lean Whey Isolate for Muscle Growth & Fat Loss|In Power Fit Supplements Egypt"
         }
       },
-      "lastUpdated": "2026-12-23T02:03:56.365Z",
+      "lastUpdated": "2026-12-23T11:20:34.092Z",
       "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين ايزو ايزوليت أيزو معزول سريع الامتصاص صفر سكر صفر فات",
       "externalCheaper": false
     },
     {
-      "id": "power_fit_bad_ass_mass_gainer_7kg_high_calorie_mus_2",
+      "id": "power_fit_bad_ass_mass_gainer_7kg_high_calorie_mus",
       "title": "BAD ASS Mass Gainer – 7kg High Calorie Muscle Mass Builder (70 Servings) | Egypt",
       "brand": "ماركة معتمدة",
       "weight": "7KG",
@@ -237120,12 +237523,12 @@
           "titleInStore": "BAD ASS Mass Gainer – 7kg High Calorie Muscle Mass Builder (70 Servings) | Egypt"
         }
       },
-      "lastUpdated": "2026-12-23T02:03:56.371Z",
+      "lastUpdated": "2026-12-23T11:20:34.108Z",
       "arabicSearchTerms": "ماس ماس جينر جينر تضخيم زيادة وزن كالوري عالي ضخامة",
       "externalCheaper": false
     },
     {
-      "id": "power_fit_yava_labs_elite_whey_protein_2kg_66_serv_3",
+      "id": "power_fit_yava_labs_elite_whey_protein_2kg_66_serv_2",
       "title": "Yava Labs Elite Whey Protein 2kg (66 Servings) | Premium Whey for Muscle Growth & Fast Recovery|In Power Fit Supplements Egypt",
       "brand": "Yava Labs",
       "weight": "2KG",
@@ -237156,12 +237559,12 @@
           "titleInStore": "Yava Labs Elite Whey Protein 2kg (66 Servings) | Premium Whey for Muscle Growth & Fast Recovery|In Power Fit Supplements Egypt"
         }
       },
-      "lastUpdated": "2026-12-23T02:03:56.371Z",
+      "lastUpdated": "2026-12-23T11:20:34.109Z",
       "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين",
       "externalCheaper": false
     },
     {
-      "id": "power_fit_yava_labs_pure_iso_whey_2kg_66_servings__2",
+      "id": "power_fit_yava_labs_pure_iso_whey_2kg_66_servings_",
       "title": "Yava Labs Pure Iso Whey 2kg (66 Servings) | Ultra-Pure Whey Isolate for Lean Muscle & Fast Recovery |In Power Fit Supplements Egypt",
       "brand": "Yava Labs",
       "weight": "2KG",
@@ -237192,12 +237595,12 @@
           "titleInStore": "Yava Labs Pure Iso Whey 2kg (66 Servings) | Ultra-Pure Whey Isolate for Lean Muscle & Fast Recovery |In Power Fit Supplements Egypt"
         }
       },
-      "lastUpdated": "2026-12-23T02:03:56.375Z",
+      "lastUpdated": "2026-12-23T11:20:34.113Z",
       "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين ايزو ايزوليت أيزو معزول سريع الامتصاص صفر سكر صفر فات",
       "externalCheaper": false
     },
     {
-      "id": "the_coach_dy_whey_protein_shadowhey_isolate_2kg_66_2",
+      "id": "the_coach_dy_whey_protein_shadowhey_isolate_2kg_66",
       "title": "DY Whey Protein Shadowhey ISOLATE 2kg 66 Servings",
       "brand": "DY Nutrition",
       "weight": "2KG",
@@ -237228,12 +237631,12 @@
           "titleInStore": "DY Whey Protein Shadowhey ISOLATE 2kg 66 Servings"
         }
       },
-      "lastUpdated": "2026-12-23T02:03:56.806Z",
+      "lastUpdated": "2026-12-23T11:20:34.587Z",
       "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين ايزو ايزوليت أيزو معزول سريع الامتصاص صفر سكر صفر فات",
       "externalCheaper": false
     },
     {
-      "id": "the_coach_marvelous_muscles_lean_af_2kg_2",
+      "id": "the_coach_marvelous_muscles_lean_af_2kg",
       "title": "Marvelous Muscles Lean AF 2kg",
       "brand": "Marvelous Nutrition",
       "weight": "2KG",
@@ -237264,12 +237667,12 @@
           "titleInStore": "Marvelous Muscles Lean AF 2kg"
         }
       },
-      "lastUpdated": "2026-12-23T02:03:56.837Z",
+      "lastUpdated": "2026-12-23T11:20:34.614Z",
       "arabicSearchTerms": "",
       "externalCheaper": false
     },
     {
-      "id": "power_store_azgard_nutrition_100_whey_high_quality_c_2",
+      "id": "power_store_azgard_nutrition_100_whey_high_quality_c",
       "title": "Azgard Nutrition 100% Whey High Quality CFM Whey Protein-65Serv.-2270G",
       "brand": "Azgard Nutrition",
       "weight": "2.27KG",
@@ -237300,12 +237703,12 @@
           "titleInStore": "Azgard Nutrition 100% Whey High Quality CFM Whey Protein-65Serv.-2270G"
         }
       },
-      "lastUpdated": "2026-12-23T02:03:57.311Z",
+      "lastUpdated": "2026-12-23T11:20:34.936Z",
       "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين",
       "externalCheaper": false
     },
     {
-      "id": "power_store_dymatize_iso100_76serv._2.3kg_2",
+      "id": "power_store_dymatize_iso100_76serv._2.3kg",
       "title": "Dymatize ISO100-76Serv.-2.3KG-",
       "brand": "Dymatize",
       "weight": "2.27KG",
@@ -237336,12 +237739,12 @@
           "titleInStore": "Dymatize ISO100-76Serv.-2.3KG-"
         }
       },
-      "lastUpdated": "2026-12-23T02:03:57.320Z",
+      "lastUpdated": "2026-12-23T11:20:34.938Z",
       "arabicSearchTerms": "ديماتايز دايماتايز",
       "externalCheaper": false
     },
     {
-      "id": "power_store_yava_labs_pure_iso_whey_protein._66serv._2",
+      "id": "power_store_yava_labs_pure_iso_whey_protein._66serv._3",
       "title": "Yava Labs Pure iso Whey Protein.-66Serv.-2kg",
       "brand": "Yava Labs",
       "weight": "2KG",
@@ -237372,12 +237775,12 @@
           "titleInStore": "Yava Labs Pure iso Whey Protein.-66Serv.-2kg"
         }
       },
-      "lastUpdated": "2026-12-23T02:03:57.340Z",
+      "lastUpdated": "2026-12-23T11:20:34.943Z",
       "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين",
       "externalCheaper": false
     },
     {
-      "id": "ox_muscle_azgard_nutrition_hulk_mass_extreme_8.1kg_3",
+      "id": "ox_muscle_azgard_nutrition_hulk_mass_extreme_8.1kg_2",
       "title": "Azgard Nutrition Hulk Mass Extreme 8.1kg - 54 servings",
       "brand": "Azgard Nutrition",
       "weight": "8.1KG",
@@ -237408,12 +237811,12 @@
           "titleInStore": "Azgard Nutrition Hulk Mass Extreme 8.1kg - 54 servings"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:07.898Z",
+      "lastUpdated": "2026-12-23T11:20:45.061Z",
       "arabicSearchTerms": "ماس ماس جينر جينر تضخيم زيادة وزن كالوري عالي ضخامة",
       "externalCheaper": false
     },
     {
-      "id": "ox_muscle_applied_nutrition_critical_whey_2kg_67_s_2",
+      "id": "ox_muscle_applied_nutrition_critical_whey_2kg_67_s_3",
       "title": "Applied Nutrition Critical Whey 2kg - 67 serv",
       "brand": "Applied Nutrition",
       "weight": "2KG",
@@ -237444,12 +237847,12 @@
           "titleInStore": "Applied Nutrition Critical Whey 2kg - 67 serv"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:07.912Z",
+      "lastUpdated": "2026-12-23T11:20:45.076Z",
       "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين ابلايد نيوتريشن ابلايد",
       "externalCheaper": false
     },
     {
-      "id": "ox_muscle_zoomad_labs_moonstruck_whey_protein_1kg__2",
+      "id": "ox_muscle_zoomad_labs_moonstruck_whey_protein_1kg_",
       "title": "Zoomad Labs Moonstruck Whey Protein - 1kg - 33 servings",
       "brand": "Moons Truck",
       "weight": "1KG",
@@ -237480,12 +237883,12 @@
           "titleInStore": "Zoomad Labs Moonstruck Whey Protein - 1kg - 33 servings"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:07.926Z",
+      "lastUpdated": "2026-12-23T11:20:45.090Z",
       "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين",
       "externalCheaper": false
     },
     {
-      "id": "ox_muscle_yava_labs_whey_elite_2kg_66_serv_2",
+      "id": "ox_muscle_yava_labs_whey_elite_2kg_66_serv",
       "title": "Yava Labs Whey Elite 2kg - 66 serv",
       "brand": "Yava Labs",
       "weight": "2KG",
@@ -237516,12 +237919,12 @@
           "titleInStore": "Yava Labs Whey Elite 2kg - 66 serv"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:07.933Z",
+      "lastUpdated": "2026-12-23T11:20:45.097Z",
       "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين",
       "externalCheaper": false
     },
     {
-      "id": "ox_muscle_marvelous_lean_a.f_protein_isolate_2kg_8_2",
+      "id": "ox_muscle_marvelous_lean_a.f_protein_isolate_2kg_8",
       "title": "Marvelous LEAN A.F Protein Isolate, 2kg, 80 servings",
       "brand": "Marvelous Nutrition",
       "weight": "2KG",
@@ -237552,12 +237955,12 @@
           "titleInStore": "Marvelous LEAN A.F Protein Isolate, 2kg, 80 servings"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:07.935Z",
+      "lastUpdated": "2026-12-23T11:20:45.099Z",
       "arabicSearchTerms": "ايزو ايزوليت أيزو معزول سريع الامتصاص صفر سكر صفر فات",
       "externalCheaper": false
     },
     {
-      "id": "fit_spot_applied_nutrition_l_carnitine_liquid_sho_2",
+      "id": "fit_spot_applied_nutrition_l_carnitine_liquid_sho",
       "title": "Applied Nutrition L-Carnitine Liquid Shot",
       "brand": "Applied Nutrition",
       "weight": "",
@@ -237588,12 +237991,12 @@
           "titleInStore": "Applied Nutrition L-Carnitine Liquid Shot"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:39.960Z",
+      "lastUpdated": "2026-12-23T11:21:23.112Z",
       "arabicSearchTerms": "حارق دهون حوارق تخسيس تنحيف سد شهية كارنتين ليبو 6 ابلايد نيوتريشن ابلايد",
       "externalCheaper": false
     },
     {
-      "id": "fit_spot_raw_cream_of_rice_850g_25_servings_2",
+      "id": "fit_spot_raw_cream_of_rice_850g_25_servings",
       "title": "RAW CREAM OF RICE - 850g | 25 servings",
       "brand": "RAW",
       "weight": "850G",
@@ -237624,12 +238027,12 @@
           "titleInStore": "RAW CREAM OF RICE - 850g | 25 servings"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:39.960Z",
+      "lastUpdated": "2026-12-23T11:21:23.112Z",
       "arabicSearchTerms": "",
       "externalCheaper": false
     },
     {
-      "id": "fit_spot_mutant_whey_2kg_2",
+      "id": "fit_spot_mutant_whey_2kg",
       "title": "Mutant Whey 2kg",
       "brand": "Mutant",
       "weight": "2KG",
@@ -237660,12 +238063,12 @@
           "titleInStore": "Mutant Whey 2kg"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:39.961Z",
+      "lastUpdated": "2026-12-23T11:21:23.113Z",
       "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين",
       "externalCheaper": false
     },
     {
-      "id": "fit_spot_ryse_loaded_protein_900g_27_servings_2",
+      "id": "fit_spot_ryse_loaded_protein_900g_27_servings",
       "title": "RYSE Loaded Protein 900G (27 Servings)",
       "brand": "RYSE",
       "weight": "908G",
@@ -237696,12 +238099,12 @@
           "titleInStore": "RYSE Loaded Protein 900G (27 Servings)"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:39.965Z",
+      "lastUpdated": "2026-12-23T11:21:23.119Z",
       "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين",
       "externalCheaper": false
     },
     {
-      "id": "fit_spot_dy_shadow_whey_protein_2kg_66_servings_2",
+      "id": "fit_spot_dy_shadow_whey_protein_2kg_66_servings",
       "title": "DY Shadow Whey Protein 2KG (66 Servings)",
       "brand": "DY Nutrition",
       "weight": "2KG",
@@ -237732,12 +238135,12 @@
           "titleInStore": "DY Shadow Whey Protein 2KG (66 Servings)"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:39.966Z",
+      "lastUpdated": "2026-12-23T11:21:23.119Z",
       "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين",
       "externalCheaper": false
     },
     {
-      "id": "fit_spot_dy_shadowhey_isolate_2kg_66_servings_2",
+      "id": "fit_spot_dy_shadowhey_isolate_2kg_66_servings",
       "title": "DY Shadowhey Isolate 2KG (66 Servings)",
       "brand": "DY Nutrition",
       "weight": "2KG",
@@ -237768,12 +238171,12 @@
           "titleInStore": "DY Shadowhey Isolate 2KG (66 Servings)"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:39.966Z",
+      "lastUpdated": "2026-12-23T11:21:23.119Z",
       "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين ايزو ايزوليت أيزو معزول سريع الامتصاص صفر سكر صفر فات",
       "externalCheaper": false
     },
     {
-      "id": "fit_spot_muscletech_mass_tech_extreme_2000_mass_g_2",
+      "id": "fit_spot_muscletech_mass_tech_extreme_2000_mass_g",
       "title": "MuscleTech Mass Tech Extreme 2000 Mass Gainer 5.5kg (10 Servings)",
       "brand": "MuscleTech",
       "weight": "5.5KG",
@@ -237804,12 +238207,12 @@
           "titleInStore": "MuscleTech Mass Tech Extreme 2000 Mass Gainer 5.5kg (10 Servings)"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:39.968Z",
+      "lastUpdated": "2026-12-23T11:21:23.121Z",
       "arabicSearchTerms": "ماس ماس جينر جينر تضخيم زيادة وزن كالوري عالي ضخامة ماسل تك ماسيل تك ماستك",
       "externalCheaper": false
     },
     {
-      "id": "fit_spot_applied_nutrition_critical_oats_protein__2",
+      "id": "fit_spot_applied_nutrition_critical_oats_protein_",
       "title": "Applied Nutrition Critical Oats Protein Porridge 600g",
       "brand": "Applied Nutrition",
       "weight": "600G",
@@ -237840,12 +238243,12 @@
           "titleInStore": "Applied Nutrition Critical Oats Protein Porridge 600g"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:39.969Z",
+      "lastUpdated": "2026-12-23T11:21:23.123Z",
       "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين ابلايد نيوتريشن ابلايد",
       "externalCheaper": false
     },
     {
-      "id": "fit_spot_myprotein_pop_rolls_pistachio_27g_2",
+      "id": "fit_spot_myprotein_pop_rolls_pistachio_27g",
       "title": "MyProtein Pop Rolls Pistachio | 27g",
       "brand": "MyProtein",
       "weight": "27G",
@@ -237876,12 +238279,12 @@
           "titleInStore": "MyProtein Pop Rolls Pistachio | 27g"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:39.971Z",
+      "lastUpdated": "2026-12-23T11:21:23.126Z",
       "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين",
       "externalCheaper": false
     },
     {
-      "id": "fit_spot_fitcrunch_peanut_butter_jelly_46g_2",
+      "id": "fit_spot_fitcrunch_peanut_butter_jelly_46g",
       "title": "FITCRUNCH Peanut Butter & Jelly (46g)",
       "brand": "FitCrunch",
       "weight": "46G",
@@ -237912,12 +238315,12 @@
           "titleInStore": "FITCRUNCH Peanut Butter & Jelly (46g)"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:39.973Z",
+      "lastUpdated": "2026-12-23T11:21:23.127Z",
       "arabicSearchTerms": "",
       "externalCheaper": false
     },
     {
-      "id": "fit_spot_fitcrunch_mint_chocolate_chip_46g_2",
+      "id": "fit_spot_fitcrunch_mint_chocolate_chip_46g",
       "title": "FITCRUNCH Mint Chocolate Chip (46g)",
       "brand": "FitCrunch",
       "weight": "46G",
@@ -237948,12 +238351,12 @@
           "titleInStore": "FITCRUNCH Mint Chocolate Chip (46g)"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:39.973Z",
+      "lastUpdated": "2026-12-23T11:21:23.128Z",
       "arabicSearchTerms": "",
       "externalCheaper": false
     },
     {
-      "id": "fit_spot_myprotein_origin_pre_workout_dry_scoop_1_2",
+      "id": "fit_spot_myprotein_origin_pre_workout_dry_scoop_1",
       "title": "MyProtein Origin Pre-Workout Dry Scoop | 18 Servings",
       "brand": "MyProtein",
       "weight": "18SERV",
@@ -237984,8 +238387,44 @@
           "titleInStore": "MyProtein Origin Pre-Workout Dry Scoop | 18 Servings"
         }
       },
-      "lastUpdated": "2026-12-23T02:04:39.976Z",
+      "lastUpdated": "2026-12-23T11:21:23.130Z",
       "arabicSearchTerms": "واي واي بروتين بروتين مصل اللبن بودر عضلات صافية وي بروتين بري وورك اوت بري ورك اوت طاقة بمب ضخ دم عروق تركيز",
+      "externalCheaper": false
+    },
+    {
+      "id": "gofit_egypt_muscle_tech_mass_tech_2000_5k_chocolate_",
+      "title": "Muscle Tech- MASS Tech 2000 5k chocolate BROWNIE",
+      "brand": "MuscleTech",
+      "weight": "",
+      "size": "",
+      "form": "powder",
+      "category": "Mass Gainer",
+      "image": "https://gofit-eg.com/wp-content/uploads/2026/02/image-Photoroom-2026-05-11T141631.751.png",
+      "lowestPrice": 4050,
+      "cheapestStore": "GoFit Egypt",
+      "lowestCorePrice": 4050,
+      "cheapestCoreStore": "GoFit Egypt",
+      "highestPrice": 4050,
+      "maxSavings": 0,
+      "isExclusive": true,
+      "availableCount": 1,
+      "storeBreakdown": {
+        "gofit_egypt": {
+          "storeId": "gofit_egypt",
+          "storeName": "GoFit Egypt",
+          "storeNameEn": "GoFit Egypt",
+          "platform": "WooCommerce",
+          "available": true,
+          "inStock": true,
+          "price": 4050,
+          "originalPrice": 4500,
+          "url": "https://gofit-eg.com/product/muscletech-mass-tech-extreme-2000-the-ultimate-weight-gainer/",
+          "image": "https://gofit-eg.com/wp-content/uploads/2026/02/image-Photoroom-2026-05-11T141631.751.png",
+          "titleInStore": "Muscle Tech- MASS Tech 2000 5k chocolate BROWNIE"
+        }
+      },
+      "lastUpdated": "2026-12-23T11:21:27.896Z",
+      "arabicSearchTerms": "ماس ماس جينر جينر تضخيم زيادة وزن كالوري عالي ضخامة ماسل تك ماسيل تك ماستك",
       "externalCheaper": false
     }
   ]
